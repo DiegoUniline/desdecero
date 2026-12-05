@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Desde Cero · Bocetos R1 (pasos 1–5)</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--background:#FBF6EF;--card:#FFFFFF;--muted:#F3EBE0;--foreground:#15191B;--muted-foreground:#63686A;--primary:#1D4552;--accent:#C24E1C;--accent-strong:#A8431A;--success:#137738;--success-soft:#E2F9E6;--warning:#825B00;--warning-soft:#FEF0D8;--danger:#A04038;--danger-soft:#FFEDEB;--info:#1666AA;--info-soft:#E8F3FF;--border:#E6DCCF;--r:8px}
+*{box-sizing:border-box}body{margin:0;background:#E9E2D8;color:var(--foreground);font:15px/1.5 Montserrat,system-ui,sans-serif}
+header.top{background:var(--primary);color:#fff;padding:14px 24px;position:sticky;top:0;z-index:5}
+header.top nav{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+header.top a{color:#fff;font-size:13px;padding:4px 10px;border:1px solid rgba(255,255,255,.4);border-radius:99px;text-decoration:none}
+.screen{max-width:1180px;margin:28px auto;background:var(--background);border-radius:14px;overflow:hidden;box-shadow:0 2px 12px rgba(0,0,0,.08)}
+.screen>h2{margin:0;padding:10px 18px;background:#15191B;color:#fff;font-size:13px;letter-spacing:.06em}
+.app{display:grid;grid-template-columns:240px 1fr;min-height:560px}
+aside{background:var(--card);border-right:1px solid var(--border);padding:18px 14px}
+.logo{font-weight:800;font-size:18px;color:var(--primary);line-height:1}.logo b{display:block;color:var(--accent);font-size:26px}
+.proj{margin:14px 0;padding:8px 10px;background:var(--muted);border-radius:var(--r);font-size:13px}.proj small{display:block;color:var(--muted-foreground);font-size:11px}
+.etapa{font-size:11px;font-weight:700;color:var(--muted-foreground);letter-spacing:.08em;margin:12px 0 4px}
+.paso{display:flex;gap:8px;align-items:center;padding:6px 8px;border-radius:var(--r);font-size:13px}
+.paso.activo{background:var(--primary);color:#fff}
+.dot{width:9px;height:9px;border-radius:50%;background:#C9C2B8;flex:none}.ok{background:var(--success)}.prog{background:#D19A00}
+main{padding:24px 30px}
+.kicker{color:var(--accent-strong);font-weight:700;font-size:12px;letter-spacing:.08em}
+h1{margin:2px 0;font-size:28px;color:var(--primary)}
+.preg{font-family:Lora,serif;font-size:17px;margin:0 0 14px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px;margin-bottom:14px}
+.idea{font-family:Lora,serif;border-left:4px solid var(--accent);padding:2px 0 2px 12px;margin:0}
+.ej{background:var(--info-soft);border-radius:var(--r);padding:10px 12px;font-size:13px;margin-top:10px}.ej b{color:var(--info)}.ej p{font-family:Lora,serif;margin:2px 0 0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+label{display:block;font-size:13px;font-weight:600;margin-bottom:4px}
+.f{border:1px solid var(--border);border-radius:6px;background:#fff;padding:8px 10px;font-size:14px;min-height:36px;color:var(--foreground)}
+.f.big{min-height:72px}.f.calc{background:var(--muted);color:var(--muted-foreground);font-weight:700}
+.help{font-size:12px;color:var(--muted-foreground);margin-top:2px}
+table{width:100%;border-collapse:collapse;font-size:13px}th{background:var(--muted);text-align:left;padding:8px;font-weight:600}td{padding:7px 8px;border-bottom:1px solid var(--border)}
+.chip{display:inline-block;padding:1px 9px;border-radius:99px;font-size:11px;font-weight:700}.v{background:var(--success-soft);color:var(--success)}.a{background:var(--warning-soft);color:var(--warning)}.r{background:var(--danger-soft);color:var(--danger)}.i{background:var(--info-soft);color:var(--info)}
+.btn{font:600 13px Montserrat;padding:9px 16px;border-radius:var(--r);border:1px solid transparent;display:inline-block}.p{background:var(--primary);color:#fff}.s{background:#fff;color:var(--primary);border-color:var(--primary)}.t{color:var(--primary)}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.right{margin-left:auto}
+.saved{color:var(--success);font-size:12px;font-weight:600}
+.big-num{font-size:30px;font-weight:800;color:var(--primary)}
+.pc{border:2px solid var(--accent);background:#FFF4EE}
+.projcard{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px}
+.bar{height:8px;background:var(--muted);border-radius:99px;overflow:hidden;margin:8px 0}.bar span{display:block;height:100%;background:var(--accent)}
+.note{max-width:1180px;margin:0 auto 10px;font-size:13px;color:#4a4a4a;padding:0 6px}
+.phone{width:360px;margin:20px auto;border:10px solid #15191B;border-radius:28px;overflow:hidden;background:var(--background)}
+.phone .ph-top{background:var(--card);padding:10px 14px;border-bottom:1px solid var(--border);font-size:13px}
+.steps{display:flex;gap:6px;overflow:auto;padding:8px 12px;background:var(--card);border-bottom:1px solid var(--border)}.steps span{flex:none;font-size:12px;padding:4px 10px;border-radius:99px;background:var(--muted)}.steps .on{background:var(--primary);color:#fff}
+.mcard{background:#fff;border:1px solid var(--border);border-radius:10px;padding:10px;margin:10px 12px;font-size:13px}
+.tabbar{display:flex;justify-content:space-around;border-top:1px solid var(--border);background:#fff;padding:8px;font-size:11px}
+</style>
+</head>
+<body>
+<header class="top"><strong>Desde Cero · Bocetos R1 — pasos 1 a 5</strong>
+<nav><a href="#s1">1 Mis proyectos</a><a href="#s2">2 Paso 1 · Tú</a><a href="#s3">3 Tres Sí</a><a href="#s4">4 Paso 2 · Usuarios</a><a href="#s5">5 Paso 3 · Dolores</a><a href="#s6">6 Paso 4 · Entrevistas</a><a href="#s7">7 Paso 5 · Competencia</a><a href="#s8">8 Celular</a></nav></header>
+
+<!-- 1 -->
+<div class="screen" id="s1"><h2>PANTALLA 1 · INICIO · MIS PROYECTOS</h2>
+<main>
+  <div class="row"><div><div class="kicker">HOLA, LUCÍA</div><h1>Mis proyectos</h1></div><span class="btn p right">+ Nuevo proyecto</span></div>
+  <div class="card row" style="margin-top:12px"><div><strong>Paso 1 · Tú, el emprendedor</strong><div class="help">Es tuyo y lo usan todos tus proyectos</div></div><span class="chip v">Terminado</span><span class="btn s right">Abrir</span></div>
+  <div class="grid3">
+    <div class="projcard"><div class="row"><strong>Salsas artesanales</strong><span class="chip i right">Punto Cero</span></div><div class="help">Nació de la idea «Salsas para restaurantes»</div><div class="bar"><span style="width:34%"></span></div><div class="help">4 de 12 pasos · siguiente: 4 · Valida el problema</div><div class="row" style="margin-top:8px"><span class="btn p">Continuar</span><span class="btn t right">⋯</span></div></div>
+    <div class="projcard"><div class="row"><strong>Clases de cocina</strong><span class="chip a right">Posible Punto Cero</span></div><div class="help">En blanco</div><div class="bar"><span style="width:8%"></span></div><div class="help">1 de 12 pasos</div><div class="row" style="margin-top:8px"><span class="btn s">Continuar</span><span class="btn t right">⋯</span></div></div>
+    <div class="projcard" style="border-style:dashed;text-align:center;color:var(--muted-foreground)"><p style="margin:40px 0 8px">¿Otra idea?</p><span class="btn t">+ Crear desde mis ideas</span></div>
+  </div>
+  <p class="help">Menú ⋯ de cada proyecto: Renombrar · Archivar (se puede restaurar desde «Archivados»).</p>
+</main></div>
+<p class="note">Vacío: «Aún no tienes proyectos. Empieza por el paso 1: conócete» + botón. «Nuevo proyecto» abre un modal: elegir una idea de tus Tres Sí o empezar en blanco.</p>
+
+<!-- 2 -->
+<div class="screen" id="s2"><h2>PANTALLA 2 · PASO 1 · TÚ, EL EMPRENDEDOR (perfil del alumno)</h2>
+<div class="app"><aside><div class="logo">Desde<b>CERO</b></div><div class="proj">Lucía<small>Paso 1 es de tu perfil</small></div><div class="etapa">C · CONÓCETE</div><div class="paso activo"><span class="dot prog"></span>1 · Tú, el emprendedor</div><div class="paso"><span class="dot"></span>Tres Sí (mis ideas)</div></aside>
+<main>
+  <div class="row"><div class="kicker">PASO 1 · ETAPA C · CONÓCETE</div><span class="saved right">Guardado ✓</span></div>
+  <h1>Tú, el emprendedor</h1><p class="preg">¿Con qué cuento para emprender?</p>
+  <div class="card"><p class="idea">El negocio se construye alrededor de alguien que lo va a sostener: tú.</p><div class="ej"><b>Ejemplo del libro · Fernanda</b> <span class="btn t">Ver ▾</span></div></div>
+  <div class="card"><strong>Inventario y pasión</strong><div class="grid2" style="margin-top:10px">
+    <div><label>Habilidades técnicas</label><div class="f big"></div></div><div><label>Habilidades personales</label><div class="f big"></div></div>
+    <div><label>¿Para qué me buscarías? (3 personas)</label><div class="f big"></div><div class="help">Pregunta a tres personas qué te piden siempre</div></div><div><label>Lo que me apasiona y 3 evidencias</label><div class="f big"></div></div></div></div>
+  <div class="card"><strong>FODA personal</strong><div class="help">Al menos tres frases concretas en cada cuadrante</div><div class="grid2" style="margin-top:10px">
+    <div><label>Fortalezas</label><div class="f big"></div></div><div><label>Debilidades</label><div class="f big"></div></div><div><label>Oportunidades</label><div class="f big"></div></div><div><label>Amenazas</label><div class="f big"></div></div></div></div>
+  <div class="card"><strong>Tus recursos</strong><div class="grid4" style="margin-top:10px">
+    <div><label>Horas por semana</label><div class="f">10</div></div><div><label>Dinero que puedo arriesgar</label><div class="f">$30,000.00</div></div><div><label>Gasto mínimo mensual</label><div class="f">$12,000.00</div></div><div><label>Meses de pista</label><div class="f calc">2.5 meses</div><div class="help">Lo calcula la app</div></div></div>
+    <div style="margin-top:10px"><label>Conclusión en una línea</label><div class="f"></div></div></div>
+  <div class="card"><strong>Sabes que terminaste cuando…</strong><div class="help">☑ Tu FODA tiene al menos tres frases · ☐ Una fortaleza vino de otros · ☑ Sabes cuántos meses puedes sostenerte · ☐ Puedes decir tu ventaja en una línea</div><div class="row" style="margin-top:10px"><span class="btn s">Preguntar a Diego León</span><span class="btn p right">Marcar paso como terminado</span></div></div>
+</main></div></div>
+
+<!-- 3 -->
+<div class="screen" id="s3"><h2>PANTALLA 3 · PASO 1 · PRUEBA DE LOS TRES SÍ (ideas)</h2>
+<main>
+  <div class="kicker">PASO 1 · TRES SÍ</div><h1>Tu prueba de los Tres Sí</h1><p class="preg">Escribe hasta tres ideas y contesta con honestidad.</p>
+  <div class="card"><table><thead><tr><th>Idea</th><th>¿Lo sé hacer?</th><th>¿Me gusta?</th><th>¿Alguien lo paga?</th><th>Comentario</th><th>Lo que tengo es…</th><th></th></tr></thead><tbody>
+    <tr><td>Salsas para restaurantes</td><td>Sí</td><td>Sí</td><td>No sé</td><td>Por validar en el paso 4</td><td><span class="chip a">Posible Punto Cero</span></td><td><span class="btn s">Crear proyecto</span></td></tr>
+    <tr><td>Catering para eventos</td><td>Sí</td><td>No</td><td>Sí</td><td>Me cansa trabajar fines de semana</td><td><span class="chip r">Chamba que cansa</span></td><td></td></tr>
+    <tr><td>Clases de cocina</td><td>Sí</td><td>Sí</td><td>Sí</td><td></td><td><span class="chip v">Punto Cero</span></td><td><span class="help">Ya es proyecto</span></td></tr>
+  </tbody></table><span class="btn t">+ Agregar idea</span><p class="help">Desde la 4.ª idea: aviso «El libro recomienda hasta tres ideas» (no bloquea).</p></div>
+  <div class="card ej" style="background:var(--muted)"><b style="color:var(--primary)">Qué significa cada resultado</b> · Talento + pasión sin mercado = pasatiempo · talento + mercado sin pasión = chamba que cansa · pasión + mercado sin talento = sueño por aprender · los tres = Punto Cero.</div>
+</main></div>
+
+<!-- 4 -->
+<div class="screen" id="s4"><h2>PANTALLA 4 · PASO 2 · POSIBLES USUARIOS (lista de grupos + mapa de empatía)</h2>
+<div class="app"><aside><div class="logo">Desde<b>CERO</b></div><div class="proj">Salsas artesanales<small>Proyecto</small></div><div class="etapa">E · ESCUCHA</div><div class="paso activo"><span class="dot prog"></span>2 · Posibles usuarios</div><div class="paso"><span class="dot"></span>3 · Puntos de dolor</div><div class="paso"><span class="dot"></span>4 · Valida el problema</div><div class="paso"><span class="dot"></span>5 · Competencia</div></aside>
+<main>
+  <div class="row"><div class="kicker">PASO 2 · ETAPA E · ESCUCHA</div><span class="saved right">Guardado ✓</span></div><h1>Posibles usuarios</h1><p class="preg">¿A quién le puede interesar lo que sabes hacer?</p>
+  <div class="card"><div class="row"><strong>Grupos que conoces de cerca</strong><span class="help right">7 de 10 recomendados</span></div>
+  <table style="margin-top:8px"><thead><tr><th>Grupo</th><th>Quién usa</th><th>Quién paga</th><th>¿Llego?</th><th>¿Pagan?</th><th>¿Mis habilidades sirven?</th><th>Elegido</th></tr></thead><tbody>
+    <tr><td>Fondas y cocinas económicas</td><td>Cocinera</td><td>Dueña</td><td>✓</td><td>✓</td><td>✓</td><td><span class="chip v">Elegido</span></td></tr>
+    <tr><td>Tiendas gourmet</td><td>Encargado</td><td>Dueño</td><td>✓</td><td>✓</td><td>✗</td><td>—</td></tr>
+  </tbody></table><span class="btn t">+ Agregar grupo</span></div>
+  <div class="card"><div class="row"><strong>Mapa de empatía · Fondas y cocinas económicas</strong><span class="chip i right">Grupo elegido</span></div>
+    <div class="grid3" style="margin-top:10px"><div><label>Nombre ficticio</label><div class="f">Doña Carmen</div></div><div><label>Edad</label><div class="f">48</div></div><div><label>Lugar</label><div class="f">Zapopan</div></div></div>
+    <div class="grid2" style="margin-top:10px"><div><label>A qué se dedica y su situación</label><div class="f big"></div></div><div><label>Qué piensa y siente</label><div class="f big"></div></div><div><label>Qué ve y oye</label><div class="f big"></div></div><div><label>Qué dice y hace</label><div class="f big"></div></div><div><label>Qué le frustra</label><div class="f big"></div></div><div><label>Qué quiere lograr</label><div class="f big"></div></div><div><label>Dónde lo encuentro</label><div class="f big"></div></div><div><label>¿Qué partes son suposiciones?</label><div class="f big"></div><div class="help">El paso 4 lo comprobará</div></div></div></div>
+</main></div></div>
+
+<!-- 5 -->
+<div class="screen" id="s5"><h2>PANTALLA 5 · PASO 3 · PUNTOS DE DOLOR</h2>
+<main>
+  <div class="row"><div class="kicker">PASO 3 · ETAPA E · ESCUCHA</div><span class="saved right">Guardado ✓</span></div><h1>Puntos de dolor</h1>
+  <div class="row" style="margin-bottom:10px"><label style="margin:0">Usuario:</label><span class="chip i">Fondas y cocinas económicas ▾</span><span class="help right">12 de 15 dolores recomendados</span></div>
+  <div class="card"><table><thead><tr><th>Dolor (en sus palabras)</th><th>Consecuencia</th><th>Lo que ya intentó</th><th>Cuánto le cuesta</th><th>F</th><th>I</th><th>Puntos</th><th>Validar</th></tr></thead><tbody>
+    <tr><td>“Las salsas que compro no saben a casera”</td><td>Clientes se quejan</td><td>Hacerlas ella</td><td>3 h diarias</td><td>4</td><td>4</td><td><strong>16</strong> <span class="chip v">Se paga</span></td><td>☑</td></tr>
+    <tr><td>“Se me echan a perder si no las vendo”</td><td>Tira producto</td><td>Hacer menos</td><td>$400 por semana</td><td>3</td><td>4</td><td><strong>12</strong></td><td>☑</td></tr>
+    <tr><td>“No tengo tiempo de picar”</td><td>Llega tarde la comida</td><td>Nada</td><td>—</td><td>2</td><td>4</td><td><strong>8</strong> <span class="chip r">Molestia</span></td><td>☐</td></tr>
+  </tbody></table><span class="btn t">+ Agregar dolor</span><p class="help">Ordenable por puntos. Máximo recomendado para validar: 3.</p></div>
+</main></div>
+
+<!-- 6 -->
+<div class="screen" id="s6"><h2>PANTALLA 6 · PASO 4 · VALIDA EL PROBLEMA (meta, entrevistas y resultado)</h2>
+<main>
+  <div class="kicker">PASO 4 · ETAPA E · ESCUCHA</div><h1>Valida el problema</h1><p class="preg">¿El dolor es real y le importa lo suficiente para gastar en resolverlo?</p>
+  <div class="grid2">
+    <div class="card"><strong>Tu meta (escríbela antes de entrevistar)</strong><div class="row" style="margin-top:8px"><div class="f" style="width:60px">7</div> de <div class="f" style="width:60px">12</div> confirman el dolor</div><label style="margin-top:10px">Tus 3 dolores como afirmaciones</label><div class="f big"></div><label style="margin-top:10px">Guion de entrevista</label><div class="f">Usar la guía del libro ▾</div></div>
+    <div class="card pc"><strong>Resultado hasta hoy</strong><table style="margin-top:8px"><tr><td>“No saben a casera”</td><td class="big-num" style="font-size:20px">9 de 11</td><td><span class="chip v">Cumple meta</span></td></tr><tr><td>“Se echan a perder”</td><td style="font-size:20px;font-weight:800">4 de 11</td><td><span class="chip r">No cumple</span></td></tr></table><div class="help">11 entrevistas · 8 con no conocidos · 6 ya pagaron por resolverlo</div><label style="margin-top:10px">Tu decisión</label><div class="f">Seguir ▾ (seguir · ajustar el dolor · regresar al paso 2)</div></div>
+  </div>
+  <div class="card"><div class="row"><strong>Entrevistas</strong><span class="btn p right">+ Nueva entrevista</span></div><table style="margin-top:8px"><thead><tr><th>#</th><th>Fecha</th><th>Entrevistado</th><th>Conocido</th><th>Confirmó</th><th>¿Ha pagado?</th><th>Frase textual</th></tr></thead><tbody>
+    <tr><td>1</td><td>02/12/2026</td><td>Fonda La Güera</td><td>No</td><td><span class="chip v">2 de 2</span></td><td>Sí</td><td>“Compro salsa de bote y me da pena”</td></tr></tbody></table>
+    <p class="help">«Nueva entrevista» abre un formulario: datos, preguntas de la guía, casilla «¿le pasó?» por cada dolor a validar, frase textual, sorpresa y a quién te recomienda.</p></div>
+</main></div>
+
+<!-- 7 -->
+<div class="screen" id="s7"><h2>PANTALLA 7 · PASO 5 · ANÁLISIS DE LA COMPETENCIA</h2>
+<main>
+  <div class="kicker">PASO 5 · ETAPA E · ESCUCHA</div><h1>Análisis de la competencia</h1>
+  <div class="card"><div class="row"><strong>Competidores</strong><span class="help">Incluye la alternativa de «no hacer nada»</span><span class="btn t right">+ Agregar</span></div><table style="margin-top:8px"><thead><tr><th>Competidor</th><th>Tipo</th><th>Precio</th><th>Qué hace bien</th><th>Qué le falta</th><th>Le compré</th></tr></thead><tbody>
+    <tr><td>Salsas de bote</td><td><span class="chip i">Directa</span></td><td>$45</td><td>Barato, dura</td><td>No sabe a casera</td><td>Sí</td></tr>
+    <tr><td>Hacerlas ella misma</td><td><span class="chip a">Alternativa</span></td><td>3 h/día</td><td>Sabor</td><td>Tiempo</td><td>—</td></tr></tbody></table><p class="help">Clic en la fila: ficha completa (qué ofrece, cómo vende, qué dicen sus clientes).</p></div>
+  <div class="card"><strong>Tabla comparativa</strong><span class="help"> · criterios que salieron de tus entrevistas</span><table style="margin-top:8px"><thead><tr><th>Criterio</th><th>Salsas de bote</th><th>Hacerlas ella</th><th>Tú</th></tr></thead><tbody>
+    <tr><td>Sabor casero</td><td><span class="chip r">Mal</span></td><td><span class="chip v">Bien</span></td><td>Receta de casa</td></tr>
+    <tr><td>Tiempo</td><td><span class="chip v">Bien</span></td><td><span class="chip r">Mal</span></td><td>Lista para servir</td></tr></tbody></table><span class="btn t">+ Agregar criterio</span></div>
+  <div class="grid4"><div class="card"><label>Eliminar</label><div class="f big"></div></div><div class="card"><label>Reducir</label><div class="f big"></div></div><div class="card"><label>Incrementar</label><div class="f big"></div></div><div class="card"><label>Crear</label><div class="f big"></div></div></div>
+  <div class="grid2"><div class="card"><label>Tres amenazas</label><div class="f big"></div></div><div class="card"><label>Tres oportunidades</label><div class="f big"></div></div></div>
+</main></div>
+
+<!-- 8 -->
+<div class="screen" id="s8"><h2>PANTALLA 8 · CELULAR · PASO 3</h2>
+<div class="phone"><div class="ph-top"><strong>Salsas artesanales</strong> · Paso 3 <span class="saved" style="float:right">Guardado ✓</span></div>
+<div class="steps"><span>1</span><span>2</span><span class="on">3 Dolores</span><span>4</span><span>5</span><span>6</span></div>
+<div class="mcard"><strong>“Las salsas que compro no saben a casera”</strong><div class="help">Clientes se quejan · Hacerlas ella</div><div class="row" style="margin-top:6px">F 4 · I 4 <strong class="right">16</strong><span class="chip v">Se paga</span></div></div>
+<div class="mcard"><strong>“Se me echan a perder si no las vendo”</strong><div class="row" style="margin-top:6px">F 3 · I 4 <strong class="right">12</strong></div></div>
+<div style="padding:4px 12px 12px"><span class="btn p" style="width:100%;text-align:center">+ Agregar dolor</span></div>
+<div class="tabbar"><span>Proyectos</span><span><b>Pasos</b></span><span>Diego León</span><span>Perfil</span></div></div>
+<p class="note" style="text-align:center">En celular cada fila es una tarjeta; tocarla abre el formulario en pantalla completa.</p>
+</div>
+</body>
+</html>

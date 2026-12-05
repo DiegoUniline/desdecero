@@ -7,7 +7,7 @@
 - **Paso:** Vuelta 3 · R1 · R.5 — Pantallas y flujos
 - **Rebanada en curso:** R1 (cuaderno_ce)
 - **Módulo en curso:** cuaderno_ce (pasos 1–5)
-- **Última pregunta:** P-033 (pantallas R1) — por preguntar
+- **Última pregunta:** P-033 (¿cambias algo de las pantallas R1?) — ABIERTA
 - **Siguiente paso exacto:** cerrar R.4 con P-032; R.5 pantallas del cuaderno pasos 1–5 con bocetos (sistema de diseño aprobado). ⚠️ R.8: empresa_id automático del cerebro
 
 ## Decisiones recientes (últimas 10)

@@ -47,3 +47,15 @@ Etapas del libro: C·Conócete, E·Escucha, R·Resuelve, O·Organiza, GO·Arranc
 | 11 | Edita lo mismo en dos dispositivos | Gana el último guardado de cada campo | Guardado por campo |
 | 12 | Un alumno intenta editar el contenido del libro | Bloqueado | RLS |
 | 13 | Vence la licencia (cuando exista R4) | Solo lectura | RLS + función (D-011) |
+
+## R1 · R.5 Pantallas — 💡 PROPUESTA (P-033) · bocetos en `docs/bocetos/r1-cuaderno.html`
+1. Inicio «Mis proyectos» (tarjeta del paso 1 + proyectos con avance; nuevo desde idea o en blanco; archivar/restaurar)
+2. Paso 1 · Tú (inventario, FODA, recursos con meses de pista calculado, conclusión, checklist)
+3. Tres Sí (tabla de ideas con resultado calculado; «Crear proyecto» desde una idea; aviso desde la 4.ª idea)
+4. Paso 2 · lista de grupos con filtros + mapa de empatía del grupo elegido
+5. Paso 3 · dolores filtrados por usuario, puntos calculados con etiqueta (≥16 «Se paga», <9 «Molestia»)
+6. Paso 4 · meta, afirmaciones, guion, resultado por dolor «X de N» vs meta (cumple si confirmados ≥ meta_confirman), decisión, lista y formulario de entrevista
+7. Paso 5 · competidores, tabla comparativa (bien/regular/mal), matriz de 4 acciones, amenazas y oportunidades
+8. Celular: barra de pasos desplazable, filas como tarjetas, barra inferior (Proyectos · Pasos · Diego León · Perfil)
+Todas: estructura aprobada en D-017 (pregunta, idea clave, ejemplo plegable, plantilla, «Guardado ✓», checklist y botón terminado).
+Nota: el botón «Preguntar a Diego León» se ve desde R1 pero funciona hasta R6 (en R1 se oculta).

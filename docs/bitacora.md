@@ -29,3 +29,4 @@
 - 2026-12-05 · arquitecto · P-030 respondida · D-028 · 16 tablas aprobadas en cerebro · R.2 cerrado · P-031
 - 2026-12-05 · arquitecto · P-031: plantillas guardadas · R.3 cerrado · R.4 propuesta (13 qué pasa si) · P-032
 - 2026-12-05 · arquitecto · P-032 respondida · D-029 · R.4 cerrado · inicia R.5
+- 2026-12-05 · arquitecto · R.5 bocetos de 8 pantallas R1 · P-033

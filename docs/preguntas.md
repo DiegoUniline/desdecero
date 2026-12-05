@@ -198,3 +198,8 @@
 **Contexto:** R1 · R.4. Procesos, permisos y 13 casos «qué pasa si» en rebanadas.md.
 **Pregunta:** ¿Cuáles casos cambias?
 **Respuesta:** Apruebo los 13 (2026-12-05) → D-029. R.4 cerrado.
+
+### P-033 · cuaderno_ce · ALTA · ABIERTA
+**Contexto:** R1 · R.5. 8 bocetos en docs/bocetos/r1-cuaderno.html.
+**Pregunta:** ¿Qué cambias de las pantallas?
+**Respuesta:**
