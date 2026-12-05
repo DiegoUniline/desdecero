@@ -9,3 +9,8 @@
 **Decisión:** Hay tres formas de usar la app: 1) una escuela la renta para sus maestros (mentores) y sus alumnos; 2) quien compra el libro la usa por su cuenta; 3) un mentor independiente (p. ej. Diego) compra licencias para sus mentoreados. Uniline administra la plataforma.
 **Origen:** P-002 + aclaración del dueño
 **Consecuencias:** una «cuenta» dueña de licencias (escuela, mentor o lector individual); el alumno ocupa una licencia; el mentor ve a los alumnos de su cuenta o de las licencias que compró. 🧭 Criterio: almacenes, lotes y listas de precios = no aplican (no hay inventario de productos).
+
+### D-003 · licencias · 2026-12-05
+**Decisión:** En v1 el acceso es por códigos de licencia. Uniline vende por fuera (transferencia, tienda, libro) y la app genera y canjea los códigos. Sin pasarela de pago en v1.
+**Origen:** P-003
+**Consecuencias:** tablas de lotes de licencias y códigos (cuenta dueña, vigencia, quién la canjeó). Cobro en línea queda ⏭️ para una rebanada posterior. CFDI: no se emite desde la app en v1 (Uniline factura por fuera) — 🟡 confirmar.

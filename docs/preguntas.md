@@ -16,10 +16,18 @@
 **Impacto en datos:** tablas grupos y miembros con rol; si C, capa de organización (empresa_id) arriba de los grupos.
 **Respuesta (textual):** "para rentar a escuelas, para que lo use el que compra el libro, para que sea un mentor, es para todo" (2026-12-05). Aclaración del dueño: "Una escuela la renta para sus maestros, o el que compra el libro lo usa, o yo como mentor puedo comprar licencias para mis mentoreados". → D-002
 
-### P-003 · licencias · ALTA · ABIERTA
+### P-003 · licencias · ALTA · RESPONDIDA
 **Contexto:** D-002: tres tipos de cliente que obtienen acceso (escuela, lector del libro, mentor que compra licencias).
 **Pregunta:** ¿Cómo obtiene acceso cada uno en la primera versión?
 **Opciones:** A) Paga dentro de la app con tarjeta (suscripción o paquete de licencias) B) Uniline vende por fuera y la app solo genera y canjea códigos de licencia C) Mixto: el libro trae un código; escuelas y mentores pagan en la app
 **Recomendación:** B — v1 sin pasarela de pago; el cobro en línea puede ser una rebanada posterior.
 **Impacto en datos:** tablas licencias/códigos; si A o C, integración con pasarela, pagos y suscripciones (y posible CFDI).
+**Respuesta:** B) Códigos de licencia; Uniline vende por fuera (2026-12-05) → D-003
+
+### P-004 · general · ALTA · ABIERTA
+**Contexto:** gancho C6. El método Uniline exige preguntar la tecnología.
+**Pregunta:** ¿Con qué tecnología se construye?
+**Opciones:** A) App web (React) + Supabase B) AppSheet + Google Sheets C) Otra
+**Recomendación:** A — muchos usuarios de distintas escuelas, cálculos, semáforos, licencias y seguridad por cuenta; AppSheet cobra por usuario y escala mal a miles de alumnos.
+**Impacto en datos:** Postgres con RLS por cuenta vs hojas de cálculo.
 **Respuesta:**
