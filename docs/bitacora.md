@@ -27,3 +27,4 @@
 - 2026-12-05 · arquitecto · P-025, P-026 respondidas · D-023, D-024 · proyectos y usuarios_objetivo en cerebro · tras reinicio se preguntó dolores sin mostrar tabla → P-027 reconfirma
 - 2026-12-05 · arquitecto · P-027..P-029 respondidas · D-025..D-027 · dolores, entrevistas, competencia en cerebro
 - 2026-12-05 · arquitecto · P-030 respondida · D-028 · 16 tablas aprobadas en cerebro · R.2 cerrado · P-031
+- 2026-12-05 · arquitecto · P-031: plantillas guardadas · R.3 cerrado · R.4 propuesta (13 qué pasa si) · P-032

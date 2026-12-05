@@ -1,0 +1,95 @@
+{
+  "entidad": "competidor",
+  "tabla": "competidores",
+  "descripcion": "Guardada desde «Desde Cero» el 2026-12-05",
+  "origen": {
+    "proyecto": "Desde Cero",
+    "fecha": "2026-12-05"
+  },
+  "campos": [
+    {
+      "nombre": "proyecto",
+      "tipo": "referencia",
+      "obligatorio": true,
+      "por_que": "Competidor del proyecto",
+      "fuente": "dueño",
+      "decision": {
+        "entidad": "proyecto",
+        "pregunta": "¿«proyecto» es tabla o lista fija?",
+        "recomendacion": {
+          "si_multiempresa": "tabla",
+          "si_no": "lista"
+        },
+        "regla": "CR-03 / CR-04"
+      }
+    },
+    {
+      "nombre": "nombre",
+      "tipo": "texto",
+      "obligatorio": true,
+      "por_que": "Nombre del competidor o alternativa",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "tipo",
+      "tipo": "lista",
+      "obligatorio": true,
+      "valores": [
+        "directa",
+        "indirecta",
+        "alternativa"
+      ],
+      "por_que": "Libro: directa, indirecta, alternativa (no hacer nada)",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "que_ofrece",
+      "tipo": "texto_largo",
+      "obligatorio": false,
+      "por_que": "Qué ofrece",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "precio",
+      "tipo": "texto",
+      "obligatorio": false,
+      "por_que": "Cuánto cobra",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "como_vende",
+      "tipo": "texto",
+      "obligatorio": false,
+      "por_que": "Cómo llega a sus clientes",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "que_hace_bien",
+      "tipo": "texto_largo",
+      "obligatorio": false,
+      "por_que": "Qué hace bien",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "que_le_falta",
+      "tipo": "texto_largo",
+      "obligatorio": false,
+      "por_que": "Qué le falta",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "que_dicen_clientes",
+      "tipo": "texto_largo",
+      "obligatorio": false,
+      "por_que": "Reseñas y quejas",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "le_compre",
+      "tipo": "si_no",
+      "obligatorio": false,
+      "por_que": "Cómprale a uno",
+      "fuente": "dueño"
+    }
+  ]
+}

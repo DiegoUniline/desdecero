@@ -1,0 +1,32 @@
+{
+  "entidad": "usuario",
+  "tabla": "usuarios",
+  "descripcion": "Guardada desde «Desde Cero» el 2026-12-05",
+  "origen": {
+    "proyecto": "Desde Cero",
+    "fecha": "2026-12-05"
+  },
+  "campos": [
+    {
+      "nombre": "nombre",
+      "tipo": "texto",
+      "obligatorio": true,
+      "por_que": "Base fija CR: nombre del usuario",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "telefono",
+      "tipo": "texto",
+      "obligatorio": false,
+      "por_que": "Base fija CR: teléfono",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "foto",
+      "tipo": "archivo",
+      "obligatorio": false,
+      "por_que": "Base fija CR: foto (Storage)",
+      "fuente": "dueño"
+    }
+  ]
+}

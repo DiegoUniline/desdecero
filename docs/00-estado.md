@@ -4,11 +4,11 @@
 **Última actualización:** 2026-12-05 · **Agente:** arquitecto
 
 ## Dónde vamos
-- **Paso:** Vuelta 3 · R1 · R.3 — Tabla o lista y comportamiento de campos
+- **Paso:** Vuelta 3 · R1 · R.4 — Procesos, permisos y qué pasa si
 - **Rebanada en curso:** R1 (cuaderno_ce)
 - **Módulo en curso:** cuaderno_ce (pasos 1–5)
-- **Última pregunta:** P-031 (¿guardar tablas en la biblioteca?) — ABIERTA
-- **Siguiente paso exacto:** responder P-031; cerrar R.3; luego R.4 procesos, permisos y ≥8 qué pasa si (incluye cruces con R4/R5); R.5 pantallas. ⚠️ R.8: empresa_id automático del cerebro (tablas de sistema no lo llevan; tablas del alumno van por usuario_id hasta R4)
+- **Última pregunta:** P-032 (¿cambias algún qué pasa si?) — ABIERTA
+- **Siguiente paso exacto:** cerrar R.4 con P-032; R.5 pantallas del cuaderno pasos 1–5 con bocetos (sistema de diseño aprobado). ⚠️ R.8: empresa_id automático del cerebro
 
 ## Decisiones recientes (últimas 10)
 - D-001 Alumnos + mentores, cada alumno con su cuenta

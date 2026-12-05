@@ -26,3 +26,24 @@ Etapas del libro: C·Conócete, E·Escucha, R·Resuelve, O·Organiza, GO·Arranc
 - 🧭 Criterio CR-09: proyectos, ideas y usuarios objetivo se archivan (baja lógica), no se borran; un usuario objetivo con dolores o entrevistas no se elimina, se archiva.
 - 🧭 Criterio: los cálculos (pista, puntos de dolor, % de confirmación) se hacen en BD; el front solo los muestra (D-012).
 - Qué pasa si… (cruces): archivar un proyecto → el mentor (R5) deja de verlo en su tablero pero sus comentarios se conservan; vence la licencia (R4) → el cuaderno queda en solo lectura (D-011); la IA (R6) lee paso 1 del alumno + pasos del proyecto.
+
+## R1 · R.4 Procesos, permisos y qué pasa si — 💡 PROPUESTA (P-032)
+**Permisos hasta R4** (🧭 CR-07 temporal; en R4 pasan a configurables CR-08): el alumno ve y edita solo lo suyo (RLS `usuario_id = auth.uid()`, y por proyecto para tablas hijas); el contenido del libro (pasos_metodo, ejemplos_paso, checklist_items) lo lee cualquiera con sesión y solo lo edita Admin Uniline.
+
+**Procesos:** registro → se crea su perfil y su avance del paso 1 · crear proyecto desde una idea o en blanco · llenar plantillas con guardado automático por campo · marcar casillas · marcar paso terminado · archivar / restaurar.
+
+| # | Qué pasa si… | Comportamiento | Dónde se garantiza |
+|---|---|---|---|
+| 1 | Un alumno intenta ver el proyecto de otro | Bloqueado | RLS |
+| 2 | Borra un usuario objetivo que ya tiene dolores o entrevistas | No se borra: se archiva y sus datos se conservan | Función BD (CR-09) |
+| 3 | Borra un dolor ya confirmado en entrevistas | Se archiva; las confirmaciones se conservan | Función BD |
+| 4 | Cambia frecuencia o intensidad | Los puntos se recalculan solos | Columna calculada BD + CHECK 1–5 |
+| 5 | Gasto mínimo vacío o en 0 | Meses de pista queda vacío (sin dividir entre cero) | Columna calculada BD |
+| 6 | Marca «terminado» sin completar la lista | Se permite (D-007), con aviso de lo que falta | Pantalla |
+| 7 | Una entrevista confirma un dolor de otro proyecto | Rechazado | Trigger BD |
+| 8 | Confirma el mismo dolor dos veces en una entrevista | Rechazado | UNIQUE (entrevista, dolor) |
+| 9 | Archiva un proyecto | Sale de su lista, se puede restaurar; en R5 el mentor deja de verlo | BD (activo) |
+| 10 | Archiva la idea de la que nació un proyecto | El proyecto sigue igual | FK sin cascada |
+| 11 | Edita lo mismo en dos dispositivos | Gana el último guardado de cada campo | Guardado por campo |
+| 12 | Un alumno intenta editar el contenido del libro | Bloqueado | RLS |
+| 13 | Vence la licencia (cuando exista R4) | Solo lectura | RLS + función (D-011) |

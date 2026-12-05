@@ -1,0 +1,160 @@
+{
+  "entidad": "usuario_objetivo",
+  "tabla": "usuarios_objetivo",
+  "descripcion": "Guardada desde «Desde Cero» el 2026-12-05",
+  "origen": {
+    "proyecto": "Desde Cero",
+    "fecha": "2026-12-05"
+  },
+  "campos": [
+    {
+      "nombre": "proyecto",
+      "tipo": "referencia",
+      "obligatorio": true,
+      "por_que": "Grupo del proyecto",
+      "fuente": "dueño",
+      "decision": {
+        "entidad": "proyecto",
+        "pregunta": "¿«proyecto» es tabla o lista fija?",
+        "recomendacion": {
+          "si_multiempresa": "tabla",
+          "si_no": "lista"
+        },
+        "regla": "CR-03 / CR-04"
+      }
+    },
+    {
+      "nombre": "grupo",
+      "tipo": "texto",
+      "obligatorio": true,
+      "por_que": "Grupo que conozco de cerca",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "quien_usa",
+      "tipo": "texto",
+      "obligatorio": false,
+      "por_que": "Usuario: quién usaría la solución",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "quien_paga",
+      "tipo": "texto",
+      "obligatorio": false,
+      "por_que": "Cliente: quién paga",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "puedo_llegar",
+      "tipo": "si_no",
+      "obligatorio": false,
+      "por_que": "Filtro 1: ¿puedo llegar a ellos?",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "tienen_con_que_pagar",
+      "tipo": "si_no",
+      "obligatorio": false,
+      "por_que": "Filtro 2: ¿tienen con qué pagar?",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "habilidades_sirven",
+      "tipo": "si_no",
+      "obligatorio": false,
+      "por_que": "Filtro 3: ¿mis habilidades les sirven?",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "elegido",
+      "tipo": "si_no",
+      "obligatorio": false,
+      "por_que": "Uno o dos grupos elegidos",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "por_que_elegido",
+      "tipo": "texto",
+      "obligatorio": false,
+      "por_que": "Una frase de por qué lo elegí",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "persona_nombre",
+      "tipo": "texto",
+      "obligatorio": false,
+      "por_que": "Mapa de empatía: nombre ficticio",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "persona_edad",
+      "tipo": "entero",
+      "obligatorio": false,
+      "por_que": "Mapa de empatía: edad",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "persona_lugar",
+      "tipo": "texto",
+      "obligatorio": false,
+      "por_que": "Mapa de empatía: lugar",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "persona_situacion",
+      "tipo": "texto_largo",
+      "obligatorio": false,
+      "por_que": "A qué se dedica y su situación",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "piensa_siente",
+      "tipo": "texto_largo",
+      "obligatorio": false,
+      "por_que": "Qué piensa y siente",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "ve_oye",
+      "tipo": "texto_largo",
+      "obligatorio": false,
+      "por_que": "Qué ve y oye",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "dice_hace",
+      "tipo": "texto_largo",
+      "obligatorio": false,
+      "por_que": "Qué dice y hace",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "le_frustra",
+      "tipo": "texto_largo",
+      "obligatorio": false,
+      "por_que": "Qué le frustra",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "quiere_lograr",
+      "tipo": "texto_largo",
+      "obligatorio": false,
+      "por_que": "Qué quiere lograr",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "donde_encontrarlo",
+      "tipo": "texto_largo",
+      "obligatorio": false,
+      "por_que": "Dónde lo encuentro",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "suposiciones",
+      "tipo": "texto_largo",
+      "obligatorio": false,
+      "por_que": "Partes del mapa que aún son suposiciones",
+      "fuente": "dueño"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "entidad": "entrevista_dolor",
+  "tabla": "entrevista_dolores",
+  "descripcion": "Guardada desde «Desde Cero» el 2026-12-05",
+  "origen": {
+    "proyecto": "Desde Cero",
+    "fecha": "2026-12-05"
+  },
+  "campos": [
+    {
+      "nombre": "entrevista",
+      "tipo": "referencia",
+      "obligatorio": true,
+      "por_que": "Entrevista",
+      "fuente": "dueño",
+      "decision": {
+        "entidad": "entrevista",
+        "pregunta": "¿«entrevista» es tabla o lista fija?",
+        "recomendacion": {
+          "si_multiempresa": "tabla",
+          "si_no": "lista"
+        },
+        "regla": "CR-03 / CR-04"
+      }
+    },
+    {
+      "nombre": "dolor",
+      "tipo": "referencia",
+      "obligatorio": true,
+      "por_que": "Dolor para validar",
+      "fuente": "dueño",
+      "decision": {
+        "entidad": "dolor",
+        "pregunta": "¿«dolor» es tabla o lista fija?",
+        "recomendacion": {
+          "si_multiempresa": "tabla",
+          "si_no": "lista"
+        },
+        "regla": "CR-03 / CR-04"
+      }
+    },
+    {
+      "nombre": "confirmo",
+      "tipo": "si_no",
+      "obligatorio": true,
+      "por_que": "¿Le pasó? (conteo por dolor vs meta)",
+      "fuente": "dueño"
+    }
+  ]
+}

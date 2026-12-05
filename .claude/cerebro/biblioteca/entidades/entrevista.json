@@ -1,0 +1,113 @@
+{
+  "entidad": "entrevista",
+  "tabla": "entrevistas",
+  "descripcion": "Guardada desde «Desde Cero» el 2026-12-05",
+  "origen": {
+    "proyecto": "Desde Cero",
+    "fecha": "2026-12-05"
+  },
+  "campos": [
+    {
+      "nombre": "proyecto",
+      "tipo": "referencia",
+      "obligatorio": true,
+      "por_que": "Entrevista del proyecto",
+      "fuente": "dueño",
+      "decision": {
+        "entidad": "proyecto",
+        "pregunta": "¿«proyecto» es tabla o lista fija?",
+        "recomendacion": {
+          "si_multiempresa": "tabla",
+          "si_no": "lista"
+        },
+        "regla": "CR-03 / CR-04"
+      }
+    },
+    {
+      "nombre": "usuario_objetivo",
+      "tipo": "referencia",
+      "obligatorio": true,
+      "por_que": "Grupo al que pertenece (D-019)",
+      "fuente": "dueño",
+      "decision": {
+        "entidad": "usuario_objetivo",
+        "pregunta": "¿«usuario_objetivo» es tabla o lista fija?",
+        "recomendacion": {
+          "si_multiempresa": "tabla",
+          "si_no": "lista"
+        },
+        "regla": "CR-03 / CR-04"
+      }
+    },
+    {
+      "nombre": "fecha",
+      "tipo": "fecha",
+      "obligatorio": false,
+      "por_que": "Fecha de la entrevista",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "entrevistado",
+      "tipo": "texto",
+      "obligatorio": false,
+      "por_que": "Quién o qué negocio",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "es_conocido",
+      "tipo": "si_no",
+      "obligatorio": false,
+      "por_que": "Checklist: 10 entrevistas con no amigos",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "ultima_vez",
+      "tipo": "texto",
+      "obligatorio": false,
+      "por_que": "¿Cuándo fue la última vez que te pasó?",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "cuanto_le_costo",
+      "tipo": "texto",
+      "obligatorio": false,
+      "por_que": "Dinero o tiempo",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "ha_pagado",
+      "tipo": "si_no",
+      "obligatorio": false,
+      "por_que": "¿Ha pagado por resolverlo? señal fuerte",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "que_ha_probado",
+      "tipo": "texto_largo",
+      "obligatorio": false,
+      "por_que": "Qué hizo y qué no le gustó",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "frase_textual",
+      "tipo": "texto_largo",
+      "obligatorio": false,
+      "por_que": "Frases textuales",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "sorpresa",
+      "tipo": "texto_largo",
+      "obligatorio": false,
+      "por_que": "Algo que no estaba en la lista",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "recomienda_a",
+      "tipo": "texto",
+      "obligatorio": false,
+      "por_que": "Siguiente entrevista referida",
+      "fuente": "dueño"
+    }
+  ]
+}

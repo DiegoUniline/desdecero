@@ -2366,16 +2366,128 @@
       "modulo": "cuaderno_ce",
       "texto": "Tabla avance_checklist aprobada (3 campos)",
       "origen": "dueño"
+    },
+    {
+      "id": "D-159",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Plantilla «usuario» guardada en la biblioteca (3 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-160",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Plantilla «emprendedor» guardada en la biblioteca (14 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-161",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Plantilla «idea» guardada en la biblioteca (7 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-162",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Plantilla «proyecto» guardada en la biblioteca (15 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-163",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Plantilla «usuario_objetivo» guardada en la biblioteca (20 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-164",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Plantilla «dolor» guardada en la biblioteca (10 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-165",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Plantilla «entrevista» guardada en la biblioteca (12 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-166",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Plantilla «entrevista_dolor» guardada en la biblioteca (3 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-167",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Plantilla «competidor» guardada en la biblioteca (10 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-168",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Plantilla «criterio_comparacion» guardada en la biblioteca (3 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-169",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Plantilla «calificacion_competencia» guardada en la biblioteca (3 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-170",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Plantilla «paso_metodo» guardada en la biblioteca (5 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-171",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Plantilla «ejemplo_paso» guardada en la biblioteca (4 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-172",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Plantilla «checklist_item» guardada en la biblioteca (3 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-173",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Plantilla «avance_paso» guardada en la biblioteca (5 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-174",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Plantilla «avance_checklist» guardada en la biblioteca (3 campos)",
+      "origen": "dueño"
     }
   ],
   "recetas_aplicadas": [],
   "sql_emitido": [],
   "migraciones": [],
   "contadores": {
-    "decision": 158,
+    "decision": 174,
     "pendiente": 0,
     "regla": 0,
-    "historial": 170
+    "historial": 186
   },
   "historial": [
     {
@@ -4659,6 +4771,150 @@
       "comando": "aprobar",
       "args": {
         "tabla": "avance_checklist"
+      }
+    },
+    {
+      "n": 171,
+      "fecha": "2026-12-05",
+      "comando": "guardar-plantilla",
+      "args": {
+        "tabla": "usuarios",
+        "reemplazar": false
+      }
+    },
+    {
+      "n": 172,
+      "fecha": "2026-12-05",
+      "comando": "guardar-plantilla",
+      "args": {
+        "tabla": "perfiles_emprendedor",
+        "reemplazar": false
+      }
+    },
+    {
+      "n": 173,
+      "fecha": "2026-12-05",
+      "comando": "guardar-plantilla",
+      "args": {
+        "tabla": "ideas",
+        "reemplazar": false
+      }
+    },
+    {
+      "n": 174,
+      "fecha": "2026-12-05",
+      "comando": "guardar-plantilla",
+      "args": {
+        "tabla": "proyectos",
+        "reemplazar": false
+      }
+    },
+    {
+      "n": 175,
+      "fecha": "2026-12-05",
+      "comando": "guardar-plantilla",
+      "args": {
+        "tabla": "usuarios_objetivo",
+        "reemplazar": false
+      }
+    },
+    {
+      "n": 176,
+      "fecha": "2026-12-05",
+      "comando": "guardar-plantilla",
+      "args": {
+        "tabla": "dolores",
+        "reemplazar": false
+      }
+    },
+    {
+      "n": 177,
+      "fecha": "2026-12-05",
+      "comando": "guardar-plantilla",
+      "args": {
+        "tabla": "entrevistas",
+        "reemplazar": false
+      }
+    },
+    {
+      "n": 178,
+      "fecha": "2026-12-05",
+      "comando": "guardar-plantilla",
+      "args": {
+        "tabla": "entrevista_dolores",
+        "reemplazar": false
+      }
+    },
+    {
+      "n": 179,
+      "fecha": "2026-12-05",
+      "comando": "guardar-plantilla",
+      "args": {
+        "tabla": "competidores",
+        "reemplazar": false
+      }
+    },
+    {
+      "n": 180,
+      "fecha": "2026-12-05",
+      "comando": "guardar-plantilla",
+      "args": {
+        "tabla": "criterios_comparacion",
+        "reemplazar": false
+      }
+    },
+    {
+      "n": 181,
+      "fecha": "2026-12-05",
+      "comando": "guardar-plantilla",
+      "args": {
+        "tabla": "calificaciones_competencia",
+        "reemplazar": false
+      }
+    },
+    {
+      "n": 182,
+      "fecha": "2026-12-05",
+      "comando": "guardar-plantilla",
+      "args": {
+        "tabla": "pasos_metodo",
+        "reemplazar": false
+      }
+    },
+    {
+      "n": 183,
+      "fecha": "2026-12-05",
+      "comando": "guardar-plantilla",
+      "args": {
+        "tabla": "ejemplos_paso",
+        "reemplazar": false
+      }
+    },
+    {
+      "n": 184,
+      "fecha": "2026-12-05",
+      "comando": "guardar-plantilla",
+      "args": {
+        "tabla": "checklist_items",
+        "reemplazar": false
+      }
+    },
+    {
+      "n": 185,
+      "fecha": "2026-12-05",
+      "comando": "guardar-plantilla",
+      "args": {
+        "tabla": "avance_pasos",
+        "reemplazar": false
+      }
+    },
+    {
+      "n": 186,
+      "fecha": "2026-12-05",
+      "comando": "guardar-plantilla",
+      "args": {
+        "tabla": "avance_checklist",
+        "reemplazar": false
       }
     }
   ]
