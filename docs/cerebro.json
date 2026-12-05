@@ -83,7 +83,7 @@
     "perfiles_emprendedor": {
       "entidad": "emprendedor",
       "modulo": "cuaderno_ce",
-      "estado": "propuesta",
+      "estado": "aprobada",
       "origen": "dueño",
       "campos": [
         {
@@ -92,7 +92,7 @@
           "obligatorio": false,
           "por_que": "Libro paso 1: inventario de habilidades técnicas",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "habilidades_personales",
@@ -100,7 +100,7 @@
           "obligatorio": false,
           "por_que": "Libro paso 1: inventario de habilidades personales",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "para_que_me_buscan",
@@ -108,7 +108,7 @@
           "obligatorio": false,
           "por_que": "Libro paso 1: respuestas de 3 personas a ¿para qué me buscarías?",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "pasion",
@@ -116,7 +116,7 @@
           "obligatorio": false,
           "por_que": "Libro paso 1: lo que me apasiona y 3 evidencias",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "fortalezas",
@@ -124,7 +124,7 @@
           "obligatorio": false,
           "por_que": "FODA: lo que sé hacer mejor que la mayoría",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "debilidades",
@@ -132,7 +132,7 @@
           "obligatorio": false,
           "por_que": "FODA: lo que me cuesta o no sé",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "oportunidades",
@@ -140,7 +140,7 @@
           "obligatorio": false,
           "por_que": "FODA: lo que pasa afuera y me favorece",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "amenazas",
@@ -148,7 +148,7 @@
           "obligatorio": false,
           "por_que": "FODA: lo que pasa afuera y me pone en riesgo",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "horas_semana",
@@ -156,7 +156,7 @@
           "obligatorio": false,
           "por_que": "Horas reales disponibles por semana",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "dinero_arriesgable",
@@ -164,7 +164,7 @@
           "obligatorio": false,
           "por_que": "Dinero que puedo arriesgar sin afectar a mi familia",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "gasto_minimo_mensual",
@@ -172,7 +172,7 @@
           "obligatorio": false,
           "por_que": "Gasto mínimo mensual para vivir",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "meses_pista",
@@ -180,7 +180,7 @@
           "obligatorio": false,
           "por_que": "CALCULADO en BD: dinero_arriesgable / gasto_minimo_mensual (no editable)",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "conclusion",
@@ -188,7 +188,7 @@
           "obligatorio": false,
           "por_que": "Mayor ventaja y lo que me puede frenar, en una línea",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "usuario_id",
@@ -196,7 +196,7 @@
           "obligatorio": true,
           "por_que": "Dueño del perfil; uno por alumno (D-018)",
           "fuente": "dueño",
-          "estado": "propuesto",
+          "estado": "aprobado",
           "unico": true,
           "ref": "usuarios"
         }
@@ -206,7 +206,7 @@
     "usuarios": {
       "entidad": "usuario",
       "modulo": "cuaderno_ce",
-      "estado": "propuesta",
+      "estado": "aprobada",
       "origen": "dueño",
       "campos": [
         {
@@ -215,7 +215,7 @@
           "obligatorio": true,
           "por_que": "Base fija CR: nombre del usuario",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "telefono",
@@ -223,7 +223,7 @@
           "obligatorio": false,
           "por_que": "Base fija CR: teléfono",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "foto",
@@ -231,7 +231,7 @@
           "obligatorio": false,
           "por_que": "Base fija CR: foto (Storage)",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         }
       ],
       "unicos": []
@@ -239,7 +239,7 @@
     "ideas": {
       "entidad": "idea",
       "modulo": "cuaderno_ce",
-      "estado": "propuesta",
+      "estado": "aprobada",
       "origen": "dueño",
       "campos": [
         {
@@ -248,7 +248,7 @@
           "obligatorio": true,
           "por_que": "Las ideas son del alumno (D-018)",
           "fuente": "dueño",
-          "estado": "propuesto",
+          "estado": "aprobado",
           "ref": "usuarios"
         },
         {
@@ -257,7 +257,7 @@
           "obligatorio": true,
           "por_que": "La idea de negocio",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "lo_se_hacer",
@@ -265,7 +265,7 @@
           "obligatorio": false,
           "por_que": "Tres Sí: talento",
           "fuente": "dueño",
-          "estado": "propuesto",
+          "estado": "aprobado",
           "valores": [
             "si",
             "no"
@@ -277,7 +277,7 @@
           "obligatorio": false,
           "por_que": "Tres Sí: pasión",
           "fuente": "dueño",
-          "estado": "propuesto",
+          "estado": "aprobado",
           "valores": [
             "si",
             "no"
@@ -289,7 +289,7 @@
           "obligatorio": false,
           "por_que": "Tres Sí: mercado; el paso 4 lo confirma",
           "fuente": "dueño",
-          "estado": "propuesto",
+          "estado": "aprobado",
           "valores": [
             "si",
             "no",
@@ -302,7 +302,7 @@
           "obligatorio": false,
           "por_que": "Explicación de cada respuesta (ej. No: nadie las compró)",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "resultado",
@@ -310,7 +310,7 @@
           "obligatorio": false,
           "por_que": "CALCULADO en BD desde las tres respuestas (libro p.12); no editable",
           "fuente": "dueño",
-          "estado": "propuesto",
+          "estado": "aprobado",
           "valores": [
             "pasatiempo",
             "chamba_que_cansa",
@@ -326,7 +326,7 @@
     "proyectos": {
       "entidad": "proyecto",
       "modulo": "cuaderno_ce",
-      "estado": "propuesta",
+      "estado": "aprobada",
       "origen": "dueño",
       "campos": [
         {
@@ -335,7 +335,7 @@
           "obligatorio": true,
           "por_que": "El proyecto es del alumno",
           "fuente": "dueño",
-          "estado": "propuesto",
+          "estado": "aprobado",
           "ref": "usuarios"
         },
         {
@@ -344,7 +344,7 @@
           "obligatorio": false,
           "por_que": "Idea de la que nació (D-018)",
           "fuente": "dueño",
-          "estado": "propuesto",
+          "estado": "aprobado",
           "ref": "ideas"
         },
         {
@@ -353,7 +353,7 @@
           "obligatorio": true,
           "por_que": "Nombre del proyecto",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "descripcion",
@@ -361,7 +361,7 @@
           "obligatorio": false,
           "por_que": "De qué trata",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "dolores_afirmaciones",
@@ -369,7 +369,7 @@
           "obligatorio": false,
           "por_que": "Paso 4: 3 dolores como afirmaciones comprobables",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "meta_confirman",
@@ -377,7 +377,7 @@
           "obligatorio": false,
           "por_que": "Paso 4: meta, cuántos deben confirmar el dolor (editable libre, D-020)",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "meta_entrevistas",
@@ -385,7 +385,7 @@
           "obligatorio": false,
           "por_que": "Paso 4: de cuántos entrevistados",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "guion_entrevista",
@@ -393,7 +393,7 @@
           "obligatorio": false,
           "por_que": "Paso 4: guion de entrevista",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "decision_validacion",
@@ -401,7 +401,7 @@
           "obligatorio": false,
           "por_que": "Paso 4: decisión",
           "fuente": "dueño",
-          "estado": "propuesto",
+          "estado": "aprobado",
           "valores": [
             "seguir",
             "ajustar_dolor",
@@ -414,7 +414,7 @@
           "obligatorio": false,
           "por_que": "Paso 5 matriz 4 acciones: eliminar",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "accion_reducir",
@@ -422,7 +422,7 @@
           "obligatorio": false,
           "por_que": "Paso 5 matriz 4 acciones: reducir",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "accion_incrementar",
@@ -430,7 +430,7 @@
           "obligatorio": false,
           "por_que": "Paso 5 matriz 4 acciones: incrementar",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "accion_crear",
@@ -438,7 +438,7 @@
           "obligatorio": false,
           "por_que": "Paso 5 matriz 4 acciones: crear",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "amenazas_competencia",
@@ -446,7 +446,7 @@
           "obligatorio": false,
           "por_que": "Paso 5: tres amenazas",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "oportunidades_competencia",
@@ -454,7 +454,7 @@
           "obligatorio": false,
           "por_que": "Paso 5: tres oportunidades",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         }
       ],
       "unicos": []
@@ -462,7 +462,7 @@
     "usuarios_objetivo": {
       "entidad": "usuario_objetivo",
       "modulo": "cuaderno_ce",
-      "estado": "propuesta",
+      "estado": "aprobada",
       "origen": "dueño",
       "campos": [
         {
@@ -471,7 +471,7 @@
           "obligatorio": true,
           "por_que": "Grupo del proyecto",
           "fuente": "dueño",
-          "estado": "propuesto",
+          "estado": "aprobado",
           "ref": "proyectos"
         },
         {
@@ -480,7 +480,7 @@
           "obligatorio": true,
           "por_que": "Grupo que conozco de cerca",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "quien_usa",
@@ -488,7 +488,7 @@
           "obligatorio": false,
           "por_que": "Usuario: quién usaría la solución",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "quien_paga",
@@ -496,7 +496,7 @@
           "obligatorio": false,
           "por_que": "Cliente: quién paga",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "puedo_llegar",
@@ -504,7 +504,7 @@
           "obligatorio": false,
           "por_que": "Filtro 1: ¿puedo llegar a ellos?",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "tienen_con_que_pagar",
@@ -512,7 +512,7 @@
           "obligatorio": false,
           "por_que": "Filtro 2: ¿tienen con qué pagar?",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "habilidades_sirven",
@@ -520,7 +520,7 @@
           "obligatorio": false,
           "por_que": "Filtro 3: ¿mis habilidades les sirven?",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "elegido",
@@ -528,7 +528,7 @@
           "obligatorio": false,
           "por_que": "Uno o dos grupos elegidos",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "por_que_elegido",
@@ -536,7 +536,7 @@
           "obligatorio": false,
           "por_que": "Una frase de por qué lo elegí",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "persona_nombre",
@@ -544,7 +544,7 @@
           "obligatorio": false,
           "por_que": "Mapa de empatía: nombre ficticio",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "persona_edad",
@@ -552,7 +552,7 @@
           "obligatorio": false,
           "por_que": "Mapa de empatía: edad",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "persona_lugar",
@@ -560,7 +560,7 @@
           "obligatorio": false,
           "por_que": "Mapa de empatía: lugar",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "persona_situacion",
@@ -568,7 +568,7 @@
           "obligatorio": false,
           "por_que": "A qué se dedica y su situación",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "piensa_siente",
@@ -576,7 +576,7 @@
           "obligatorio": false,
           "por_que": "Qué piensa y siente",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "ve_oye",
@@ -584,7 +584,7 @@
           "obligatorio": false,
           "por_que": "Qué ve y oye",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "dice_hace",
@@ -592,7 +592,7 @@
           "obligatorio": false,
           "por_que": "Qué dice y hace",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "le_frustra",
@@ -600,7 +600,7 @@
           "obligatorio": false,
           "por_que": "Qué le frustra",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "quiere_lograr",
@@ -608,7 +608,7 @@
           "obligatorio": false,
           "por_que": "Qué quiere lograr",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "donde_encontrarlo",
@@ -616,7 +616,7 @@
           "obligatorio": false,
           "por_que": "Dónde lo encuentro",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "suposiciones",
@@ -624,7 +624,7 @@
           "obligatorio": false,
           "por_que": "Partes del mapa que aún son suposiciones",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         }
       ],
       "unicos": []
@@ -632,7 +632,7 @@
     "dolores": {
       "entidad": "dolor",
       "modulo": "cuaderno_ce",
-      "estado": "propuesta",
+      "estado": "aprobada",
       "origen": "dueño",
       "campos": [
         {
@@ -641,7 +641,7 @@
           "obligatorio": true,
           "por_que": "Dolor del proyecto",
           "fuente": "dueño",
-          "estado": "propuesto",
+          "estado": "aprobado",
           "ref": "proyectos"
         },
         {
@@ -650,7 +650,7 @@
           "obligatorio": true,
           "por_que": "Grupo al que pertenece el dolor (D-019)",
           "fuente": "dueño",
-          "estado": "propuesto",
+          "estado": "aprobado",
           "ref": "usuarios_objetivo"
         },
         {
@@ -659,7 +659,7 @@
           "obligatorio": true,
           "por_que": "En palabras del usuario",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "consecuencia",
@@ -667,7 +667,7 @@
           "obligatorio": false,
           "por_que": "Consecuencia concreta",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "lo_que_ya_intento",
@@ -675,7 +675,7 @@
           "obligatorio": false,
           "por_que": "Qué hace hoy para resolverlo",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "cuanto_le_cuesta",
@@ -683,7 +683,7 @@
           "obligatorio": false,
           "por_que": "Dinero, tiempo o tranquilidad (Anexo A)",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "frecuencia",
@@ -691,7 +691,7 @@
           "obligatorio": false,
           "por_que": "1 a 5: cada cuánto pasa (CHECK 1-5)",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "intensidad",
@@ -699,7 +699,7 @@
           "obligatorio": false,
           "por_que": "1 a 5: cuánto le cuesta cuando pasa (CHECK 1-5)",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "puntos",
@@ -707,7 +707,7 @@
           "obligatorio": false,
           "por_que": "CALCULADO en BD: frecuencia x intensidad (1-25); ≥16 se paga, <9 molestia",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "para_validar",
@@ -715,7 +715,7 @@
           "obligatorio": false,
           "por_que": "Top 3 elegidos para el paso 4",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         }
       ],
       "unicos": []
@@ -723,7 +723,7 @@
     "entrevistas": {
       "entidad": "entrevista",
       "modulo": "cuaderno_ce",
-      "estado": "propuesta",
+      "estado": "aprobada",
       "origen": "dueño",
       "campos": [
         {
@@ -732,7 +732,7 @@
           "obligatorio": true,
           "por_que": "Entrevista del proyecto",
           "fuente": "dueño",
-          "estado": "propuesto",
+          "estado": "aprobado",
           "ref": "proyectos"
         },
         {
@@ -741,7 +741,7 @@
           "obligatorio": true,
           "por_que": "Grupo al que pertenece (D-019)",
           "fuente": "dueño",
-          "estado": "propuesto",
+          "estado": "aprobado",
           "ref": "usuarios_objetivo"
         },
         {
@@ -750,7 +750,7 @@
           "obligatorio": false,
           "por_que": "Fecha de la entrevista",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "entrevistado",
@@ -758,7 +758,7 @@
           "obligatorio": false,
           "por_que": "Quién o qué negocio",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "es_conocido",
@@ -766,7 +766,7 @@
           "obligatorio": false,
           "por_que": "Checklist: 10 entrevistas con no amigos",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "ultima_vez",
@@ -774,7 +774,7 @@
           "obligatorio": false,
           "por_que": "¿Cuándo fue la última vez que te pasó?",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "cuanto_le_costo",
@@ -782,7 +782,7 @@
           "obligatorio": false,
           "por_que": "Dinero o tiempo",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "ha_pagado",
@@ -790,7 +790,7 @@
           "obligatorio": false,
           "por_que": "¿Ha pagado por resolverlo? señal fuerte",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "que_ha_probado",
@@ -798,7 +798,7 @@
           "obligatorio": false,
           "por_que": "Qué hizo y qué no le gustó",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "frase_textual",
@@ -806,7 +806,7 @@
           "obligatorio": false,
           "por_que": "Frases textuales",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "sorpresa",
@@ -814,7 +814,7 @@
           "obligatorio": false,
           "por_que": "Algo que no estaba en la lista",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "recomienda_a",
@@ -822,7 +822,7 @@
           "obligatorio": false,
           "por_que": "Siguiente entrevista referida",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         }
       ],
       "unicos": []
@@ -830,7 +830,7 @@
     "entrevista_dolores": {
       "entidad": "entrevista_dolor",
       "modulo": "cuaderno_ce",
-      "estado": "propuesta",
+      "estado": "aprobada",
       "origen": "dueño",
       "campos": [
         {
@@ -839,7 +839,7 @@
           "obligatorio": true,
           "por_que": "Entrevista",
           "fuente": "dueño",
-          "estado": "propuesto",
+          "estado": "aprobado",
           "ref": "entrevistas"
         },
         {
@@ -848,7 +848,7 @@
           "obligatorio": true,
           "por_que": "Dolor para validar",
           "fuente": "dueño",
-          "estado": "propuesto",
+          "estado": "aprobado",
           "ref": "dolores"
         },
         {
@@ -857,7 +857,7 @@
           "obligatorio": true,
           "por_que": "¿Le pasó? (conteo por dolor vs meta)",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         }
       ],
       "unicos": []
@@ -865,7 +865,7 @@
     "competidores": {
       "entidad": "competidor",
       "modulo": "cuaderno_ce",
-      "estado": "propuesta",
+      "estado": "aprobada",
       "origen": "dueño",
       "campos": [
         {
@@ -874,7 +874,7 @@
           "obligatorio": true,
           "por_que": "Competidor del proyecto",
           "fuente": "dueño",
-          "estado": "propuesto",
+          "estado": "aprobado",
           "ref": "proyectos"
         },
         {
@@ -883,7 +883,7 @@
           "obligatorio": true,
           "por_que": "Nombre del competidor o alternativa",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "tipo",
@@ -891,7 +891,7 @@
           "obligatorio": true,
           "por_que": "Libro: directa, indirecta, alternativa (no hacer nada)",
           "fuente": "dueño",
-          "estado": "propuesto",
+          "estado": "aprobado",
           "valores": [
             "directa",
             "indirecta",
@@ -904,7 +904,7 @@
           "obligatorio": false,
           "por_que": "Qué ofrece",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "precio",
@@ -912,7 +912,7 @@
           "obligatorio": false,
           "por_que": "Cuánto cobra",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "como_vende",
@@ -920,7 +920,7 @@
           "obligatorio": false,
           "por_que": "Cómo llega a sus clientes",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "que_hace_bien",
@@ -928,7 +928,7 @@
           "obligatorio": false,
           "por_que": "Qué hace bien",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "que_le_falta",
@@ -936,7 +936,7 @@
           "obligatorio": false,
           "por_que": "Qué le falta",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "que_dicen_clientes",
@@ -944,7 +944,7 @@
           "obligatorio": false,
           "por_que": "Reseñas y quejas",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "le_compre",
@@ -952,7 +952,7 @@
           "obligatorio": false,
           "por_que": "Cómprale a uno",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         }
       ],
       "unicos": []
@@ -960,7 +960,7 @@
     "criterios_comparacion": {
       "entidad": "criterio_comparacion",
       "modulo": "cuaderno_ce",
-      "estado": "propuesta",
+      "estado": "aprobada",
       "origen": "dueño",
       "campos": [
         {
@@ -969,7 +969,7 @@
           "obligatorio": true,
           "por_que": "Criterio del proyecto",
           "fuente": "dueño",
-          "estado": "propuesto",
+          "estado": "aprobado",
           "ref": "proyectos"
         },
         {
@@ -978,7 +978,7 @@
           "obligatorio": true,
           "por_que": "Lo que le importa al usuario",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "mi_oferta",
@@ -986,7 +986,7 @@
           "obligatorio": false,
           "por_que": "Tú: lo que pretendes ofrecer",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         }
       ],
       "unicos": []
@@ -994,7 +994,7 @@
     "calificaciones_competencia": {
       "entidad": "calificacion_competencia",
       "modulo": "cuaderno_ce",
-      "estado": "propuesta",
+      "estado": "aprobada",
       "origen": "dueño",
       "campos": [
         {
@@ -1003,7 +1003,7 @@
           "obligatorio": true,
           "por_que": "Criterio",
           "fuente": "dueño",
-          "estado": "propuesto",
+          "estado": "aprobado",
           "ref": "criterios_comparacion"
         },
         {
@@ -1012,7 +1012,7 @@
           "obligatorio": true,
           "por_que": "Competidor",
           "fuente": "dueño",
-          "estado": "propuesto",
+          "estado": "aprobado",
           "ref": "competidores"
         },
         {
@@ -1021,12 +1021,237 @@
           "obligatorio": false,
           "por_que": "Libro: bien/regular/mal",
           "fuente": "dueño",
-          "estado": "propuesto",
+          "estado": "aprobado",
           "valores": [
             "bien",
             "regular",
             "mal"
           ]
+        }
+      ],
+      "unicos": []
+    },
+    "pasos_metodo": {
+      "entidad": "paso_metodo",
+      "modulo": "cuaderno_ce",
+      "estado": "aprobada",
+      "origen": "dueño",
+      "campos": [
+        {
+          "nombre": "numero",
+          "tipo": "entero",
+          "obligatorio": true,
+          "por_que": "1 a 12",
+          "fuente": "dueño",
+          "estado": "aprobado",
+          "unico": true
+        },
+        {
+          "nombre": "etapa",
+          "tipo": "lista",
+          "obligatorio": true,
+          "por_que": "Etapa del libro",
+          "fuente": "dueño",
+          "estado": "aprobado",
+          "valores": [
+            "C",
+            "E",
+            "R",
+            "O",
+            "GO"
+          ]
+        },
+        {
+          "nombre": "titulo",
+          "tipo": "texto",
+          "obligatorio": true,
+          "por_que": "Título del paso",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        },
+        {
+          "nombre": "pregunta",
+          "tipo": "texto",
+          "obligatorio": false,
+          "por_que": "La pregunta del paso",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        },
+        {
+          "nombre": "idea_clave",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "La idea clave",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        }
+      ],
+      "unicos": []
+    },
+    "ejemplos_paso": {
+      "entidad": "ejemplo_paso",
+      "modulo": "cuaderno_ce",
+      "estado": "aprobada",
+      "origen": "dueño",
+      "campos": [
+        {
+          "nombre": "paso_id",
+          "tipo": "referencia",
+          "obligatorio": true,
+          "por_que": "Paso",
+          "fuente": "dueño",
+          "estado": "aprobado",
+          "ref": "pasos_metodo"
+        },
+        {
+          "nombre": "caso",
+          "tipo": "texto",
+          "obligatorio": true,
+          "por_que": "Carlos, Fernanda, Lucía, doña Rosa",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        },
+        {
+          "nombre": "texto",
+          "tipo": "texto_largo",
+          "obligatorio": true,
+          "por_que": "Texto del ejemplo",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        },
+        {
+          "nombre": "orden",
+          "tipo": "entero",
+          "obligatorio": false,
+          "por_que": "Orden",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        }
+      ],
+      "unicos": []
+    },
+    "checklist_items": {
+      "entidad": "checklist_item",
+      "modulo": "cuaderno_ce",
+      "estado": "aprobada",
+      "origen": "dueño",
+      "campos": [
+        {
+          "nombre": "paso_id",
+          "tipo": "referencia",
+          "obligatorio": true,
+          "por_que": "Paso",
+          "fuente": "dueño",
+          "estado": "aprobado",
+          "ref": "pasos_metodo"
+        },
+        {
+          "nombre": "texto",
+          "tipo": "texto",
+          "obligatorio": true,
+          "por_que": "Renglón del checklist",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        },
+        {
+          "nombre": "orden",
+          "tipo": "entero",
+          "obligatorio": false,
+          "por_que": "Orden",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        }
+      ],
+      "unicos": []
+    },
+    "avance_pasos": {
+      "entidad": "avance_paso",
+      "modulo": "cuaderno_ce",
+      "estado": "aprobada",
+      "origen": "dueño",
+      "campos": [
+        {
+          "nombre": "usuario_id",
+          "tipo": "referencia",
+          "obligatorio": true,
+          "por_que": "Alumno",
+          "fuente": "dueño",
+          "estado": "aprobado",
+          "ref": "usuarios"
+        },
+        {
+          "nombre": "proyecto_id",
+          "tipo": "referencia",
+          "obligatorio": false,
+          "por_que": "Vacío en paso 1 (D-018)",
+          "fuente": "dueño",
+          "estado": "aprobado",
+          "ref": "proyectos"
+        },
+        {
+          "nombre": "paso_id",
+          "tipo": "referencia",
+          "obligatorio": true,
+          "por_que": "Paso",
+          "fuente": "dueño",
+          "estado": "aprobado",
+          "ref": "pasos_metodo"
+        },
+        {
+          "nombre": "estado",
+          "tipo": "lista",
+          "obligatorio": true,
+          "por_que": "Estado del paso (no bloquea, D-007)",
+          "fuente": "dueño",
+          "estado": "aprobado",
+          "valores": [
+            "sin_iniciar",
+            "en_progreso",
+            "terminado"
+          ]
+        },
+        {
+          "nombre": "terminado_at",
+          "tipo": "fecha_hora",
+          "obligatorio": false,
+          "por_que": "Cuándo lo terminó",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        }
+      ],
+      "unicos": []
+    },
+    "avance_checklist": {
+      "entidad": "avance_checklist",
+      "modulo": "cuaderno_ce",
+      "estado": "aprobada",
+      "origen": "dueño",
+      "campos": [
+        {
+          "nombre": "avance_paso_id",
+          "tipo": "referencia",
+          "obligatorio": true,
+          "por_que": "Avance del paso",
+          "fuente": "dueño",
+          "estado": "aprobado",
+          "ref": "avance_pasos"
+        },
+        {
+          "nombre": "checklist_item_id",
+          "tipo": "referencia",
+          "obligatorio": true,
+          "por_que": "Renglón",
+          "fuente": "dueño",
+          "estado": "aprobado",
+          "ref": "checklist_items"
+        },
+        {
+          "nombre": "marcado",
+          "tipo": "si_no",
+          "obligatorio": true,
+          "por_que": "Marcado",
+          "fuente": "dueño",
+          "estado": "aprobado"
         }
       ],
       "unicos": []
@@ -1854,16 +2079,303 @@
       "modulo": "cuaderno_ce",
       "texto": "calificaciones_competencia: agregar calificacion (lista) — Libro: bien/regular/mal",
       "origen": "dueño"
+    },
+    {
+      "id": "D-118",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla nueva pasos_metodo (paso_metodo) — Contenido del libro (catálogo del sistema, sin empresa): 12 pasos",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-119",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "pasos_metodo: agregar numero (entero) — 1 a 12",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-120",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "pasos_metodo: agregar etapa (lista) — Etapa del libro",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-121",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "pasos_metodo: agregar titulo (texto) — Título del paso",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-122",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "pasos_metodo: agregar pregunta (texto) — La pregunta del paso",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-123",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "pasos_metodo: agregar idea_clave (texto_largo) — La idea clave",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-124",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla nueva ejemplos_paso (ejemplo_paso) — Ejemplos del libro por plantilla (D-012)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-125",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "ejemplos_paso: agregar paso_id (referencia) — Paso",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-126",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "ejemplos_paso: agregar caso (texto) — Carlos, Fernanda, Lucía, doña Rosa",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-127",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "ejemplos_paso: agregar texto (texto_largo) — Texto del ejemplo",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-128",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "ejemplos_paso: agregar orden (entero) — Orden",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-129",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla nueva checklist_items (checklist_item) — Sabes que terminaste cuando… (catálogo del sistema)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-130",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "checklist_items: agregar paso_id (referencia) — Paso",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-131",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "checklist_items: agregar texto (texto) — Renglón del checklist",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-132",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "checklist_items: agregar orden (entero) — Orden",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-133",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla nueva avance_pasos (avance_paso) — Avance del alumno por paso (D-007); paso 1 sin proyecto (D-018)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-134",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "avance_pasos: agregar usuario_id (referencia) — Alumno",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-135",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "avance_pasos: agregar proyecto_id (referencia) — Vacío en paso 1 (D-018)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-136",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "avance_pasos: agregar paso_id (referencia) — Paso",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-137",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "avance_pasos: agregar estado (lista) — Estado del paso (no bloquea, D-007)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-138",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "avance_pasos: agregar terminado_at (fecha_hora) — Cuándo lo terminó",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-139",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla nueva avance_checklist (avance_checklist) — Casillas marcadas del checklist",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-140",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "avance_checklist: agregar avance_paso_id (referencia) — Avance del paso",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-141",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "avance_checklist: agregar checklist_item_id (referencia) — Renglón",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-142",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "avance_checklist: agregar marcado (si_no) — Marcado",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-143",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla usuarios aprobada (3 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-144",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla perfiles_emprendedor aprobada (14 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-145",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla ideas aprobada (7 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-146",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla proyectos aprobada (15 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-147",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla usuarios_objetivo aprobada (20 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-148",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla dolores aprobada (10 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-149",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla entrevistas aprobada (12 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-150",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla entrevista_dolores aprobada (3 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-151",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla competidores aprobada (10 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-152",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla criterios_comparacion aprobada (3 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-153",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla calificaciones_competencia aprobada (3 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-154",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla pasos_metodo aprobada (5 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-155",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla ejemplos_paso aprobada (4 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-156",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla checklist_items aprobada (3 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-157",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla avance_pasos aprobada (5 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-158",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla avance_checklist aprobada (3 campos)",
+      "origen": "dueño"
     }
   ],
   "recetas_aplicadas": [],
   "sql_emitido": [],
   "migraciones": [],
   "contadores": {
-    "decision": 117,
+    "decision": 158,
     "pendiente": 0,
     "regla": 0,
-    "historial": 129
+    "historial": 170
   },
   "historial": [
     {
@@ -3664,6 +4176,489 @@
         "ref": null,
         "de": null,
         "valores": "bien,regular,mal"
+      }
+    },
+    {
+      "n": 130,
+      "fecha": "2026-12-05",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "pasos_metodo",
+        "entidad": "paso_metodo",
+        "modulo": "cuaderno_ce",
+        "por_que": "Contenido del libro (catálogo del sistema, sin empresa): 12 pasos"
+      }
+    },
+    {
+      "n": 131,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "pasos_metodo",
+        "campo": "numero",
+        "tipo": "entero",
+        "obligatorio": true,
+        "por_que": "1 a 12",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 132,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "pasos_metodo",
+        "campo": "etapa",
+        "tipo": "lista",
+        "obligatorio": true,
+        "por_que": "Etapa del libro",
+        "ref": null,
+        "de": null,
+        "valores": "C,E,R,O,GO"
+      }
+    },
+    {
+      "n": 133,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "pasos_metodo",
+        "campo": "titulo",
+        "tipo": "texto",
+        "obligatorio": true,
+        "por_que": "Título del paso",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 134,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "pasos_metodo",
+        "campo": "pregunta",
+        "tipo": "texto",
+        "obligatorio": false,
+        "por_que": "La pregunta del paso",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 135,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "pasos_metodo",
+        "campo": "idea_clave",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "La idea clave",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 136,
+      "fecha": "2026-12-05",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "ejemplos_paso",
+        "entidad": "ejemplo_paso",
+        "modulo": "cuaderno_ce",
+        "por_que": "Ejemplos del libro por plantilla (D-012)"
+      }
+    },
+    {
+      "n": 137,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "ejemplos_paso",
+        "campo": "paso_id",
+        "tipo": "referencia",
+        "obligatorio": true,
+        "por_que": "Paso",
+        "ref": "pasos_metodo",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 138,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "ejemplos_paso",
+        "campo": "caso",
+        "tipo": "texto",
+        "obligatorio": true,
+        "por_que": "Carlos, Fernanda, Lucía, doña Rosa",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 139,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "ejemplos_paso",
+        "campo": "texto",
+        "tipo": "texto_largo",
+        "obligatorio": true,
+        "por_que": "Texto del ejemplo",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 140,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "ejemplos_paso",
+        "campo": "orden",
+        "tipo": "entero",
+        "obligatorio": false,
+        "por_que": "Orden",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 141,
+      "fecha": "2026-12-05",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "checklist_items",
+        "entidad": "checklist_item",
+        "modulo": "cuaderno_ce",
+        "por_que": "Sabes que terminaste cuando… (catálogo del sistema)"
+      }
+    },
+    {
+      "n": 142,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "checklist_items",
+        "campo": "paso_id",
+        "tipo": "referencia",
+        "obligatorio": true,
+        "por_que": "Paso",
+        "ref": "pasos_metodo",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 143,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "checklist_items",
+        "campo": "texto",
+        "tipo": "texto",
+        "obligatorio": true,
+        "por_que": "Renglón del checklist",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 144,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "checklist_items",
+        "campo": "orden",
+        "tipo": "entero",
+        "obligatorio": false,
+        "por_que": "Orden",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 145,
+      "fecha": "2026-12-05",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "avance_pasos",
+        "entidad": "avance_paso",
+        "modulo": "cuaderno_ce",
+        "por_que": "Avance del alumno por paso (D-007); paso 1 sin proyecto (D-018)"
+      }
+    },
+    {
+      "n": 146,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "avance_pasos",
+        "campo": "usuario_id",
+        "tipo": "referencia",
+        "obligatorio": true,
+        "por_que": "Alumno",
+        "ref": "usuarios",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 147,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "avance_pasos",
+        "campo": "proyecto_id",
+        "tipo": "referencia",
+        "obligatorio": false,
+        "por_que": "Vacío en paso 1 (D-018)",
+        "ref": "proyectos",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 148,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "avance_pasos",
+        "campo": "paso_id",
+        "tipo": "referencia",
+        "obligatorio": true,
+        "por_que": "Paso",
+        "ref": "pasos_metodo",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 149,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "avance_pasos",
+        "campo": "estado",
+        "tipo": "lista",
+        "obligatorio": true,
+        "por_que": "Estado del paso (no bloquea, D-007)",
+        "ref": null,
+        "de": null,
+        "valores": "sin_iniciar,en_progreso,terminado"
+      }
+    },
+    {
+      "n": 150,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "avance_pasos",
+        "campo": "terminado_at",
+        "tipo": "fecha_hora",
+        "obligatorio": false,
+        "por_que": "Cuándo lo terminó",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 151,
+      "fecha": "2026-12-05",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "avance_checklist",
+        "entidad": "avance_checklist",
+        "modulo": "cuaderno_ce",
+        "por_que": "Casillas marcadas del checklist"
+      }
+    },
+    {
+      "n": 152,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "avance_checklist",
+        "campo": "avance_paso_id",
+        "tipo": "referencia",
+        "obligatorio": true,
+        "por_que": "Avance del paso",
+        "ref": "avance_pasos",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 153,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "avance_checklist",
+        "campo": "checklist_item_id",
+        "tipo": "referencia",
+        "obligatorio": true,
+        "por_que": "Renglón",
+        "ref": "checklist_items",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 154,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "avance_checklist",
+        "campo": "marcado",
+        "tipo": "si_no",
+        "obligatorio": true,
+        "por_que": "Marcado",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 155,
+      "fecha": "2026-12-05",
+      "comando": "aprobar",
+      "args": {
+        "tabla": "usuarios"
+      }
+    },
+    {
+      "n": 156,
+      "fecha": "2026-12-05",
+      "comando": "aprobar",
+      "args": {
+        "tabla": "perfiles_emprendedor"
+      }
+    },
+    {
+      "n": 157,
+      "fecha": "2026-12-05",
+      "comando": "aprobar",
+      "args": {
+        "tabla": "ideas"
+      }
+    },
+    {
+      "n": 158,
+      "fecha": "2026-12-05",
+      "comando": "aprobar",
+      "args": {
+        "tabla": "proyectos"
+      }
+    },
+    {
+      "n": 159,
+      "fecha": "2026-12-05",
+      "comando": "aprobar",
+      "args": {
+        "tabla": "usuarios_objetivo"
+      }
+    },
+    {
+      "n": 160,
+      "fecha": "2026-12-05",
+      "comando": "aprobar",
+      "args": {
+        "tabla": "dolores"
+      }
+    },
+    {
+      "n": 161,
+      "fecha": "2026-12-05",
+      "comando": "aprobar",
+      "args": {
+        "tabla": "entrevistas"
+      }
+    },
+    {
+      "n": 162,
+      "fecha": "2026-12-05",
+      "comando": "aprobar",
+      "args": {
+        "tabla": "entrevista_dolores"
+      }
+    },
+    {
+      "n": 163,
+      "fecha": "2026-12-05",
+      "comando": "aprobar",
+      "args": {
+        "tabla": "competidores"
+      }
+    },
+    {
+      "n": 164,
+      "fecha": "2026-12-05",
+      "comando": "aprobar",
+      "args": {
+        "tabla": "criterios_comparacion"
+      }
+    },
+    {
+      "n": 165,
+      "fecha": "2026-12-05",
+      "comando": "aprobar",
+      "args": {
+        "tabla": "calificaciones_competencia"
+      }
+    },
+    {
+      "n": 166,
+      "fecha": "2026-12-05",
+      "comando": "aprobar",
+      "args": {
+        "tabla": "pasos_metodo"
+      }
+    },
+    {
+      "n": 167,
+      "fecha": "2026-12-05",
+      "comando": "aprobar",
+      "args": {
+        "tabla": "ejemplos_paso"
+      }
+    },
+    {
+      "n": 168,
+      "fecha": "2026-12-05",
+      "comando": "aprobar",
+      "args": {
+        "tabla": "checklist_items"
+      }
+    },
+    {
+      "n": 169,
+      "fecha": "2026-12-05",
+      "comando": "aprobar",
+      "args": {
+        "tabla": "avance_pasos"
+      }
+    },
+    {
+      "n": 170,
+      "fecha": "2026-12-05",
+      "comando": "aprobar",
+      "args": {
+        "tabla": "avance_checklist"
       }
     }
   ]

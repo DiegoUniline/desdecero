@@ -182,3 +182,14 @@
 ### P-029 · cuaderno_ce · ALTA · RESPONDIDA
 **Contexto:** R.2 competidores (10), criterios_comparacion (3), calificaciones_competencia (3, bien/regular/mal).
 **Respuesta:** Apruebo las tres (2026-12-05) → D-027
+
+### P-030 · cuaderno_ce · ALTA · RESPONDIDA
+**Contexto:** R.2 tablas de contenido del libro (pasos_metodo, ejemplos_paso, checklist_items — catálogo del sistema) y avance (avance_pasos, avance_checklist).
+**Respuesta:** Apruebo las 5 (2026-12-05) → D-028
+
+### P-031 · cuaderno_ce · BAJA · ABIERTA
+**Contexto:** R.3. 16 tablas aprobadas sin plantilla en la biblioteca del cerebro.
+**Pregunta:** ¿Se guardan en la biblioteca para que futuros proyectos (otros métodos o libros) las propongan igual?
+**Opciones:** A) Sí, todas B) No
+**Recomendación:** A — son reutilizables para otro método o taller de Uniline.
+**Respuesta:**
