@@ -143,3 +143,8 @@
 **Decisión:** El cuaderno es del alumno: lo conserva si cambia de escuela, vence su licencia o compra el libro. La escuela y el mentor lo ven mientras el alumno esté en su grupo.
 **Origen:** P-034
 **Consecuencias:** tablas del cuaderno y del contenido del libro SIN empresa_id (dueño = usuario_id); en R4, `cuenta_id` explícito en grupos, lotes y códigos; visibilidad del mentor por pertenencia al grupo. D-002 (se renta a escuelas) sigue igual: solo cambia dónde vive la columna de cuenta. Requiere reconstruir el cerebro (P-035).
+
+### D-032 · diseño · 2026-12-05
+**Decisión:** Cambia la colorimetría: libreta en blanco y negro carbón (papel #FAFAF8, tinta #141515) con menú tipo pizarrón (#1E1F20, letra gis #EDEDEA); sin colores; estados por forma (relleno / contorno / punteado) + texto; títulos en Lora cursiva. Tipografías del libro se conservan.
+**Origen:** P-036, P-037 (cambia D-016 y los colores de D-017)
+**Consecuencias:** actualizados sistema-diseno.md, sistema-diseno-muestra.html y bocetos/r1-cuaderno.html. Sin efecto en tablas.

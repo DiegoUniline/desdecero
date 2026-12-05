@@ -222,7 +222,7 @@
 **Afecta si cambia:** sistema-diseno.md (tokens), sistema-diseno-muestra.html, bocetos/r1-cuaderno.html. No afecta tablas ni la reconstrucción del cerebro (P-035).
 **Respuesta:** «La quiero en blanco y negro carbón o gris pizarrón, o sea algo muy diferente a lo típico» (2026-12-05). Ninguna de A/B → nuevo mockup P-037.
 
-### P-037 · diseño · MEDIA · ABIERTA
+### P-037 · diseño · MEDIA · RESPONDIDA
 **Contexto:** mockup monocromo sin colores en docs/bocetos/paleta-bn.html; estados por forma (relleno/contorno/punteado) + texto; contraste medido ≥6.4:1.
 **Pregunta:** ¿Variante 1 (libreta B/N con menú pizarrón) o 2 (todo pizarrón)?
-**Respuesta:**
+**Respuesta:** 1) Libreta B/N (2026-12-05) → D-032

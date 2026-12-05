@@ -6,7 +6,7 @@
 <title>Desde Cero · Vista previa del sistema de diseño</title>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--background:#FBF6EF;--card:#FFFFFF;--muted:#F3EBE0;--foreground:#15191B;--muted-foreground:#63686A;--primary:#1D4552;--primary-foreground:#FFFFFF;--accent:#C24E1C;--accent-strong:#A8431A;--success:#137738;--success-soft:#E2F9E6;--warning:#825B00;--warning-soft:#FEF0D8;--danger:#A04038;--danger-soft:#FFEDEB;--info:#1666AA;--info-soft:#E8F3FF;--border:#E6DCCF;--r:8px}
+:root{--background:#FAFAF8;--card:#FFFFFF;--muted:#EFEFEC;--foreground:#141515;--muted-foreground:#5A5C5E;--primary:#141515;--primary-foreground:#FFFFFF;--accent:#1E1F20;--accent-strong:#5A5C5E;--success:#141515;--success-soft:#141515;--warning:#141515;--warning-soft:#FFFFFF;--danger:#55575A;--danger-soft:#FFFFFF;--info:#141515;--info-soft:#EFEFEC;--border:#D6D6D3;--r:8px}
 *{box-sizing:border-box}body{margin:0;background:var(--background);color:var(--foreground);font:16px/1.5 Montserrat,system-ui,sans-serif}
 .app{display:grid;grid-template-columns:260px 1fr;min-height:100vh}
 aside{background:var(--card);border-right:1px solid var(--border);padding:20px 16px}
@@ -42,6 +42,14 @@ td input,td select{width:100%;font:inherit;padding:6px 8px;border:1px solid var(
 .sw{border-radius:var(--r);overflow:hidden;border:1px solid var(--border);font-size:12px;background:#fff}.sw div{height:46px}.sw span{display:block;padding:6px 8px}
 .toast{background:var(--foreground);color:#fff;padding:10px 16px;border-radius:var(--r);font-size:14px;display:inline-block}
 @media (max-width:760px){.app{grid-template-columns:1fr}aside{border-right:0;border-bottom:1px solid var(--border)}main{padding:20px 16px}}
+
+/* Paleta B/N (D-032): estados por forma, no por color */
+aside{background:#1E1F20!important;color:#EDEDEA!important}aside .paso.activo{background:#EDEDEA!important;color:#1E1F20!important}
+aside .proj{background:transparent!important;border:1px dashed #EDEDEA}aside .logo,aside .logo b{color:#EDEDEA!important}
+.chip.v{background:#141515!important;color:#fff!important}.chip.a{background:#fff!important;color:#141515!important;border:1.5px solid #141515}
+.chip.r{background:#fff!important;color:#55575A!important;border:1.5px dashed #6A6C6E}.chip.i{background:#fff!important;color:#141515!important;border:1.5px solid #141515}
+.dot.ok{background:currentColor!important}.dot.prog{background:linear-gradient(90deg,currentColor 50%,transparent 50%)!important}.dot{border:1.5px solid currentColor;background:transparent}
+h1{font-family:Lora,serif!important;font-style:italic}
 </style>
 </head>
 <body>

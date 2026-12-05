@@ -7,7 +7,7 @@
 - **Paso:** Vuelta 3 · R1 · R.7 — Cierre y aprobación
 - **Rebanada en curso:** R1 (cuaderno_ce)
 - **Módulo en curso:** cuaderno_ce (pasos 1–5)
-- **Última pregunta:** P-037 (paleta B/N: variante 1 o 2) — ABIERTA; P-035 (CONFIRMO reconstruir cerebro) sigue pendiente
+- **Última pregunta:** P-035 (CONFIRMO reconstruir cerebro sin empresa_id) — ABIERTA
 - **Siguiente paso exacto:** resolver P-034 (⚠️ empresa_id); con 0 ⚠️, resumen de R1 y pedir `APROBADO R1`; luego cerrar-modulo, doc, R.8 migración
 
 ## Decisiones recientes (últimas 10)
@@ -40,6 +40,7 @@
 - D-029 Procesos, permisos y 13 qué pasa si de R1
 - D-030 Pantallas R1 aprobadas
 - D-031 El cuaderno es del alumno (sin empresa_id)
+- D-032 Paleta blanco y negro carbón con menú pizarrón
 
 ## Propuestas pendientes de aprobación 💡
 - <propuesta> — <por qué>
