@@ -66,9 +66,16 @@
 **Recomendación:** C — comentar sin tocar lo del alumno, y que el alumno vea qué pasos ya revisó su mentor.
 **Respuesta:** C) Comenta y marca revisado (2026-12-05) → D-009
 
-### P-010 · cuentas · ALTA · ABIERTA
+### P-010 · cuentas · ALTA · RESPONDIDA
 **Contexto:** 1.1, proceso de la escuela/mentor que compra licencias. Falta cómo queda un alumno ligado a su mentor.
 **Pregunta:** ¿Cómo queda un alumno con su mentor?
 **Opciones:** A) El admin de cuenta arma grupos con su(s) mentor(es); el código que canjea el alumno ya lo mete a ese grupo B) El admin asigna a mano a cada alumno con un mentor después de que canjea C) El alumno invita a su mentor por correo
 **Recomendación:** A — el alumno no hace nada extra y la escuela organiza por generación/taller.
+**Respuesta:** A) Grupo en el código (2026-12-05) → D-010
+
+### P-011 · licencias · ALTA · ABIERTA
+**Contexto:** 1.1, proceso Admin Uniline (generar códigos). Define qué pasa con el cuaderno al vencer.
+**Pregunta:** ¿La licencia vence?
+**Opciones:** A) Vigencia definida al generar cada lote de códigos (p. ej. 6 o 12 meses); al vencer el alumno conserva sus datos en solo lectura B) De por vida C) Lector del libro de por vida; escuelas y mentores con vigencia
+**Recomendación:** A — sirve para rentar a escuelas por ciclo y nunca se borra lo que escribió el alumno.
 **Respuesta:**

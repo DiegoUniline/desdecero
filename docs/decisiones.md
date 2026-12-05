@@ -43,3 +43,8 @@
 **Decisión:** El mentor ve el cuaderno de sus alumnos, deja comentarios por paso y marca cada paso como revisado. No edita las respuestas del alumno.
 **Origen:** P-009
 **Consecuencias:** tablas de comentarios y revisión por paso de proyecto; notificación al alumno cuando hay comentario (tabla notificaciones, D-006).
+
+### D-010 · cuentas · 2026-12-05
+**Decisión:** El admin de cuenta (escuela o mentor) arma grupos con uno o más mentores. Cada código de licencia va ligado a un grupo; al canjearlo, el alumno queda en ese grupo con sus mentores.
+**Origen:** P-010
+**Consecuencias:** tablas grupos y mentores_grupo; código de licencia con grupo_id. Lector individual: código sin grupo (sin mentor). 🟡 Cambiar a un alumno de grupo: por definir en el mundo de licencias/grupos.

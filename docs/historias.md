@@ -12,3 +12,9 @@
 - Como mentor quiero dejar comentarios en cada paso para orientar al alumno sin cambiar lo que escribió. ✅ D-009
 - Como mentor quiero marcar un paso como revisado para que el alumno sepa qué ya vi. ✅ D-009
 - Como alumno quiero recibir aviso cuando mi mentor comenta para atenderlo. ✅ D-009 + D-006
+
+## Proceso: Organizar escuela / mentoría (admin de cuenta)
+- Como admin de cuenta quiero crear grupos (generación, taller) con sus mentores para organizar a mis alumnos. ✅ D-010
+- Como admin de cuenta quiero repartir códigos ligados a un grupo para que el alumno quede con su mentor al canjearlo. ✅ D-010
+- Como alumno quiero canjear mi código y quedar directo en mi grupo sin pasos extra. ✅ D-010
+- Como lector del libro quiero canjear mi código y usar la app por mi cuenta, sin mentor. ✅ D-002
