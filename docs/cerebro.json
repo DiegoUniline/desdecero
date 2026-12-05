@@ -628,6 +628,408 @@
         }
       ],
       "unicos": []
+    },
+    "dolores": {
+      "entidad": "dolor",
+      "modulo": "cuaderno_ce",
+      "estado": "propuesta",
+      "origen": "dueño",
+      "campos": [
+        {
+          "nombre": "proyecto_id",
+          "tipo": "referencia",
+          "obligatorio": true,
+          "por_que": "Dolor del proyecto",
+          "fuente": "dueño",
+          "estado": "propuesto",
+          "ref": "proyectos"
+        },
+        {
+          "nombre": "usuario_objetivo_id",
+          "tipo": "referencia",
+          "obligatorio": true,
+          "por_que": "Grupo al que pertenece el dolor (D-019)",
+          "fuente": "dueño",
+          "estado": "propuesto",
+          "ref": "usuarios_objetivo"
+        },
+        {
+          "nombre": "dolor",
+          "tipo": "texto_largo",
+          "obligatorio": true,
+          "por_que": "En palabras del usuario",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "consecuencia",
+          "tipo": "texto",
+          "obligatorio": false,
+          "por_que": "Consecuencia concreta",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "lo_que_ya_intento",
+          "tipo": "texto",
+          "obligatorio": false,
+          "por_que": "Qué hace hoy para resolverlo",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "cuanto_le_cuesta",
+          "tipo": "texto",
+          "obligatorio": false,
+          "por_que": "Dinero, tiempo o tranquilidad (Anexo A)",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "frecuencia",
+          "tipo": "entero",
+          "obligatorio": false,
+          "por_que": "1 a 5: cada cuánto pasa (CHECK 1-5)",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "intensidad",
+          "tipo": "entero",
+          "obligatorio": false,
+          "por_que": "1 a 5: cuánto le cuesta cuando pasa (CHECK 1-5)",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "puntos",
+          "tipo": "entero",
+          "obligatorio": false,
+          "por_que": "CALCULADO en BD: frecuencia x intensidad (1-25); ≥16 se paga, <9 molestia",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "para_validar",
+          "tipo": "si_no",
+          "obligatorio": false,
+          "por_que": "Top 3 elegidos para el paso 4",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        }
+      ],
+      "unicos": []
+    },
+    "entrevistas": {
+      "entidad": "entrevista",
+      "modulo": "cuaderno_ce",
+      "estado": "propuesta",
+      "origen": "dueño",
+      "campos": [
+        {
+          "nombre": "proyecto_id",
+          "tipo": "referencia",
+          "obligatorio": true,
+          "por_que": "Entrevista del proyecto",
+          "fuente": "dueño",
+          "estado": "propuesto",
+          "ref": "proyectos"
+        },
+        {
+          "nombre": "usuario_objetivo_id",
+          "tipo": "referencia",
+          "obligatorio": true,
+          "por_que": "Grupo al que pertenece (D-019)",
+          "fuente": "dueño",
+          "estado": "propuesto",
+          "ref": "usuarios_objetivo"
+        },
+        {
+          "nombre": "fecha",
+          "tipo": "fecha",
+          "obligatorio": false,
+          "por_que": "Fecha de la entrevista",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "entrevistado",
+          "tipo": "texto",
+          "obligatorio": false,
+          "por_que": "Quién o qué negocio",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "es_conocido",
+          "tipo": "si_no",
+          "obligatorio": false,
+          "por_que": "Checklist: 10 entrevistas con no amigos",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "ultima_vez",
+          "tipo": "texto",
+          "obligatorio": false,
+          "por_que": "¿Cuándo fue la última vez que te pasó?",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "cuanto_le_costo",
+          "tipo": "texto",
+          "obligatorio": false,
+          "por_que": "Dinero o tiempo",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "ha_pagado",
+          "tipo": "si_no",
+          "obligatorio": false,
+          "por_que": "¿Ha pagado por resolverlo? señal fuerte",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "que_ha_probado",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "Qué hizo y qué no le gustó",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "frase_textual",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "Frases textuales",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "sorpresa",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "Algo que no estaba en la lista",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "recomienda_a",
+          "tipo": "texto",
+          "obligatorio": false,
+          "por_que": "Siguiente entrevista referida",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        }
+      ],
+      "unicos": []
+    },
+    "entrevista_dolores": {
+      "entidad": "entrevista_dolor",
+      "modulo": "cuaderno_ce",
+      "estado": "propuesta",
+      "origen": "dueño",
+      "campos": [
+        {
+          "nombre": "entrevista_id",
+          "tipo": "referencia",
+          "obligatorio": true,
+          "por_que": "Entrevista",
+          "fuente": "dueño",
+          "estado": "propuesto",
+          "ref": "entrevistas"
+        },
+        {
+          "nombre": "dolor_id",
+          "tipo": "referencia",
+          "obligatorio": true,
+          "por_que": "Dolor para validar",
+          "fuente": "dueño",
+          "estado": "propuesto",
+          "ref": "dolores"
+        },
+        {
+          "nombre": "confirmo",
+          "tipo": "si_no",
+          "obligatorio": true,
+          "por_que": "¿Le pasó? (conteo por dolor vs meta)",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        }
+      ],
+      "unicos": []
+    },
+    "competidores": {
+      "entidad": "competidor",
+      "modulo": "cuaderno_ce",
+      "estado": "propuesta",
+      "origen": "dueño",
+      "campos": [
+        {
+          "nombre": "proyecto_id",
+          "tipo": "referencia",
+          "obligatorio": true,
+          "por_que": "Competidor del proyecto",
+          "fuente": "dueño",
+          "estado": "propuesto",
+          "ref": "proyectos"
+        },
+        {
+          "nombre": "nombre",
+          "tipo": "texto",
+          "obligatorio": true,
+          "por_que": "Nombre del competidor o alternativa",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "tipo",
+          "tipo": "lista",
+          "obligatorio": true,
+          "por_que": "Libro: directa, indirecta, alternativa (no hacer nada)",
+          "fuente": "dueño",
+          "estado": "propuesto",
+          "valores": [
+            "directa",
+            "indirecta",
+            "alternativa"
+          ]
+        },
+        {
+          "nombre": "que_ofrece",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "Qué ofrece",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "precio",
+          "tipo": "texto",
+          "obligatorio": false,
+          "por_que": "Cuánto cobra",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "como_vende",
+          "tipo": "texto",
+          "obligatorio": false,
+          "por_que": "Cómo llega a sus clientes",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "que_hace_bien",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "Qué hace bien",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "que_le_falta",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "Qué le falta",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "que_dicen_clientes",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "Reseñas y quejas",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "le_compre",
+          "tipo": "si_no",
+          "obligatorio": false,
+          "por_que": "Cómprale a uno",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        }
+      ],
+      "unicos": []
+    },
+    "criterios_comparacion": {
+      "entidad": "criterio_comparacion",
+      "modulo": "cuaderno_ce",
+      "estado": "propuesta",
+      "origen": "dueño",
+      "campos": [
+        {
+          "nombre": "proyecto_id",
+          "tipo": "referencia",
+          "obligatorio": true,
+          "por_que": "Criterio del proyecto",
+          "fuente": "dueño",
+          "estado": "propuesto",
+          "ref": "proyectos"
+        },
+        {
+          "nombre": "criterio",
+          "tipo": "texto",
+          "obligatorio": true,
+          "por_que": "Lo que le importa al usuario",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "mi_oferta",
+          "tipo": "texto",
+          "obligatorio": false,
+          "por_que": "Tú: lo que pretendes ofrecer",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        }
+      ],
+      "unicos": []
+    },
+    "calificaciones_competencia": {
+      "entidad": "calificacion_competencia",
+      "modulo": "cuaderno_ce",
+      "estado": "propuesta",
+      "origen": "dueño",
+      "campos": [
+        {
+          "nombre": "criterio_id",
+          "tipo": "referencia",
+          "obligatorio": true,
+          "por_que": "Criterio",
+          "fuente": "dueño",
+          "estado": "propuesto",
+          "ref": "criterios_comparacion"
+        },
+        {
+          "nombre": "competidor_id",
+          "tipo": "referencia",
+          "obligatorio": true,
+          "por_que": "Competidor",
+          "fuente": "dueño",
+          "estado": "propuesto",
+          "ref": "competidores"
+        },
+        {
+          "nombre": "calificacion",
+          "tipo": "lista",
+          "obligatorio": false,
+          "por_que": "Libro: bien/regular/mal",
+          "fuente": "dueño",
+          "estado": "propuesto",
+          "valores": [
+            "bien",
+            "regular",
+            "mal"
+          ]
+        }
+      ],
+      "unicos": []
     }
   },
   "pendientes": [],
@@ -1123,16 +1525,345 @@
       "modulo": "cuaderno_ce",
       "texto": "usuarios_objetivo: agregar suposiciones (texto_largo) — Partes del mapa que aún son suposiciones",
       "origen": "dueño"
+    },
+    {
+      "id": "D-071",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla nueva dolores (dolor) — Paso 3 del libro: tabla de dolores",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-072",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "dolores: agregar proyecto_id (referencia) — Dolor del proyecto",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-073",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "dolores: agregar usuario_objetivo_id (referencia) — Grupo al que pertenece el dolor (D-019)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-074",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "dolores: agregar dolor (texto_largo) — En palabras del usuario",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-075",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "dolores: agregar consecuencia (texto) — Consecuencia concreta",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-076",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "dolores: agregar lo_que_ya_intento (texto) — Qué hace hoy para resolverlo",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-077",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "dolores: agregar cuanto_le_cuesta (texto) — Dinero, tiempo o tranquilidad (Anexo A)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-078",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "dolores: agregar frecuencia (entero) — 1 a 5: cada cuánto pasa (CHECK 1-5)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-079",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "dolores: agregar intensidad (entero) — 1 a 5: cuánto le cuesta cuando pasa (CHECK 1-5)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-080",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "dolores: agregar puntos (entero) — CALCULADO en BD: frecuencia x intensidad (1-25); ≥16 se paga, <9 molestia",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-081",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "dolores: agregar para_validar (si_no) — Top 3 elegidos para el paso 4",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-082",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla nueva entrevistas (entrevista) — Paso 4 del libro: entrevistas de validación",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-083",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "entrevistas: agregar proyecto_id (referencia) — Entrevista del proyecto",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-084",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "entrevistas: agregar usuario_objetivo_id (referencia) — Grupo al que pertenece (D-019)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-085",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "entrevistas: agregar fecha (fecha) — Fecha de la entrevista",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-086",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "entrevistas: agregar entrevistado (texto) — Quién o qué negocio",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-087",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "entrevistas: agregar es_conocido (si_no) — Checklist: 10 entrevistas con no amigos",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-088",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "entrevistas: agregar ultima_vez (texto) — ¿Cuándo fue la última vez que te pasó?",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-089",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "entrevistas: agregar cuanto_le_costo (texto) — Dinero o tiempo",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-090",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "entrevistas: agregar ha_pagado (si_no) — ¿Ha pagado por resolverlo? señal fuerte",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-091",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "entrevistas: agregar que_ha_probado (texto_largo) — Qué hizo y qué no le gustó",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-092",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "entrevistas: agregar frase_textual (texto_largo) — Frases textuales",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-093",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "entrevistas: agregar sorpresa (texto_largo) — Algo que no estaba en la lista",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-094",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "entrevistas: agregar recomienda_a (texto) — Siguiente entrevista referida",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-095",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla nueva entrevista_dolores (entrevista_dolor) — Paso 4: qué dolores confirmó cada entrevistado; base del conteo X de N",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-096",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "entrevista_dolores: agregar entrevista_id (referencia) — Entrevista",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-097",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "entrevista_dolores: agregar dolor_id (referencia) — Dolor para validar",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-098",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "entrevista_dolores: agregar confirmo (si_no) — ¿Le pasó? (conteo por dolor vs meta)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-099",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla nueva competidores (competidor) — Paso 5: fichas de competidores",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-100",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "competidores: agregar proyecto_id (referencia) — Competidor del proyecto",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-101",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "competidores: agregar nombre (texto) — Nombre del competidor o alternativa",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-102",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "competidores: agregar tipo (lista) — Libro: directa, indirecta, alternativa (no hacer nada)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-103",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "competidores: agregar que_ofrece (texto_largo) — Qué ofrece",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-104",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "competidores: agregar precio (texto) — Cuánto cobra",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-105",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "competidores: agregar como_vende (texto) — Cómo llega a sus clientes",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-106",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "competidores: agregar que_hace_bien (texto_largo) — Qué hace bien",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-107",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "competidores: agregar que_le_falta (texto_largo) — Qué le falta",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-108",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "competidores: agregar que_dicen_clientes (texto_largo) — Reseñas y quejas",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-109",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "competidores: agregar le_compre (si_no) — Cómprale a uno",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-110",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla nueva criterios_comparacion (criterio_comparacion) — Paso 5: criterios de la tabla comparativa (salen de entrevistas)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-111",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "criterios_comparacion: agregar proyecto_id (referencia) — Criterio del proyecto",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-112",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "criterios_comparacion: agregar criterio (texto) — Lo que le importa al usuario",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-113",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "criterios_comparacion: agregar mi_oferta (texto) — Tú: lo que pretendes ofrecer",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-114",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla nueva calificaciones_competencia (calificacion_competencia) — Paso 5: celda criterio x competidor",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-115",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "calificaciones_competencia: agregar criterio_id (referencia) — Criterio",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-116",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "calificaciones_competencia: agregar competidor_id (referencia) — Competidor",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-117",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "calificaciones_competencia: agregar calificacion (lista) — Libro: bien/regular/mal",
+      "origen": "dueño"
     }
   ],
   "recetas_aplicadas": [],
   "sql_emitido": [],
   "migraciones": [],
   "contadores": {
-    "decision": 70,
+    "decision": 117,
     "pendiente": 0,
     "regla": 0,
-    "historial": 82
+    "historial": 129
   },
   "historial": [
     {
@@ -2252,6 +2983,687 @@
         "ref": null,
         "de": null,
         "valores": null
+      }
+    },
+    {
+      "n": 83,
+      "fecha": "2026-12-05",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "dolores",
+        "entidad": "dolor",
+        "modulo": "cuaderno_ce",
+        "por_que": "Paso 3 del libro: tabla de dolores"
+      }
+    },
+    {
+      "n": 84,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "dolores",
+        "campo": "proyecto_id",
+        "tipo": "referencia",
+        "obligatorio": true,
+        "por_que": "Dolor del proyecto",
+        "ref": "proyectos",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 85,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "dolores",
+        "campo": "usuario_objetivo_id",
+        "tipo": "referencia",
+        "obligatorio": true,
+        "por_que": "Grupo al que pertenece el dolor (D-019)",
+        "ref": "usuarios_objetivo",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 86,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "dolores",
+        "campo": "dolor",
+        "tipo": "texto_largo",
+        "obligatorio": true,
+        "por_que": "En palabras del usuario",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 87,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "dolores",
+        "campo": "consecuencia",
+        "tipo": "texto",
+        "obligatorio": false,
+        "por_que": "Consecuencia concreta",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 88,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "dolores",
+        "campo": "lo_que_ya_intento",
+        "tipo": "texto",
+        "obligatorio": false,
+        "por_que": "Qué hace hoy para resolverlo",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 89,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "dolores",
+        "campo": "cuanto_le_cuesta",
+        "tipo": "texto",
+        "obligatorio": false,
+        "por_que": "Dinero, tiempo o tranquilidad (Anexo A)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 90,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "dolores",
+        "campo": "frecuencia",
+        "tipo": "entero",
+        "obligatorio": false,
+        "por_que": "1 a 5: cada cuánto pasa (CHECK 1-5)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 91,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "dolores",
+        "campo": "intensidad",
+        "tipo": "entero",
+        "obligatorio": false,
+        "por_que": "1 a 5: cuánto le cuesta cuando pasa (CHECK 1-5)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 92,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "dolores",
+        "campo": "puntos",
+        "tipo": "entero",
+        "obligatorio": false,
+        "por_que": "CALCULADO en BD: frecuencia x intensidad (1-25); ≥16 se paga, <9 molestia",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 93,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "dolores",
+        "campo": "para_validar",
+        "tipo": "si_no",
+        "obligatorio": false,
+        "por_que": "Top 3 elegidos para el paso 4",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 94,
+      "fecha": "2026-12-05",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "entrevistas",
+        "entidad": "entrevista",
+        "modulo": "cuaderno_ce",
+        "por_que": "Paso 4 del libro: entrevistas de validación"
+      }
+    },
+    {
+      "n": 95,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "entrevistas",
+        "campo": "proyecto_id",
+        "tipo": "referencia",
+        "obligatorio": true,
+        "por_que": "Entrevista del proyecto",
+        "ref": "proyectos",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 96,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "entrevistas",
+        "campo": "usuario_objetivo_id",
+        "tipo": "referencia",
+        "obligatorio": true,
+        "por_que": "Grupo al que pertenece (D-019)",
+        "ref": "usuarios_objetivo",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 97,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "entrevistas",
+        "campo": "fecha",
+        "tipo": "fecha",
+        "obligatorio": false,
+        "por_que": "Fecha de la entrevista",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 98,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "entrevistas",
+        "campo": "entrevistado",
+        "tipo": "texto",
+        "obligatorio": false,
+        "por_que": "Quién o qué negocio",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 99,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "entrevistas",
+        "campo": "es_conocido",
+        "tipo": "si_no",
+        "obligatorio": false,
+        "por_que": "Checklist: 10 entrevistas con no amigos",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 100,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "entrevistas",
+        "campo": "ultima_vez",
+        "tipo": "texto",
+        "obligatorio": false,
+        "por_que": "¿Cuándo fue la última vez que te pasó?",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 101,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "entrevistas",
+        "campo": "cuanto_le_costo",
+        "tipo": "texto",
+        "obligatorio": false,
+        "por_que": "Dinero o tiempo",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 102,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "entrevistas",
+        "campo": "ha_pagado",
+        "tipo": "si_no",
+        "obligatorio": false,
+        "por_que": "¿Ha pagado por resolverlo? señal fuerte",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 103,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "entrevistas",
+        "campo": "que_ha_probado",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "Qué hizo y qué no le gustó",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 104,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "entrevistas",
+        "campo": "frase_textual",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "Frases textuales",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 105,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "entrevistas",
+        "campo": "sorpresa",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "Algo que no estaba en la lista",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 106,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "entrevistas",
+        "campo": "recomienda_a",
+        "tipo": "texto",
+        "obligatorio": false,
+        "por_que": "Siguiente entrevista referida",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 107,
+      "fecha": "2026-12-05",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "entrevista_dolores",
+        "entidad": "entrevista_dolor",
+        "modulo": "cuaderno_ce",
+        "por_que": "Paso 4: qué dolores confirmó cada entrevistado; base del conteo X de N"
+      }
+    },
+    {
+      "n": 108,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "entrevista_dolores",
+        "campo": "entrevista_id",
+        "tipo": "referencia",
+        "obligatorio": true,
+        "por_que": "Entrevista",
+        "ref": "entrevistas",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 109,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "entrevista_dolores",
+        "campo": "dolor_id",
+        "tipo": "referencia",
+        "obligatorio": true,
+        "por_que": "Dolor para validar",
+        "ref": "dolores",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 110,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "entrevista_dolores",
+        "campo": "confirmo",
+        "tipo": "si_no",
+        "obligatorio": true,
+        "por_que": "¿Le pasó? (conteo por dolor vs meta)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 111,
+      "fecha": "2026-12-05",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "competidores",
+        "entidad": "competidor",
+        "modulo": "cuaderno_ce",
+        "por_que": "Paso 5: fichas de competidores"
+      }
+    },
+    {
+      "n": 112,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "competidores",
+        "campo": "proyecto_id",
+        "tipo": "referencia",
+        "obligatorio": true,
+        "por_que": "Competidor del proyecto",
+        "ref": "proyectos",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 113,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "competidores",
+        "campo": "nombre",
+        "tipo": "texto",
+        "obligatorio": true,
+        "por_que": "Nombre del competidor o alternativa",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 114,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "competidores",
+        "campo": "tipo",
+        "tipo": "lista",
+        "obligatorio": true,
+        "por_que": "Libro: directa, indirecta, alternativa (no hacer nada)",
+        "ref": null,
+        "de": null,
+        "valores": "directa,indirecta,alternativa"
+      }
+    },
+    {
+      "n": 115,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "competidores",
+        "campo": "que_ofrece",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "Qué ofrece",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 116,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "competidores",
+        "campo": "precio",
+        "tipo": "texto",
+        "obligatorio": false,
+        "por_que": "Cuánto cobra",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 117,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "competidores",
+        "campo": "como_vende",
+        "tipo": "texto",
+        "obligatorio": false,
+        "por_que": "Cómo llega a sus clientes",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 118,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "competidores",
+        "campo": "que_hace_bien",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "Qué hace bien",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 119,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "competidores",
+        "campo": "que_le_falta",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "Qué le falta",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 120,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "competidores",
+        "campo": "que_dicen_clientes",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "Reseñas y quejas",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 121,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "competidores",
+        "campo": "le_compre",
+        "tipo": "si_no",
+        "obligatorio": false,
+        "por_que": "Cómprale a uno",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 122,
+      "fecha": "2026-12-05",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "criterios_comparacion",
+        "entidad": "criterio_comparacion",
+        "modulo": "cuaderno_ce",
+        "por_que": "Paso 5: criterios de la tabla comparativa (salen de entrevistas)"
+      }
+    },
+    {
+      "n": 123,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "criterios_comparacion",
+        "campo": "proyecto_id",
+        "tipo": "referencia",
+        "obligatorio": true,
+        "por_que": "Criterio del proyecto",
+        "ref": "proyectos",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 124,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "criterios_comparacion",
+        "campo": "criterio",
+        "tipo": "texto",
+        "obligatorio": true,
+        "por_que": "Lo que le importa al usuario",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 125,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "criterios_comparacion",
+        "campo": "mi_oferta",
+        "tipo": "texto",
+        "obligatorio": false,
+        "por_que": "Tú: lo que pretendes ofrecer",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 126,
+      "fecha": "2026-12-05",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "calificaciones_competencia",
+        "entidad": "calificacion_competencia",
+        "modulo": "cuaderno_ce",
+        "por_que": "Paso 5: celda criterio x competidor"
+      }
+    },
+    {
+      "n": 127,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "calificaciones_competencia",
+        "campo": "criterio_id",
+        "tipo": "referencia",
+        "obligatorio": true,
+        "por_que": "Criterio",
+        "ref": "criterios_comparacion",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 128,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "calificaciones_competencia",
+        "campo": "competidor_id",
+        "tipo": "referencia",
+        "obligatorio": true,
+        "por_que": "Competidor",
+        "ref": "competidores",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 129,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "calificaciones_competencia",
+        "campo": "calificacion",
+        "tipo": "lista",
+        "obligatorio": false,
+        "por_que": "Libro: bien/regular/mal",
+        "ref": null,
+        "de": null,
+        "valores": "bien,regular,mal"
       }
     }
   ]

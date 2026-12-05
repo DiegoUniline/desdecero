@@ -7,7 +7,7 @@
 - **Paso:** Vuelta 3 · R1 · R.2 — Tablas y campos del mundo
 - **Rebanada en curso:** R1 (cuaderno_ce)
 - **Módulo en curso:** cuaderno_ce (pasos 1–5)
-- **Última pregunta:** P-027 (campos de dolores, reconfirmar) — ABIERTA
+- **Última pregunta:** P-030 (contenido del método y avance) — por preguntar
 - **Siguiente paso exacto:** agregar en el cerebro los campos aprobados de perfiles_emprendedor; siguientes tablas: ideas (Tres Sí), proyectos, avance_pasos, usuarios_objetivo (paso 2), dolores, entrevistas, competidores. ⚠️ Revisar en R.8: el cerebro pone empresa_id automático (multiempresa=si) pero las cuentas llegan en R4
 
 ## Decisiones recientes (últimas 10)
@@ -35,6 +35,7 @@
 - D-022 Tabla ideas (Tres Sí)
 - D-023 Tabla proyectos
 - D-024 Tabla usuarios_objetivo
+- D-025 Dolores · D-026 Entrevistas · D-027 Competencia
 
 ## Propuestas pendientes de aprobación 💡
 - <propuesta> — <por qué>

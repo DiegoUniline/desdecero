@@ -113,3 +113,15 @@
 ### D-024 · cuaderno_ce · 2026-12-05
 **Decisión:** Tabla usuarios_objetivo con 20 campos: grupo, quién usa/paga, 3 filtros sí/no, elegido y porqué, mapa de empatía (nombre, edad, lugar, situación, piensa/siente, ve/oye, dice/hace, frustra, quiere lograr, dónde encontrarlo, suposiciones).
 **Origen:** P-026
+
+### D-025 · cuaderno_ce · 2026-12-05
+**Decisión:** Tabla dolores (10 campos): usuario objetivo, dolor, consecuencia, lo que ya intentó, cuánto le cuesta, frecuencia 1–5, intensidad 1–5, puntos calculado (≥16 se paga, <9 molestia), para_validar.
+**Origen:** P-027
+
+### D-026 · cuaderno_ce · 2026-12-05
+**Decisión:** Tablas entrevistas (12 campos: fecha, entrevistado, es_conocido, última vez, costo, ha pagado, qué probó, frase textual, sorpresa, recomienda a) y entrevista_dolores (confirmó sí/no por dolor) para calcular «X de N confirmaron» por dolor contra la meta.
+**Origen:** P-028
+
+### D-027 · cuaderno_ce · 2026-12-05
+**Decisión:** Tablas competidores (directa/indirecta/alternativa + ficha), criterios_comparacion (con «mi oferta») y calificaciones_competencia (bien/regular/mal).
+**Origen:** P-029

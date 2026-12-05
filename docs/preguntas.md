@@ -170,7 +170,15 @@
 **Contexto:** R.2 tabla usuarios_objetivo (paso 2: grupos, filtros, mapa de empatía), 20 campos.
 **Respuesta:** Apruebo los 20 (2026-12-05) → D-024
 
-### P-027 · cuaderno_ce · ALTA · ABIERTA
+### P-027 · cuaderno_ce · ALTA · RESPONDIDA
 **Contexto:** R.2 tabla dolores (paso 3). El dueño contestó «Apruebo los 10» después de un reinicio de sesión SIN haber visto la tabla: se le muestra y se reconfirma.
 **Pregunta:** ¿Cuáles campos de dolores quitas o cambias?
-**Respuesta:**
+**Respuesta:** Apruebo los 10, ya viendo la tabla (2026-12-05) → D-025
+
+### P-028 · cuaderno_ce · ALTA · RESPONDIDA
+**Contexto:** R.2 entrevistas (12 campos) + entrevista_dolores (3).
+**Respuesta:** Apruebo ambas (2026-12-05) → D-026
+
+### P-029 · cuaderno_ce · ALTA · RESPONDIDA
+**Contexto:** R.2 competidores (10), criterios_comparacion (3), calificaciones_competencia (3, bien/regular/mal).
+**Respuesta:** Apruebo las tres (2026-12-05) → D-027
