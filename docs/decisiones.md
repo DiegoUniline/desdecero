@@ -138,3 +138,8 @@
 ### D-030 · cuaderno_ce · 2026-12-05
 **Decisión:** Aprobadas las 8 pantallas de R1 (docs/bocetos/r1-cuaderno.html). 🧭 R.6: R1 no tiene avisos, reportes ni integraciones.
 **Origen:** P-033
+
+### D-031 · general · 2026-12-05
+**Decisión:** El cuaderno es del alumno: lo conserva si cambia de escuela, vence su licencia o compra el libro. La escuela y el mentor lo ven mientras el alumno esté en su grupo.
+**Origen:** P-034
+**Consecuencias:** tablas del cuaderno y del contenido del libro SIN empresa_id (dueño = usuario_id); en R4, `cuenta_id` explícito en grupos, lotes y códigos; visibilidad del mentor por pertenencia al grupo. D-002 (se renta a escuelas) sigue igual: solo cambia dónde vive la columna de cuenta. Requiere reconstruir el cerebro (P-035).

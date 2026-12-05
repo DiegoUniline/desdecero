@@ -31,3 +31,4 @@
 - 2026-12-05 · arquitecto · P-032 respondida · D-029 · R.4 cerrado · inicia R.5
 - 2026-12-05 · arquitecto · R.5 bocetos de 8 pantallas R1 · P-033
 - 2026-12-05 · arquitecto · P-033 respondida · D-030 · R.5/R.6 cerrados · doc del módulo generado · ⚠️ empresa_id detectado · P-034
+- 2026-12-05 · arquitecto · P-034 respondida: del alumno · D-031 · cerebro rechaza cambiar multiempresa · ensayo de reconstrucción OK · P-035 pide CONFIRMO
