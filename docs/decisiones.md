@@ -29,3 +29,7 @@
 **Decisión:** Base fija aprobada completa: cuentas, usuarios, roles, usuarios_cuenta, permisos, configuracion, bitacora, archivos, notificaciones. Sin sucursales ni folios.
 **Origen:** P-006
 **Consecuencias:** Vuelta 0 cerrada; sigue Vuelta 1.
+
+### D-007 · cuaderno · 2026-12-05
+**Decisión:** El alumno ve los 12 pasos en orden sugerido con su avance, pero puede saltar y regresar libremente. Las listas «Sabes que terminaste cuando…» marcan avance, no bloquean.
+**Origen:** P-007

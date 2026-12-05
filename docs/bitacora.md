@@ -7,3 +7,4 @@
 - 2026-12-05 · arquitecto · P-004 respondida: React + Supabase · D-004 · ganchos completos · P-005 roles preguntada
 - 2026-12-05 · arquitecto · P-005 respondida: 4 roles · D-005 · 0.3 cerrado (00-vision Condiciones) · 0.4 base fija propuesta · P-006
 - 2026-12-05 · arquitecto · P-006 respondida: se queda todo · D-006 · Vuelta 0 cerrada · inicia 1.1 · P-007
+- 2026-12-05 · arquitecto · P-007 respondida: orden libre · D-007 · historias del alumno · P-008

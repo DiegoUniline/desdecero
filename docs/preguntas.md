@@ -45,9 +45,16 @@
 **Recomendación:** dejarlas todas.
 **Respuesta:** se queda todo (2026-12-05) → D-006
 
-### P-007 · cuaderno · ALTA · ABIERTA
+### P-007 · cuaderno · ALTA · RESPONDIDA
 **Contexto:** Vuelta 1 · 1.1 «Cuéntame cómo trabajas». Primer proceso: el alumno recorriendo el método.
 **Pregunta:** Cuando un alumno trabaja el método hoy (taller o libro), ¿lo hace en orden estricto (no pasa al paso 2 sin terminar el 1) o puede saltar y volver?
 **Opciones:** A) Orden con candado: se desbloquea al cumplir el checklist B) Orden sugerido, puede saltar C) El mentor desbloquea los pasos
 **Recomendación:** B con avance visible — el libro permite regresar (paso 4 → volver al 3; paso 8 vueltas).
+**Respuesta:** A) Orden sugerido, libre (2026-12-05) → D-007
+
+### P-008 · cuaderno · ALTA · ABIERTA
+**Contexto:** 1.1. El libro hace la prueba de Tres Sí con hasta tres ideas y permite cambiar de rumbo (paso 8).
+**Pregunta:** ¿Un alumno puede tener varios cuadernos (uno por idea de negocio) o solo uno?
+**Opciones:** A) Varios proyectos, cada uno con sus 12 pasos B) Un solo cuaderno por alumno
+**Recomendación:** A — si en el paso 8 decide detenerse, empieza otra idea sin borrar la anterior.
 **Respuesta:**

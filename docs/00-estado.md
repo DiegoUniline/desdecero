@@ -7,7 +7,7 @@
 - **Paso:** Vuelta 1 · 1.1 — Cuéntame cómo trabajas
 - **Rebanada en curso:** —
 - **Módulo en curso:** —
-- **Última pregunta:** P-007 (¿orden estricto de pasos o libre?) — ABIERTA
+- **Última pregunta:** P-008 (¿varios proyectos por alumno?) — ABIERTA
 - **Siguiente paso exacto:** seguir 1.1 con relatos de: alumno (recorrido del método), mentor (revisión), escuela/admin de cuenta (alta de grupos y licencias), Admin Uniline (códigos). Escribir historias en historias.md
 
 ## Decisiones recientes (últimas 10)
@@ -17,6 +17,7 @@
 - D-004 Web React + Supabase; sucursales y CFDI no en v1
 - D-005 Cuatro roles; permisos configurables (CR-08)
 - D-006 Base fija aprobada completa
+- D-007 Pasos en orden sugerido, libre
 
 ## Propuestas pendientes de aprobación 💡
 - <propuesta> — <por qué>
