@@ -4,13 +4,14 @@
 **Última actualización:** 2026-12-05 · **Agente:** arquitecto
 
 ## Dónde vamos
-- **Paso:** Vuelta 3 · R1 · R.8 — Base de datos de la rebanada
+- **Paso:** Vuelta 3 · R1 · R.9 — Plan de construcción
 - **Rebanada en curso:** R1 (cuaderno_ce)
 - **Módulo en curso:** cuaderno_ce (pasos 1–5)
 - **Última pregunta:** — (ninguna abierta)
-- **Siguiente paso exacto:** R.8: `cerebro.cjs migracion r1_cuaderno_ce` en rama + RLS por usuario (rls-multiempresa), columnas calculadas (meses_pista, puntos), CHECK 1–5, triggers (mismo proyecto en entrevista_dolores), funciones de archivado, seed del contenido del libro, reversa. Sin aplicar a BD remota sin CONFIRMO
+- **Siguiente paso exacto:** R.9: el dueño revisa `docs/plan-construccion.md` (órdenes OT-01…OT-12) y da OK; luego nueva sesión con el DESARROLLADOR. R.8 ✅ D-035: migraciones 001–003 probadas en Postgres local (20/20 OK, `pruebas/r1/evidencia.txt`). ⚠️ NO aplicadas a Supabase remoto: requiere `CONFIRMO aplicar migraciones R1`.
 
 ## Decisiones recientes (últimas 10)
+- D-035 R.8 base de datos R1 generada y probada localmente (sin aplicar a remoto)
 - D-001 Alumnos + mentores, cada alumno con su cuenta
 - D-002 Tres clientes: escuela renta, lector del libro individual, mentor compra licencias
 - D-003 Acceso por códigos de licencia; sin pagos en la app en v1

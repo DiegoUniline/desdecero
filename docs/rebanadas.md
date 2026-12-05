@@ -62,3 +62,13 @@ Nota: el botón «Preguntar a Diego León» se ve desde R1 pero funciona hasta R
 
 ## Inconsistencia resuelta
 - ✅ empresa_id automático → resuelto por D-031 y D-033.
+
+## R1 · R.8 Base de datos — ✅ D-035
+| Archivo | Qué hace |
+|---|---|
+| `docs/migraciones/001_r1_cuaderno_ce.sql` | 16 tablas (generado por `cerebro.cjs migracion`), RLS activado |
+| `docs/migraciones/002_r1_reglas_rls.sql` | Políticas por alumno, cálculos (pista, puntos, Tres Sí), CHECK, coherencia de proyecto, alta automática, auditoría, sin DELETE; reversa en comentarios |
+| `docs/migraciones/003_r1_contenido_libro.sql` | Contenido del libro: 12 pasos y 21 casillas (pasos 1–5) |
+| `pruebas/r1/` | Stub Supabase + 20 pruebas (QPS-1…12) · evidencia 20/20 OK |
+
+⚠️ Sin aplicar a Supabase remoto (requiere CONFIRMO).

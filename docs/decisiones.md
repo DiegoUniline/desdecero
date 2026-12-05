@@ -157,3 +157,8 @@
 ### D-034 · cuaderno_ce · 2026-12-05
 **Decisión:** APROBADO R1 (mundo cuaderno_ce, pasos 1–5). Mundo cerrado en el cerebro; doc en docs/cerebro/cuaderno_ce.md.
 **Origen:** el dueño escribió «Aprobado R1»; 0 ⚠️ tras D-033.
+
+### D-035 · cuaderno_ce · 2026-12-05
+**Decisión:** R.8 cerrado. Migraciones `docs/migraciones/001_r1_cuaderno_ce.sql` (generada por el cerebro), `002_r1_reglas_rls.sql` (RLS por alumno, cálculos por trigger, CHECK, mismo-proyecto, alta automática, sin DELETE) y `003_r1_contenido_libro.sql` (12 pasos + 21 casillas de pasos 1–5).
+**Evidencia:** `pruebas/r1/10_pruebas_r1.sql` sobre Postgres 16 local + stub de Supabase: 20/20 OK (`pruebas/r1/evidencia.txt`). Las pruebas encontraron 1 error real (trigger `validar_dueno_alumno` leía `new.idea_id` en otra tabla) y se corrigió.
+**Límite:** no aplicadas a ningún Supabase remoto; requiere `CONFIRMO aplicar migraciones R1`. Ejemplos del libro (ejemplos_paso) ❓ pendientes.
