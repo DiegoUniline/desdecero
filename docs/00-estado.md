@@ -7,7 +7,7 @@
 - **Paso:** Vuelta 3 · R1 · R.9 — Plan de construcción
 - **Rebanada en curso:** R1 (cuaderno_ce)
 - **Módulo en curso:** cuaderno_ce (pasos 1–5)
-- **Última pregunta:** — (ninguna abierta)
+- **Última pregunta:** P-038 paleta limpia A cálida o B limpia (plan R.9 en espera)
 - **Siguiente paso exacto:** R.9: el dueño revisa `docs/plan-construccion.md` (órdenes OT-01…OT-12) y da OK; luego nueva sesión con el DESARROLLADOR. R.8 ✅ D-035: migraciones 001–003 probadas en Postgres local (20/20 OK, `pruebas/r1/evidencia.txt`). ⚠️ NO aplicadas a Supabase remoto: requiere `CONFIRMO aplicar migraciones R1`.
 
 ## Decisiones recientes (últimas 10)

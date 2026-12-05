@@ -39,3 +39,4 @@
 - 2026-12-05 · arquitecto · CONFIRMO recibido · cerebro reconstruido y verificado (16 tablas, 0 empresa_id) · D-033 · APROBADO R1 · D-034 · cuaderno_ce cerrado · inicia R.8
 - 2026-12-05 · arquitecto · R.8: migraciones 001–003 + pruebas locales 20/20 OK (1 bug de trigger hallado y corregido) · D-035 · inicia R.9 plan de construcción
 - 2026-12-05 · arquitecto · R.9: plan de construcción R1 propuesto (OT-01…OT-12 + QA), espera OK
+- 2026-12-05 · arquitecto · dueño rechaza B/N literal; quiere colores limpios estilo asistente moderno · mockup 2 variantes · P-038 (reemplazaría D-032)
