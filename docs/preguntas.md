@@ -95,10 +95,17 @@
 **Pregunta:** ¿Cuáles quitas o mandas para después? (IA, guía 30 días, PDF, tablero de grupo)
 **Respuesta:** "se queda todo; el agente de IA es experto en el libro y se llama Diego León" (2026-12-05) → D-013
 
-### P-015 · extras · ALTA · ABIERTA
+### P-015 · extras · ALTA · RESPONDIDA
 **Contexto:** la IA cuesta por uso; con miles de alumnos el costo crece sin control.
 **Pregunta:** ¿Cómo se limita el uso del asistente «Diego León»?
 **Opciones:** A) Límite de consultas por alumno al mes, configurable por lote de licencias B) Sin límite C) Solo para algunos lotes (el admin decide si el lote incluye IA)
 **Recomendación:** A — controla el costo y permite vender lotes con más o menos consultas.
 **Impacto en datos:** campo de cuota en lote de licencias; registro de consumo por alumno.
+**Respuesta:** A) Cuota mensual por lote (2026-12-05) → D-014. 1.2 cerrado.
+
+### P-016 · general · ALTA · ABIERTA
+**Contexto:** 1.3. Propuesta de 7 mundos en rebanadas.md.
+**Pregunta:** ¿Apruebas ese orden o empezamos por el cuaderno?
+**Opciones:** A) Orden propuesto (R1 acceso y licencias) B) Primero el cuaderno con registro simple y licencias después
+**Recomendación:** A — todo cuelga de cuenta/usuario/licencia; hacerlo después obliga a rehacer seguridad.
 **Respuesta:**

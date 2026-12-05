@@ -15,3 +15,4 @@
 - 2026-12-05 · arquitecto · P-012: procesos completos, 1.1 cerrado · 1.2 funciones.md propuesto · P-013
 - 2026-12-05 · arquitecto · P-013 respondida: se queda todo · D-012 · P-014 extras
 - 2026-12-05 · arquitecto · P-014 respondida: todo + IA «Diego León» · D-013 · P-015
+- 2026-12-05 · arquitecto · P-015 respondida: cuota por lote · D-014 · 1.2 cerrado · 1.3 rebanadas propuestas · P-016

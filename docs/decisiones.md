@@ -63,3 +63,8 @@
 **Decisión:** Entran en v1: asistente de IA experto en el libro llamado «Diego León» (persona del autor, que es el dueño), guía de 30 días con registro diario, exportar cuaderno a PDF y tablero de avance del grupo.
 **Origen:** P-014
 **Consecuencias:** la IA se llama desde backend (Edge Function), nunca con llaves en el front; contexto = libro + respuestas del alumno. Proveedor de IA ❓ por decidir en su rebanada.
+
+### D-014 · extras · 2026-12-05
+**Decisión:** El asistente IA tiene cuota mensual de consultas por alumno, definida en cada lote de licencias.
+**Origen:** P-015
+**Consecuencias:** campo cuota_ia_mensual en lote; registro de consumo por alumno/mes validado en backend antes de llamar a la IA.

@@ -4,11 +4,11 @@
 **Última actualización:** 2026-12-05 · **Agente:** arquitecto
 
 ## Dónde vamos
-- **Paso:** Vuelta 1 · 1.2 — Catálogo de funciones
+- **Paso:** Vuelta 1 · 1.3 — Mapa de historias y rebanadas
 - **Rebanada en curso:** —
 - **Módulo en curso:** —
-- **Última pregunta:** P-015 (límite de uso de la IA) — ABIERTA
-- **Siguiente paso exacto:** cerrar grupo Cuaderno; luego grupos Mentoría (extras), Escuela/reportes, Licencias/admin, Extras (IA con prompts del Anexo B, guía de 30 días, exportar PDF); después 1.3 rebanadas
+- **Última pregunta:** P-016 (orden de rebanadas) — ABIERTA
+- **Siguiente paso exacto:** con el orden aprobado, registrar procesos y módulos en el cerebro (proceso-agregar, modulo-agregar --depende) y verificar con `mapa`; luego Vuelta 2 · 2.3 sistema de diseño
 
 ## Decisiones recientes (últimas 10)
 - D-001 Alumnos + mentores, cada alumno con su cuenta
@@ -24,6 +24,7 @@
 - D-011 Vigencia por lote; vencida = solo lectura
 - D-012 Funciones del cuaderno aprobadas
 - D-013 Extras aprobados; IA «Diego León»
+- D-014 Cuota mensual de IA por lote
 
 ## Propuestas pendientes de aprobación 💡
 - <propuesta> — <por qué>
