@@ -24,7 +24,7 @@
       {
         "id": "cuaderno_ce",
         "nombre": "Cuaderno · Conócete y Escucha (pasos 1–5)",
-        "estado": "pendiente",
+        "estado": "en_curso",
         "depende_de": []
       },
       {
@@ -79,7 +79,16 @@
       }
     ]
   },
-  "tablas": {},
+  "tablas": {
+    "perfiles_emprendedor": {
+      "entidad": "emprendedor",
+      "modulo": "cuaderno_ce",
+      "estado": "propuesta",
+      "origen": "dueño",
+      "campos": [],
+      "unicos": []
+    }
+  },
   "pendientes": [],
   "compromisos": [],
   "reglas": [],
@@ -125,16 +134,23 @@
       "modulo": null,
       "texto": "¿Vas a facturar CFDI desde el sistema? → No",
       "origen": "gancho cfdi"
+    },
+    {
+      "id": "D-007",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla nueva perfiles_emprendedor (emprendedor) — Paso 1 del libro: quién es el emprendedor; uno por alumno y compartido por sus proyectos (D-018)",
+      "origen": "dueño"
     }
   ],
   "recetas_aplicadas": [],
   "sql_emitido": [],
   "migraciones": [],
   "contadores": {
-    "decision": 6,
+    "decision": 7,
     "pendiente": 0,
     "regla": 0,
-    "historial": 18
+    "historial": 19
   },
   "historial": [
     {
@@ -314,6 +330,17 @@
         "depende": [
           "cuaderno_ce"
         ]
+      }
+    },
+    {
+      "n": 19,
+      "fecha": "2026-12-05",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "perfiles_emprendedor",
+        "entidad": "emprendedor",
+        "modulo": "cuaderno_ce",
+        "por_que": "Paso 1 del libro: quién es el emprendedor; uno por alumno y compartido por sus proyectos (D-018)"
       }
     }
   ]

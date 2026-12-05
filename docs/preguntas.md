@@ -146,7 +146,12 @@
 **Impacto en datos:** rondas de validación con meta, fecha y estado; entrevistas ligadas a su ronda.
 **Respuesta:** C) Libre (2026-12-05) → D-020
 
-### P-022 · cuaderno_ce · ALTA · ABIERTA
+### P-022 · cuaderno_ce · ALTA · RESPONDIDA
 **Contexto:** cierre de R1 · R.1. Resumen de impacto en rebanadas.md.
 **Pregunta:** ¿Confirmas el impacto de R1 para pasar a definir tablas y campos?
+**Respuesta:** Confirmo (2026-12-05). R.1 cerrado → R.2.
+
+### P-023 · cuaderno_ce · ALTA · ABIERTA
+**Contexto:** R1 · R.2. Tabla perfiles_emprendedor (paso 1), campos 💡 tomados del libro (Anexo A y «Tu ejercicio» paso 1).
+**Pregunta:** ¿Cuáles campos quitas o cambias? ¿Agregas alguno?
 **Respuesta:**

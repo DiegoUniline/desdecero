@@ -4,11 +4,11 @@
 **Última actualización:** 2026-12-05 · **Agente:** arquitecto
 
 ## Dónde vamos
-- **Paso:** Vuelta 3 · R1 · R.1 — Contexto e impacto
+- **Paso:** Vuelta 3 · R1 · R.2 — Tablas y campos del mundo
 - **Rebanada en curso:** R1 (cuaderno_ce)
 - **Módulo en curso:** cuaderno_ce (pasos 1–5)
-- **Última pregunta:** P-022 (¿confirmas impacto de R1?) — ABIERTA
-- **Siguiente paso exacto:** seguir R.1 (qué afecta / qué beneficia / qué pasa si) y escribir sección Impacto de R1 en rebanadas.md; luego R.2 tablas con el cerebro
+- **Última pregunta:** P-023 (campos de perfiles_emprendedor) — ABIERTA
+- **Siguiente paso exacto:** agregar en el cerebro los campos aprobados de perfiles_emprendedor; siguientes tablas: ideas (Tres Sí), proyectos, avance_pasos, usuarios_objetivo (paso 2), dolores, entrevistas, competidores. ⚠️ Revisar en R.8: el cerebro pone empresa_id automático (multiempresa=si) pero las cuentas llegan en R4
 
 ## Decisiones recientes (últimas 10)
 - D-001 Alumnos + mentores, cada alumno con su cuenta
