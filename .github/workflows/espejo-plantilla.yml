@@ -1,0 +1,61 @@
+name: Espejo de Uniline Agents
+
+# Mantiene DiegoUniline/uniline-plantilla idéntica a unilineagents/dist/plantilla.
+# Solo corre en la plantilla central; en proyectos creados desde ella no hace nada.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 9 * * *' # diario, UTC
+
+permissions:
+  contents: write
+
+concurrency:
+  group: espejo-plantilla
+  cancel-in-progress: false
+
+jobs:
+  espejo:
+    if: github.repository == 'DiegoUniline/uniline-plantilla'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout de la plantilla
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+          fetch-depth: 1
+      - name: Recuperar la fuente
+        uses: actions/checkout@v4
+        with:
+          repository: DiegoUniline/unilineagents
+          ref: main
+          path: .fuente
+          sparse-checkout: |
+            dist/plantilla
+      - name: Copiar dist/plantilla (sin tocar .git ni workflows)
+        shell: bash
+        run: |
+          set -euo pipefail
+          REV="$(git -C .fuente rev-parse HEAD)"
+          echo "REV=$REV" >> "$GITHUB_ENV"
+          if ! diff -rq .fuente/dist/plantilla/.github/workflows .github/workflows >/dev/null; then
+            echo "::warning::Los workflows de la fuente cambiaron. Actualízalos a mano (Actions no puede modificar .github/workflows)."
+          fi
+          # Borra todo menos .git, la fuente y los workflows; luego copia la fuente.
+          find . -mindepth 1 -maxdepth 1 ! -name .git ! -name .fuente ! -name .github -exec rm -rf {} +
+          if [ -d .github ]; then find .github -mindepth 1 -maxdepth 1 ! -name workflows -exec rm -rf {} +; fi
+          tar -C .fuente/dist/plantilla --exclude=./.github/workflows -cf - . | tar -xf -
+          rm -rf .fuente
+      - name: Publicar en main
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add -A
+          if git diff --cached --quiet; then
+            echo "La plantilla ya es igual a la fuente."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(espejo): plantilla = unilineagents ${REV:0:12}"
+          git push origin HEAD:main
