@@ -41,3 +41,4 @@
 - 2026-12-05 · arquitecto · R.9: plan de construcción R1 propuesto (OT-01…OT-12 + QA), espera OK
 - 2026-12-05 · arquitecto · dueño rechaza B/N literal; quiere colores limpios estilo asistente moderno · mockup 2 variantes · P-038 (reemplazaría D-032)
 - 2026-12-05 · arquitecto · P-038 respondida: B limpia · D-036 · sistema de diseño, muestra y bocetos R1 actualizados · vuelve R.9 (plan espera OK)
+- 2026-12-05 · arquitecto · plan R1 aprobado · D-037 · R1 pasa a construcción (desarrollador, OT-01)

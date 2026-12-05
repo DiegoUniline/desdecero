@@ -1,5 +1,5 @@
 # Plan de construcción — R1 (cuaderno_ce, pasos 1–5)
-Estado: 🟡 PROPUESTO · espera OK del dueño · 2026-12-05
+Estado: ✅ APROBADO (D-037) · 2026-12-05
 Base: D-030 pantallas (`docs/bocetos/r1-cuaderno.html`), D-036 diseño B · Limpia, D-035 base de datos probada.
 Regla: cada orden se construye, se prueba y se muestra antes de pasar a la siguiente. Ninguna toca reglas ya aprobadas.
 

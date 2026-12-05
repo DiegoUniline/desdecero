@@ -167,3 +167,7 @@
 **Decisión:** Paleta B · Limpia (estilo asistente moderno): blanco/gris #F7F7F8, texto y botón principal #0D0D0D redondeado, acento #0E7C66, estados con color suave + texto (verde/ámbar/rojo), letra Inter en toda la app. Reemplaza D-032 (B/N libreta) y la tipografía del libro.
 **Origen:** P-038, el dueño eligió «B limpia».
 **Afecta:** `docs/sistema-diseno.md`, `docs/sistema-diseno-muestra.html`, `docs/bocetos/r1-cuaderno.html` (recoloreados). Solo estilo; pantallas, campos y reglas sin cambio.
+
+### D-037 · cuaderno_ce · 2026-12-05
+**Decisión:** Plan de construcción R1 aprobado (OT-01…OT-12 + QA, `docs/plan-construccion.md`). Construye el DESARROLLADOR en sesión nueva, una orden a la vez, empezando por OT-01. OT-02 (aplicar migraciones a Supabase) sigue requiriendo `CONFIRMO aplicar migraciones R1`.
+**Origen:** el dueño escribió «Apruebo el plan».

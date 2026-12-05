@@ -1,16 +1,17 @@
 # Estado del proyecto — DOCUMENTO VIVO
 > Se lee al iniciar cada sesión y se actualiza después de cada respuesta, decisión, cambio o hallazgo.
 
-**Última actualización:** 2026-12-05 · **Agente:** arquitecto
+**Última actualización:** 2026-12-05 · **Agente:** arquitecto → desarrollador
 
 ## Dónde vamos
-- **Paso:** Vuelta 3 · R1 · R.9 — Plan de construcción
+- **Paso:** Vuelta 3 · R1 · Construcción (desarrollador)
 - **Rebanada en curso:** R1 (cuaderno_ce)
 - **Módulo en curso:** cuaderno_ce (pasos 1–5)
-- **Última pregunta:** OK al plan de construcción R1 (`docs/plan-construccion.md`)
-- **Siguiente paso exacto:** R.9: el dueño revisa `docs/plan-construccion.md` (órdenes OT-01…OT-12) y da OK; luego nueva sesión con el DESARROLLADOR. R.8 ✅ D-035: migraciones 001–003 probadas en Postgres local (20/20 OK, `pruebas/r1/evidencia.txt`). ⚠️ NO aplicadas a Supabase remoto: requiere `CONFIRMO aplicar migraciones R1`.
+- **Última pregunta:** — (ninguna abierta)
+- **Siguiente paso exacto:** Sesión nueva, rol DESARROLLADOR: orden de trabajo OT-01 de `docs/plan-construccion.md` (proyecto React + sistema de diseño D-036). Antes de OT-02 pedir `CONFIRMO aplicar migraciones R1` y el proyecto Supabase a usar.
 
 ## Decisiones recientes (últimas 10)
+- D-037 Plan de construcción R1 aprobado
 - D-036 Paleta B · Limpia (reemplaza D-032)
 - D-035 R.8 base de datos R1 generada y probada localmente (sin aplicar a remoto)
 - D-001 Alumnos + mentores, cada alumno con su cuenta
