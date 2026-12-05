@@ -130,10 +130,18 @@
 **Impacto en datos:** perfil emprendedor + ideas por alumno vs. todo colgando de proyectos.
 **Respuesta:** A) Del alumno (2026-12-05) → D-018
 
-### P-020 · cuaderno_ce · ALTA · ABIERTA
+### P-020 · cuaderno_ce · ALTA · RESPONDIDA
 **Contexto:** R1 · R.1. El paso 2 permite elegir «uno o dos grupos» y el paso 4 puede mandar de regreso al paso 2 con otro usuario. Dolores (paso 3) y entrevistas (paso 4) dependen del usuario.
 **Pregunta:** ¿Los dolores y las entrevistas se ligan al usuario (grupo) al que pertenecen?
 **Opciones:** A) Sí: cada dolor y entrevista dice de qué usuario es; si cambia de usuario, lo anterior queda guardado y se ve por separado B) No: un solo usuario por proyecto y todo se mezcla
 **Recomendación:** A — el libro permite dos grupos y regresar al paso 2 sin perder lo ya investigado.
 **Impacto en datos:** usuario_objetivo_id en dolores y entrevistas.
+**Respuesta:** A) Sí, ligados (2026-12-05) → D-019
+
+### P-021 · cuaderno_ce · ALTA · ABIERTA
+**Contexto:** R1 · R.1. El libro insiste: la meta de validación se escribe ANTES de la primera entrevista (paso 4) y antes de ofrecer el PMV (paso 7, R2), para no acomodarla al resultado.
+**Pregunta:** ¿La app congela la meta de validación cuando se registra la primera entrevista?
+**Opciones:** A) Sí: queda congelada con su fecha; para cambiarla se abre una ronda nueva y la anterior queda en el historial B) Se puede editar siempre, pero queda registrada la fecha y el valor original C) Libre, sin control
+**Recomendación:** A — hace cumplir la regla del método sin perder la historia.
+**Impacto en datos:** rondas de validación con meta, fecha y estado; entrevistas ligadas a su ronda.
 **Respuesta:**

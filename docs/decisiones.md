@@ -87,3 +87,8 @@
 **Decisión:** El paso 1 («Tú, el emprendedor») es del alumno, uno solo y compartido por todos sus proyectos. Su prueba de Tres Sí lista sus ideas; de la idea elegida nace el proyecto (pasos 2–12).
 **Origen:** P-019
 **Consecuencias:** perfil del emprendedor (FODA, habilidades, pasión, recursos, pista) e ideas cuelgan del alumno; proyectos pueden nacer de una idea. Comentario del mentor en paso 1 se liga al alumno, no al proyecto (R5).
+
+### D-019 · cuaderno_ce · 2026-12-05
+**Decisión:** Un proyecto puede tener varios usuarios/grupos objetivo (1–2 elegidos). Cada dolor y cada entrevista se liga al usuario al que pertenece; cambiar de usuario no borra lo anterior.
+**Origen:** P-020
+**Consecuencias:** referencia a usuario objetivo en dolores y entrevistas; la vista filtra por usuario.

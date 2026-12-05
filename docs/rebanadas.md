@@ -21,3 +21,4 @@ Etapas del libro: C·Conócete, E·Escucha, R·Resuelve, O·Organiza, GO·Arranc
 - Paso 1 vive en el alumno; pasos 2–12 en el proyecto (✅ D-018).
 - Beneficia R5: el avance y la revisión se registran por paso (paso 1 por alumno, 2–12 por proyecto) para que el mentor comente sin cambiar tablas.
 - Beneficia R4: tablas del cuaderno ligadas a `usuario_id` / `proyecto_id`; la cuenta y la licencia se suman después sin tocarlas.
+- Dolores y entrevistas ligados a su usuario objetivo; regresar al paso 2 no pierde nada (✅ D-019).
