@@ -97,3 +97,11 @@
 **Decisión:** La meta de validación (paso 4, y paso 7 en R2) se edita libremente, sin congelarse ni guardar historial.
 **Origen:** P-021 (el dueño eligió distinto a la recomendación)
 **Consecuencias:** campo simple en el proyecto/paso; sin tabla de rondas.
+
+### D-021 · cuaderno_ce · 2026-12-05
+**Decisión:** perfiles_emprendedor con 13 campos del paso 1 (habilidades, para qué me buscan, pasión, FODA, horas, dinero arriesgable, gasto mínimo, meses de pista calculado, conclusión) + usuario_id único. 🧭 Criterio: tabla usuarios mínima (nombre, teléfono, foto; id = auth) por base fija D-006 y D-015. Ningún campo obligatorio: se guarda conforme avanza.
+**Origen:** P-023
+
+### D-022 · cuaderno_ce · 2026-12-05
+**Decisión:** Tabla ideas (Tres Sí): idea, lo_se_hacer (sí/no), me_gusta (sí/no), alguien_lo_paga (sí/no/no sé), comentario, resultado calculado. Sin límite de ideas; la app recomienda tres. 🧭 El vínculo idea→proyecto va en proyectos.idea_id (evita referencia circular).
+**Origen:** P-024

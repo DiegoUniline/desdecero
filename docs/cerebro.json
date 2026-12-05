@@ -85,7 +85,242 @@
       "modulo": "cuaderno_ce",
       "estado": "propuesta",
       "origen": "dueño",
-      "campos": [],
+      "campos": [
+        {
+          "nombre": "habilidades_tecnicas",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "Libro paso 1: inventario de habilidades técnicas",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "habilidades_personales",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "Libro paso 1: inventario de habilidades personales",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "para_que_me_buscan",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "Libro paso 1: respuestas de 3 personas a ¿para qué me buscarías?",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "pasion",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "Libro paso 1: lo que me apasiona y 3 evidencias",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "fortalezas",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "FODA: lo que sé hacer mejor que la mayoría",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "debilidades",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "FODA: lo que me cuesta o no sé",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "oportunidades",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "FODA: lo que pasa afuera y me favorece",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "amenazas",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "FODA: lo que pasa afuera y me pone en riesgo",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "horas_semana",
+          "tipo": "decimal",
+          "obligatorio": false,
+          "por_que": "Horas reales disponibles por semana",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "dinero_arriesgable",
+          "tipo": "dinero",
+          "obligatorio": false,
+          "por_que": "Dinero que puedo arriesgar sin afectar a mi familia",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "gasto_minimo_mensual",
+          "tipo": "dinero",
+          "obligatorio": false,
+          "por_que": "Gasto mínimo mensual para vivir",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "meses_pista",
+          "tipo": "decimal",
+          "obligatorio": false,
+          "por_que": "CALCULADO en BD: dinero_arriesgable / gasto_minimo_mensual (no editable)",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "conclusion",
+          "tipo": "texto",
+          "obligatorio": false,
+          "por_que": "Mayor ventaja y lo que me puede frenar, en una línea",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "usuario_id",
+          "tipo": "referencia",
+          "obligatorio": true,
+          "por_que": "Dueño del perfil; uno por alumno (D-018)",
+          "fuente": "dueño",
+          "estado": "propuesto",
+          "unico": true,
+          "ref": "usuarios"
+        }
+      ],
+      "unicos": []
+    },
+    "usuarios": {
+      "entidad": "usuario",
+      "modulo": "cuaderno_ce",
+      "estado": "propuesta",
+      "origen": "dueño",
+      "campos": [
+        {
+          "nombre": "nombre",
+          "tipo": "texto",
+          "obligatorio": true,
+          "por_que": "Base fija CR: nombre del usuario",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "telefono",
+          "tipo": "texto",
+          "obligatorio": false,
+          "por_que": "Base fija CR: teléfono",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "foto",
+          "tipo": "archivo",
+          "obligatorio": false,
+          "por_que": "Base fija CR: foto (Storage)",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        }
+      ],
+      "unicos": []
+    },
+    "ideas": {
+      "entidad": "idea",
+      "modulo": "cuaderno_ce",
+      "estado": "propuesta",
+      "origen": "dueño",
+      "campos": [
+        {
+          "nombre": "usuario_id",
+          "tipo": "referencia",
+          "obligatorio": true,
+          "por_que": "Las ideas son del alumno (D-018)",
+          "fuente": "dueño",
+          "estado": "propuesto",
+          "ref": "usuarios"
+        },
+        {
+          "nombre": "idea",
+          "tipo": "texto",
+          "obligatorio": true,
+          "por_que": "La idea de negocio",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "lo_se_hacer",
+          "tipo": "lista",
+          "obligatorio": false,
+          "por_que": "Tres Sí: talento",
+          "fuente": "dueño",
+          "estado": "propuesto",
+          "valores": [
+            "si",
+            "no"
+          ]
+        },
+        {
+          "nombre": "me_gusta",
+          "tipo": "lista",
+          "obligatorio": false,
+          "por_que": "Tres Sí: pasión",
+          "fuente": "dueño",
+          "estado": "propuesto",
+          "valores": [
+            "si",
+            "no"
+          ]
+        },
+        {
+          "nombre": "alguien_lo_paga",
+          "tipo": "lista",
+          "obligatorio": false,
+          "por_que": "Tres Sí: mercado; el paso 4 lo confirma",
+          "fuente": "dueño",
+          "estado": "propuesto",
+          "valores": [
+            "si",
+            "no",
+            "no_se"
+          ]
+        },
+        {
+          "nombre": "comentario",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "Explicación de cada respuesta (ej. No: nadie las compró)",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "resultado",
+          "tipo": "lista",
+          "obligatorio": false,
+          "por_que": "CALCULADO en BD desde las tres respuestas (libro p.12); no editable",
+          "fuente": "dueño",
+          "estado": "propuesto",
+          "valores": [
+            "pasatiempo",
+            "chamba_que_cansa",
+            "sueno_por_aprender",
+            "punto_cero",
+            "posible_punto_cero",
+            "sin_resultado"
+          ]
+        }
+      ],
       "unicos": []
     }
   },
@@ -141,16 +376,198 @@
       "modulo": "cuaderno_ce",
       "texto": "Tabla nueva perfiles_emprendedor (emprendedor) — Paso 1 del libro: quién es el emprendedor; uno por alumno y compartido por sus proyectos (D-018)",
       "origen": "dueño"
+    },
+    {
+      "id": "D-008",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "perfiles_emprendedor: agregar habilidades_tecnicas (texto_largo) — Libro paso 1: inventario de habilidades técnicas",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-009",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "perfiles_emprendedor: agregar habilidades_personales (texto_largo) — Libro paso 1: inventario de habilidades personales",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-010",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "perfiles_emprendedor: agregar para_que_me_buscan (texto_largo) — Libro paso 1: respuestas de 3 personas a ¿para qué me buscarías?",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-011",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "perfiles_emprendedor: agregar pasion (texto_largo) — Libro paso 1: lo que me apasiona y 3 evidencias",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-012",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "perfiles_emprendedor: agregar fortalezas (texto_largo) — FODA: lo que sé hacer mejor que la mayoría",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-013",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "perfiles_emprendedor: agregar debilidades (texto_largo) — FODA: lo que me cuesta o no sé",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-014",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "perfiles_emprendedor: agregar oportunidades (texto_largo) — FODA: lo que pasa afuera y me favorece",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-015",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "perfiles_emprendedor: agregar amenazas (texto_largo) — FODA: lo que pasa afuera y me pone en riesgo",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-016",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "perfiles_emprendedor: agregar horas_semana (decimal) — Horas reales disponibles por semana",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-017",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "perfiles_emprendedor: agregar dinero_arriesgable (dinero) — Dinero que puedo arriesgar sin afectar a mi familia",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-018",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "perfiles_emprendedor: agregar gasto_minimo_mensual (dinero) — Gasto mínimo mensual para vivir",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-019",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "perfiles_emprendedor: agregar meses_pista (decimal) — CALCULADO en BD: dinero_arriesgable / gasto_minimo_mensual (no editable)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-020",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "perfiles_emprendedor: agregar conclusion (texto) — Mayor ventaja y lo que me puede frenar, en una línea",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-021",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla nueva usuarios (usuario) — Base fija D-006 (perfil ligado a Supabase Auth; id = auth.users.id); mínima en R1 por D-015",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-022",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "usuarios: agregar nombre (texto) — Base fija CR: nombre del usuario",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-023",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "usuarios: agregar telefono (texto) — Base fija CR: teléfono",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-024",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "usuarios: agregar foto (archivo) — Base fija CR: foto (Storage)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-025",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "perfiles_emprendedor: agregar usuario_id (referencia) — Dueño del perfil; uno por alumno (D-018)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-026",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla nueva ideas (idea) — Paso 1 del libro: prueba de los Tres Sí; ideas del alumno, sin límite (P-025)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-027",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "ideas: agregar usuario_id (referencia) — Las ideas son del alumno (D-018)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-028",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "ideas: agregar idea (texto) — La idea de negocio",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-029",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "ideas: agregar lo_se_hacer (lista) — Tres Sí: talento",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-030",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "ideas: agregar me_gusta (lista) — Tres Sí: pasión",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-031",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "ideas: agregar alguien_lo_paga (lista) — Tres Sí: mercado; el paso 4 lo confirma",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-032",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "ideas: agregar comentario (texto_largo) — Explicación de cada respuesta (ej. No: nadie las compró)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-033",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "ideas: agregar resultado (lista) — CALCULADO en BD desde las tres respuestas (libro p.12); no editable",
+      "origen": "dueño"
     }
   ],
   "recetas_aplicadas": [],
   "sql_emitido": [],
   "migraciones": [],
   "contadores": {
-    "decision": 7,
+    "decision": 33,
     "pendiente": 0,
     "regla": 0,
-    "historial": 19
+    "historial": 45
   },
   "historial": [
     {
@@ -341,6 +758,388 @@
         "entidad": "emprendedor",
         "modulo": "cuaderno_ce",
         "por_que": "Paso 1 del libro: quién es el emprendedor; uno por alumno y compartido por sus proyectos (D-018)"
+      }
+    },
+    {
+      "n": 20,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "perfiles_emprendedor",
+        "campo": "habilidades_tecnicas",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "Libro paso 1: inventario de habilidades técnicas",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 21,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "perfiles_emprendedor",
+        "campo": "habilidades_personales",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "Libro paso 1: inventario de habilidades personales",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 22,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "perfiles_emprendedor",
+        "campo": "para_que_me_buscan",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "Libro paso 1: respuestas de 3 personas a ¿para qué me buscarías?",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 23,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "perfiles_emprendedor",
+        "campo": "pasion",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "Libro paso 1: lo que me apasiona y 3 evidencias",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 24,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "perfiles_emprendedor",
+        "campo": "fortalezas",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "FODA: lo que sé hacer mejor que la mayoría",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 25,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "perfiles_emprendedor",
+        "campo": "debilidades",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "FODA: lo que me cuesta o no sé",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 26,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "perfiles_emprendedor",
+        "campo": "oportunidades",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "FODA: lo que pasa afuera y me favorece",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 27,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "perfiles_emprendedor",
+        "campo": "amenazas",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "FODA: lo que pasa afuera y me pone en riesgo",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 28,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "perfiles_emprendedor",
+        "campo": "horas_semana",
+        "tipo": "decimal",
+        "obligatorio": false,
+        "por_que": "Horas reales disponibles por semana",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 29,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "perfiles_emprendedor",
+        "campo": "dinero_arriesgable",
+        "tipo": "dinero",
+        "obligatorio": false,
+        "por_que": "Dinero que puedo arriesgar sin afectar a mi familia",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 30,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "perfiles_emprendedor",
+        "campo": "gasto_minimo_mensual",
+        "tipo": "dinero",
+        "obligatorio": false,
+        "por_que": "Gasto mínimo mensual para vivir",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 31,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "perfiles_emprendedor",
+        "campo": "meses_pista",
+        "tipo": "decimal",
+        "obligatorio": false,
+        "por_que": "CALCULADO en BD: dinero_arriesgable / gasto_minimo_mensual (no editable)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 32,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "perfiles_emprendedor",
+        "campo": "conclusion",
+        "tipo": "texto",
+        "obligatorio": false,
+        "por_que": "Mayor ventaja y lo que me puede frenar, en una línea",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 33,
+      "fecha": "2026-12-05",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "usuarios",
+        "entidad": "usuario",
+        "modulo": "cuaderno_ce",
+        "por_que": "Base fija D-006 (perfil ligado a Supabase Auth; id = auth.users.id); mínima en R1 por D-015"
+      }
+    },
+    {
+      "n": 34,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "usuarios",
+        "campo": "nombre",
+        "tipo": "texto",
+        "obligatorio": true,
+        "por_que": "Base fija CR: nombre del usuario",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 35,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "usuarios",
+        "campo": "telefono",
+        "tipo": "texto",
+        "obligatorio": false,
+        "por_que": "Base fija CR: teléfono",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 36,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "usuarios",
+        "campo": "foto",
+        "tipo": "archivo",
+        "obligatorio": false,
+        "por_que": "Base fija CR: foto (Storage)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 37,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "perfiles_emprendedor",
+        "campo": "usuario_id",
+        "tipo": "referencia",
+        "obligatorio": true,
+        "por_que": "Dueño del perfil; uno por alumno (D-018)",
+        "ref": "usuarios",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 38,
+      "fecha": "2026-12-05",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "ideas",
+        "entidad": "idea",
+        "modulo": "cuaderno_ce",
+        "por_que": "Paso 1 del libro: prueba de los Tres Sí; ideas del alumno, sin límite (P-025)"
+      }
+    },
+    {
+      "n": 39,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "ideas",
+        "campo": "usuario_id",
+        "tipo": "referencia",
+        "obligatorio": true,
+        "por_que": "Las ideas son del alumno (D-018)",
+        "ref": "usuarios",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 40,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "ideas",
+        "campo": "idea",
+        "tipo": "texto",
+        "obligatorio": true,
+        "por_que": "La idea de negocio",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 41,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "ideas",
+        "campo": "lo_se_hacer",
+        "tipo": "lista",
+        "obligatorio": false,
+        "por_que": "Tres Sí: talento",
+        "ref": null,
+        "de": null,
+        "valores": "si,no"
+      }
+    },
+    {
+      "n": 42,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "ideas",
+        "campo": "me_gusta",
+        "tipo": "lista",
+        "obligatorio": false,
+        "por_que": "Tres Sí: pasión",
+        "ref": null,
+        "de": null,
+        "valores": "si,no"
+      }
+    },
+    {
+      "n": 43,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "ideas",
+        "campo": "alguien_lo_paga",
+        "tipo": "lista",
+        "obligatorio": false,
+        "por_que": "Tres Sí: mercado; el paso 4 lo confirma",
+        "ref": null,
+        "de": null,
+        "valores": "si,no,no_se"
+      }
+    },
+    {
+      "n": 44,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "ideas",
+        "campo": "comentario",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "Explicación de cada respuesta (ej. No: nadie las compró)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 45,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "ideas",
+        "campo": "resultado",
+        "tipo": "lista",
+        "obligatorio": false,
+        "por_que": "CALCULADO en BD desde las tres respuestas (libro p.12); no editable",
+        "ref": null,
+        "de": null,
+        "valores": "pasatiempo,chamba_que_cansa,sueno_por_aprender,punto_cero,posible_punto_cero,sin_resultado"
       }
     }
   ]

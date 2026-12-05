@@ -151,7 +151,17 @@
 **Pregunta:** ¿Confirmas el impacto de R1 para pasar a definir tablas y campos?
 **Respuesta:** Confirmo (2026-12-05). R.1 cerrado → R.2.
 
-### P-023 · cuaderno_ce · ALTA · ABIERTA
+### P-023 · cuaderno_ce · ALTA · RESPONDIDA
 **Contexto:** R1 · R.2. Tabla perfiles_emprendedor (paso 1), campos 💡 tomados del libro (Anexo A y «Tu ejercicio» paso 1).
 **Pregunta:** ¿Cuáles campos quitas o cambias? ¿Agregas alguno?
+**Respuesta:** Apruebo los 13 (2026-12-05) → D-021
+
+### P-024 · cuaderno_ce · ALTA · RESPONDIDA
+**Contexto:** R.2 tabla ideas (Tres Sí), 8 campos 💡 del libro p.~42 + propuesta de no limitar a 3 ideas.
+**Pregunta:** ¿Cuáles quitas o cambias?
+**Respuesta:** Apruebo todo, sin límite de ideas (2026-12-05) → D-022. (En el cerebro el porqué de `ideas` dice «P-025» por error de dedo: es P-024.)
+
+### P-025 · cuaderno_ce · ALTA · ABIERTA
+**Contexto:** R.2 tabla proyectos (pasos 2–12 cuelgan de aquí), con los campos de un solo valor de los pasos 4 y 5.
+**Pregunta:** ¿Cuáles campos quitas o cambias?
 **Respuesta:**

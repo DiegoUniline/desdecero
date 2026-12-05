@@ -23,3 +23,4 @@
 - 2026-12-05 · arquitecto · P-020 respondida: ligados · D-019 · P-021
 - 2026-12-05 · arquitecto · P-021 respondida: libre · D-020 · impacto R1 escrito · P-022
 - 2026-12-05 · arquitecto · P-022 confirmada · R.1 cerrado · R.2 tabla perfiles_emprendedor creada en cerebro · P-023
+- 2026-12-05 · arquitecto · P-023 y P-024 respondidas · D-021, D-022 · tablas usuarios, perfiles_emprendedor, ideas en cerebro · P-025
