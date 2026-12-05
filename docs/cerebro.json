@@ -14,8 +14,70 @@
     "cfdi": "no"
   },
   "mapa": {
-    "procesos": [],
-    "modulos": []
+    "procesos": [
+      "Recorrer el método (alumno)",
+      "Mentoría",
+      "Organizar escuela/mentoría",
+      "Licencias (Admin Uniline)"
+    ],
+    "modulos": [
+      {
+        "id": "cuaderno_ce",
+        "nombre": "Cuaderno · Conócete y Escucha (pasos 1–5)",
+        "estado": "pendiente",
+        "depende_de": []
+      },
+      {
+        "id": "cuaderno_r",
+        "nombre": "Cuaderno · Resuelve (pasos 6–8)",
+        "estado": "pendiente",
+        "depende_de": [
+          "cuaderno_ce"
+        ]
+      },
+      {
+        "id": "cuaderno_ogo",
+        "nombre": "Cuaderno · Organiza y Arranca (pasos 9–12)",
+        "estado": "pendiente",
+        "depende_de": [
+          "cuaderno_ce"
+        ]
+      },
+      {
+        "id": "acceso",
+        "nombre": "Acceso y licencias",
+        "estado": "pendiente",
+        "depende_de": [
+          "cuaderno_ce"
+        ]
+      },
+      {
+        "id": "mentoria",
+        "nombre": "Mentoría",
+        "estado": "pendiente",
+        "depende_de": [
+          "acceso",
+          "cuaderno_ce"
+        ]
+      },
+      {
+        "id": "asistente_ia",
+        "nombre": "Asistente IA Diego León",
+        "estado": "pendiente",
+        "depende_de": [
+          "acceso",
+          "cuaderno_ce"
+        ]
+      },
+      {
+        "id": "guia30",
+        "nombre": "Guía de 30 días y PDF",
+        "estado": "pendiente",
+        "depende_de": [
+          "cuaderno_ce"
+        ]
+      }
+    ]
   },
   "tablas": {},
   "pendientes": [],
@@ -72,7 +134,7 @@
     "decision": 6,
     "pendiente": 0,
     "regla": 0,
-    "historial": 7
+    "historial": 18
   },
   "historial": [
     {
@@ -136,6 +198,122 @@
       "args": {
         "clave": "cfdi",
         "valor": "no"
+      }
+    },
+    {
+      "n": 8,
+      "fecha": "2026-12-05",
+      "comando": "proceso-agregar",
+      "args": {
+        "proceso": "Recorrer el método (alumno)"
+      }
+    },
+    {
+      "n": 9,
+      "fecha": "2026-12-05",
+      "comando": "proceso-agregar",
+      "args": {
+        "proceso": "Mentoría"
+      }
+    },
+    {
+      "n": 10,
+      "fecha": "2026-12-05",
+      "comando": "proceso-agregar",
+      "args": {
+        "proceso": "Organizar escuela/mentoría"
+      }
+    },
+    {
+      "n": 11,
+      "fecha": "2026-12-05",
+      "comando": "proceso-agregar",
+      "args": {
+        "proceso": "Licencias (Admin Uniline)"
+      }
+    },
+    {
+      "n": 12,
+      "fecha": "2026-12-05",
+      "comando": "modulo-agregar",
+      "args": {
+        "id": "cuaderno_ce",
+        "nombre": "Cuaderno · Conócete y Escucha (pasos 1–5)",
+        "depende": []
+      }
+    },
+    {
+      "n": 13,
+      "fecha": "2026-12-05",
+      "comando": "modulo-agregar",
+      "args": {
+        "id": "cuaderno_r",
+        "nombre": "Cuaderno · Resuelve (pasos 6–8)",
+        "depende": [
+          "cuaderno_ce"
+        ]
+      }
+    },
+    {
+      "n": 14,
+      "fecha": "2026-12-05",
+      "comando": "modulo-agregar",
+      "args": {
+        "id": "cuaderno_ogo",
+        "nombre": "Cuaderno · Organiza y Arranca (pasos 9–12)",
+        "depende": [
+          "cuaderno_ce"
+        ]
+      }
+    },
+    {
+      "n": 15,
+      "fecha": "2026-12-05",
+      "comando": "modulo-agregar",
+      "args": {
+        "id": "acceso",
+        "nombre": "Acceso y licencias",
+        "depende": [
+          "cuaderno_ce"
+        ]
+      }
+    },
+    {
+      "n": 16,
+      "fecha": "2026-12-05",
+      "comando": "modulo-agregar",
+      "args": {
+        "id": "mentoria",
+        "nombre": "Mentoría",
+        "depende": [
+          "acceso",
+          "cuaderno_ce"
+        ]
+      }
+    },
+    {
+      "n": 17,
+      "fecha": "2026-12-05",
+      "comando": "modulo-agregar",
+      "args": {
+        "id": "asistente_ia",
+        "nombre": "Asistente IA Diego León",
+        "depende": [
+          "acceso",
+          "cuaderno_ce"
+        ]
+      }
+    },
+    {
+      "n": 18,
+      "fecha": "2026-12-05",
+      "comando": "modulo-agregar",
+      "args": {
+        "id": "guia30",
+        "nombre": "Guía de 30 días y PDF",
+        "depende": [
+          "cuaderno_ce"
+        ]
       }
     }
   ]

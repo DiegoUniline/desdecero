@@ -16,3 +16,4 @@
 - 2026-12-05 · arquitecto · P-013 respondida: se queda todo · D-012 · P-014 extras
 - 2026-12-05 · arquitecto · P-014 respondida: todo + IA «Diego León» · D-013 · P-015
 - 2026-12-05 · arquitecto · P-015 respondida: cuota por lote · D-014 · 1.2 cerrado · 1.3 rebanadas propuestas · P-016
+- 2026-12-05 · arquitecto · P-016 respondida: método completo primero · D-015 · mapa en cerebro · Vuelta 1 cerrada · P-017

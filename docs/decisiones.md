@@ -68,3 +68,8 @@
 **Decisión:** El asistente IA tiene cuota mensual de consultas por alumno, definida en cada lote de licencias.
 **Origen:** P-015
 **Consecuencias:** campo cuota_ia_mensual en lote; registro de consumo por alumno/mes validado en backend antes de llamar a la IA.
+
+### D-015 · general · 2026-12-05
+**Decisión:** Orden: primero el método completo (R1 pasos 1–5, R2 pasos 6–8, R3 pasos 9–12), después acceso, licencias y permisos (R4), mentoría (R5), IA (R6) y guía de 30 días/PDF (R7).
+**Origen:** P-016 (el dueño eligió distinto a la recomendación)
+**Consecuencias:** riesgo mitigado por criterio: el cuaderno pertenece al alumno desde R1 con login y RLS por dueño, así R4 se suma sin rehacer tablas del cuaderno.

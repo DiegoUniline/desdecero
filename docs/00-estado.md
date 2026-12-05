@@ -4,11 +4,11 @@
 **Última actualización:** 2026-12-05 · **Agente:** arquitecto
 
 ## Dónde vamos
-- **Paso:** Vuelta 1 · 1.3 — Mapa de historias y rebanadas
-- **Rebanada en curso:** —
+- **Paso:** Vuelta 2 · 2.3 — Sistema de diseño
+- **Rebanada en curso:** R1 (cuaderno_ce) — por iniciar tras 2.3
 - **Módulo en curso:** —
-- **Última pregunta:** P-016 (orden de rebanadas) — ABIERTA
-- **Siguiente paso exacto:** con el orden aprobado, registrar procesos y módulos en el cerebro (proceso-agregar, modulo-agregar --depende) y verificar con `mapa`; luego Vuelta 2 · 2.3 sistema de diseño
+- **Última pregunta:** P-017 (¿identidad visual del libro?) — ABIERTA
+- **Siguiente paso exacto:** 2.3 sistema de diseño (skill sistema-diseno + ui-ux-pro-max) con vista previa; luego R1 · R.1 impacto del mundo cuaderno_ce
 
 ## Decisiones recientes (últimas 10)
 - D-001 Alumnos + mentores, cada alumno con su cuenta
@@ -25,6 +25,7 @@
 - D-012 Funciones del cuaderno aprobadas
 - D-013 Extras aprobados; IA «Diego León»
 - D-014 Cuota mensual de IA por lote
+- D-015 Orden: método completo primero, luego permisos
 
 ## Propuestas pendientes de aprobación 💡
 - <propuesta> — <por qué>
