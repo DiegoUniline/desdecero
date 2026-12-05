@@ -38,3 +38,8 @@
 **Decisión:** Un alumno puede tener varios proyectos; cada proyecto es un cuaderno con sus 12 pasos. Cambiar de idea no borra el anterior.
 **Origen:** P-008
 **Consecuencias:** todas las plantillas cuelgan de `proyectos` (no del alumno). Cuántos proyectos permite una licencia: ❓ se decide en el mundo de licencias.
+
+### D-009 · mentoria · 2026-12-05
+**Decisión:** El mentor ve el cuaderno de sus alumnos, deja comentarios por paso y marca cada paso como revisado. No edita las respuestas del alumno.
+**Origen:** P-009
+**Consecuencias:** tablas de comentarios y revisión por paso de proyecto; notificación al alumno cuando hay comentario (tabla notificaciones, D-006).

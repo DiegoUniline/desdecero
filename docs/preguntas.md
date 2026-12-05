@@ -59,9 +59,16 @@
 **Recomendación:** A — si en el paso 8 decide detenerse, empieza otra idea sin borrar la anterior.
 **Respuesta:** A) Varios proyectos (2026-12-05) → D-008
 
-### P-009 · mentoria · ALTA · ABIERTA
+### P-009 · mentoria · ALTA · RESPONDIDA
 **Contexto:** 1.1, proceso del mentor.
 **Pregunta:** ¿Qué hace el mentor sobre el cuaderno del alumno?
 **Opciones:** A) Ve y deja comentarios por paso; solo el alumno edita B) Además puede editar las respuestas del alumno C) Comenta y además marca cada paso como «revisado/aprobado»
 **Recomendación:** C — comentar sin tocar lo del alumno, y que el alumno vea qué pasos ya revisó su mentor.
+**Respuesta:** C) Comenta y marca revisado (2026-12-05) → D-009
+
+### P-010 · cuentas · ALTA · ABIERTA
+**Contexto:** 1.1, proceso de la escuela/mentor que compra licencias. Falta cómo queda un alumno ligado a su mentor.
+**Pregunta:** ¿Cómo queda un alumno con su mentor?
+**Opciones:** A) El admin de cuenta arma grupos con su(s) mentor(es); el código que canjea el alumno ya lo mete a ese grupo B) El admin asigna a mano a cada alumno con un mentor después de que canjea C) El alumno invita a su mentor por correo
+**Recomendación:** A — el alumno no hace nada extra y la escuela organiza por generación/taller.
 **Respuesta:**

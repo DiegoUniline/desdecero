@@ -7,7 +7,7 @@
 - **Paso:** Vuelta 1 · 1.1 — Cuéntame cómo trabajas
 - **Rebanada en curso:** —
 - **Módulo en curso:** —
-- **Última pregunta:** P-009 (¿qué hace el mentor sobre el cuaderno?) — ABIERTA
+- **Última pregunta:** P-010 (¿cómo queda un alumno ligado a su mentor?) — ABIERTA
 - **Siguiente paso exacto:** seguir 1.1 con relatos de: alumno (recorrido del método), mentor (revisión), escuela/admin de cuenta (alta de grupos y licencias), Admin Uniline (códigos). Escribir historias en historias.md
 
 ## Decisiones recientes (últimas 10)
@@ -19,6 +19,7 @@
 - D-006 Base fija aprobada completa
 - D-007 Pasos en orden sugerido, libre
 - D-008 Varios proyectos por alumno
+- D-009 Mentor comenta y marca revisado; no edita
 
 ## Propuestas pendientes de aprobación 💡
 - <propuesta> — <por qué>
