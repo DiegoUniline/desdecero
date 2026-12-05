@@ -24,3 +24,8 @@
 **Decisión:** Cuatro roles: Admin Uniline (plataforma), Admin de cuenta (escuela o mentor dueño de licencias), Mentor/maestro, Alumno/emprendedor (el lector independiente es alumno sin mentor).
 **Origen:** P-005
 **Consecuencias:** 🧭 Criterio CR-08: permisos configurables por rol (vista + acción) con valores iniciales, porque la app se renta y hay varios roles.
+
+### D-006 · general · 2026-12-05
+**Decisión:** Base fija aprobada completa: cuentas, usuarios, roles, usuarios_cuenta, permisos, configuracion, bitacora, archivos, notificaciones. Sin sucursales ni folios.
+**Origen:** P-006
+**Consecuencias:** Vuelta 0 cerrada; sigue Vuelta 1.

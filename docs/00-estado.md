@@ -4,11 +4,11 @@
 **Última actualización:** 2026-12-05 · **Agente:** arquitecto
 
 ## Dónde vamos
-- **Paso:** Vuelta 0 · 0.4 — Base fija
+- **Paso:** Vuelta 1 · 1.1 — Cuéntame cómo trabajas
 - **Rebanada en curso:** —
 - **Módulo en curso:** —
-- **Última pregunta:** P-006 (base fija: ¿quitas alguna tabla?) — ABIERTA
-- **Siguiente paso exacto:** registrar P-006 en 00-mapa.md como confirmada; pasar a Vuelta 1 · 1.1 «Cuéntame cómo trabajas» (alumno con el libro, mentor/maestro, escuela)
+- **Última pregunta:** P-007 (¿orden estricto de pasos o libre?) — ABIERTA
+- **Siguiente paso exacto:** seguir 1.1 con relatos de: alumno (recorrido del método), mentor (revisión), escuela/admin de cuenta (alta de grupos y licencias), Admin Uniline (códigos). Escribir historias en historias.md
 
 ## Decisiones recientes (últimas 10)
 - D-001 Alumnos + mentores, cada alumno con su cuenta
@@ -16,6 +16,7 @@
 - D-003 Acceso por códigos de licencia; sin pagos en la app en v1
 - D-004 Web React + Supabase; sucursales y CFDI no en v1
 - D-005 Cuatro roles; permisos configurables (CR-08)
+- D-006 Base fija aprobada completa
 
 ## Propuestas pendientes de aprobación 💡
 - <propuesta> — <por qué>

@@ -1,6 +1,6 @@
 # Mapa del sistema
 
-## Base fija (paso 0.4 — 💡 PROPUESTA, pendiente P-006)
+## Base fija (✅ D-006, 2026-12-05)
 | Tabla | Para qué | Por qué entra |
 |---|---|---|
 | cuentas | La escuela, el mentor independiente o el lector individual dueño de licencias; nombre, tipo, logo, colores | C1 = se renta (CR-16: `cuenta_id` en lugar de `empresa_id`) |

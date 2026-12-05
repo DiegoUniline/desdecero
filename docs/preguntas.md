@@ -39,8 +39,15 @@
 **Impacto en datos:** tabla de miembros de cuenta con rol; permisos RLS.
 **Respuesta:** se quedan los cuatro (2026-12-05) → D-005
 
-### P-006 · general · ALTA · ABIERTA
+### P-006 · general · ALTA · RESPONDIDA
 **Contexto:** paso 0.4. Base fija de criterio-uniline adaptada a D-001..D-005 (ver 00-mapa.md).
 **Pregunta:** ¿Cuáles tablas de la base fija quitas?
 **Recomendación:** dejarlas todas.
+**Respuesta:** se queda todo (2026-12-05) → D-006
+
+### P-007 · cuaderno · ALTA · ABIERTA
+**Contexto:** Vuelta 1 · 1.1 «Cuéntame cómo trabajas». Primer proceso: el alumno recorriendo el método.
+**Pregunta:** Cuando un alumno trabaja el método hoy (taller o libro), ¿lo hace en orden estricto (no pasa al paso 2 sin terminar el 1) o puede saltar y volver?
+**Opciones:** A) Orden con candado: se desbloquea al cumplir el checklist B) Orden sugerido, puede saltar C) El mentor desbloquea los pasos
+**Recomendación:** B con avance visible — el libro permite regresar (paso 4 → volver al 3; paso 8 vueltas).
 **Respuesta:**
