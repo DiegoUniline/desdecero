@@ -53,3 +53,8 @@
 **Decisión:** La vigencia se define al generar cada lote de códigos (p. ej. 6 o 12 meses). Al vencer, el alumno conserva su cuaderno en solo lectura; nunca se borra.
 **Origen:** P-011
 **Consecuencias:** lote de licencias con duración; licencia canjeada con fecha de vencimiento; permisos de escritura validados en BD contra la vigencia; aviso de «licencia por vencer» (notificaciones).
+
+### D-012 · cuaderno · 2026-12-05
+**Decisión:** Entran en v1: cálculos automáticos, resultado de Tres Sí, ejemplos del libro por plantilla, tablero semanal de KPI con semáforo y guardado automático (criterio).
+**Origen:** P-013
+**Consecuencias:** los cálculos se hacen en un solo lugar (BD/función), el front solo muestra; contenido de ejemplos del libro como catálogo del sistema.

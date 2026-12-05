@@ -85,7 +85,12 @@
 **Pregunta:** ¿Estos cuatro procesos cubren toda la operación o falta alguno?
 **Respuesta:** están completos (2026-12-05). 1.1 cerrado.
 
-### P-013 · cuaderno · ALTA · ABIERTA
+### P-013 · cuaderno · ALTA · RESPONDIDA
 **Contexto:** 1.2, grupo Cuaderno: funciones 💡 de funciones.md.
 **Pregunta:** ¿Cuáles quitas o mandas para después? (sin marcar = entran en v1)
+**Respuesta:** se queda todo (2026-12-05) → D-012
+
+### P-014 · extras · ALTA · ABIERTA
+**Contexto:** 1.2, grupo Extras + tablero de grupo.
+**Pregunta:** ¿Cuáles quitas o mandas para después? (IA, guía 30 días, PDF, tablero de grupo)
 **Respuesta:**
