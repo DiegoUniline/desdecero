@@ -5,7 +5,9 @@
     "giro": "metodo-emprendimiento",
     "creado": "2026-12-05"
   },
-  "condiciones": {},
+  "condiciones": {
+    "multiempresa": "si"
+  },
   "mapa": {
     "procesos": [],
     "modulos": []
@@ -14,15 +16,23 @@
   "pendientes": [],
   "compromisos": [],
   "reglas": [],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "id": "D-001",
+      "fecha": "2026-12-05",
+      "modulo": null,
+      "texto": "¿Lo vas a rentar a varias empresas o es para un solo negocio? → Varias empresas (rentar)",
+      "origen": "gancho multiempresa"
+    }
+  ],
   "recetas_aplicadas": [],
   "sql_emitido": [],
   "migraciones": [],
   "contadores": {
-    "decision": 0,
+    "decision": 1,
     "pendiente": 0,
     "regla": 0,
-    "historial": 1
+    "historial": 2
   },
   "historial": [
     {
@@ -32,6 +42,15 @@
       "args": {
         "nombre": "Desde Cero",
         "giro": "metodo-emprendimiento"
+      }
+    },
+    {
+      "n": 2,
+      "fecha": "2026-12-05",
+      "comando": "condicion",
+      "args": {
+        "clave": "multiempresa",
+        "valor": "si"
       }
     }
   ]
