@@ -43,3 +43,4 @@
 - 2026-12-05 · arquitecto · P-038 respondida: B limpia · D-036 · sistema de diseño, muestra y bocetos R1 actualizados · vuelve R.9 (plan espera OK)
 - 2026-12-05 · arquitecto · plan R1 aprobado · D-037 · R1 pasa a construcción (desarrollador, OT-01)
 - 2026-12-05 · desarrollador · OT-01 terminada: app/ React+TS con sistema de diseño B · Limpia, 10 pruebas, lint 0, sin colores sueltos, capturas 375/1280 · sigue OT-02 (requiere CONFIRMO)
+- 2026-12-05 · desarrollador · D-038: Supabase «Desdecero» (vacío, comprobado) + despliegue Cloudflare (OT-13 agregada) · OT-02 espera CONFIRMO

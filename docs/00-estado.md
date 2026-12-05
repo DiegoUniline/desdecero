@@ -8,7 +8,7 @@
 - **Rebanada en curso:** R1 (cuaderno_ce)
 - **Módulo en curso:** cuaderno_ce (pasos 1–5)
 - **Última pregunta:** — (ninguna abierta)
-- **Siguiente paso exacto:** OT-01 ✅ (app React + diseño B · Limpia, `docs/ordenes/OT-01.md`). Sigue OT-02: el dueño indica qué proyecto Supabase usar y escribe `CONFIRMO aplicar migraciones R1`; luego repetir las 20 pruebas contra ese proyecto.
+- **Siguiente paso exacto:** OT-02: aplicar 001–003 en Supabase «Desdecero» (aukpdnphbujecxvenvky, vacío) en cuanto el dueño escriba `CONFIRMO aplicar migraciones R1`; luego correr las 20 pruebas allí. Despliegue Cloudflare = OT-13.
 
 ## Decisiones recientes (últimas 10)
 - D-037 Plan de construcción R1 aprobado

@@ -6,7 +6,7 @@ Regla: cada orden se construye, se prueba y se muestra antes de pasar a la sigui
 | OT | Qué se construye | Cómo se comprueba | Depende de |
 |---|---|---|---|
 | OT-01 ✅ | Proyecto React (Vite + TypeScript) con el sistema de diseño B · Limpia (blanco/gris, acento verde azulado, Inter, botón negro redondo, chips de color suave) | Página de muestra igual a `sistema-diseno-muestra.html`; build sin errores | — |
-| OT-02 | Supabase: crear proyecto y aplicar migraciones 001–003 | Repetir las 20 pruebas contra el proyecto real | ⚠️ `CONFIRMO aplicar migraciones R1` |
+| OT-02 | Supabase «Desdecero» (D-038): aplicar migraciones 001–003 | Repetir las 20 pruebas contra el proyecto real | ⚠️ `CONFIRMO aplicar migraciones R1` |
 | OT-03 | Entrar / registrarse (correo y contraseña), salir | Se crea alumno + perfil automáticamente; otro alumno no ve nada | OT-01, OT-02 |
 | OT-04 | Esqueleto: menú pizarrón (computadora), barra inferior (celular), mapa de 12 pasos con estado | Navegación en 375 px y 1280 px | OT-03 |
 | OT-05 | Paso 1 «Tú, el emprendedor»: habilidades, FODA, pista (meses calculados), conclusión; guardado automático «Guardado ✓» | Pista 30 000 / 12 000 = 2.5; gasto 0 = vacío | OT-04 |
@@ -17,6 +17,7 @@ Regla: cada orden se construye, se prueba y se muestra antes de pasar a la sigui
 | OT-10 | Paso 4: meta de validación, guion, entrevistas, qué dolores confirmó, avance contra la meta y decisión | Mismo dolor dos veces rechazado | OT-09 |
 | OT-11 | Paso 5: competidores, criterios, calificación, acciones (eliminar/reducir/incrementar/crear) | Tabla en celular como tarjetas | OT-09 |
 | OT-12 | Checklist «Sabes que terminaste cuando…» y estado del paso en cada pantalla | Terminar sin casillas permitido; fecha registrada | OT-05…OT-11 |
+| OT-13 | Despliegue en Cloudflare Pages (D-038): build de `app/`, regla de rutas para la app de una página, variables públicas de Supabase, dominio | La app abre desde la URL pública y entra un alumno de prueba | OT-03 |
 | QA | Pruebas de extremo a extremo (Playwright) por pantalla en celular y computadora + evaluación UX móvil | Evidencia en `pruebas/r1/` | Todo |
 
 ## Pendientes que no frenan la construcción

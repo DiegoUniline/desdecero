@@ -171,3 +171,9 @@
 ### D-037 · cuaderno_ce · 2026-12-05
 **Decisión:** Plan de construcción R1 aprobado (OT-01…OT-12 + QA, `docs/plan-construccion.md`). Construye el DESARROLLADOR en sesión nueva, una orden a la vez, empezando por OT-01. OT-02 (aplicar migraciones a Supabase) sigue requiriendo `CONFIRMO aplicar migraciones R1`.
 **Origen:** el dueño escribió «Apruebo el plan».
+
+### D-038 · infraestructura · 2026-12-05
+**Decisión:** Base de datos en el proyecto Supabase «Desdecero» (ref `aukpdnphbujecxvenvky`, us-east-2, Postgres 17). La app se desplegará en Cloudflare (Pages).
+**Origen:** el dueño: «Desdecero así se llama el proyecto en Supabase y desplegaré en Cloudflare».
+**Comprobado (solo lectura):** proyecto creado hoy, activo, 0 tablas en public, 0 migraciones.
+**Pendiente:** aplicar migraciones 001–003 requiere `CONFIRMO aplicar migraciones R1`. Despliegue en Cloudflare se agrega al plan como OT-13.
