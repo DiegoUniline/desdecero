@@ -4,10 +4,10 @@
 **Última actualización:** 2026-12-05 · **Agente:** arquitecto
 
 ## Dónde vamos
-- **Paso:** Vuelta 3 · R1 · R.4 — Procesos, permisos y qué pasa si
+- **Paso:** Vuelta 3 · R1 · R.5 — Pantallas y flujos
 - **Rebanada en curso:** R1 (cuaderno_ce)
 - **Módulo en curso:** cuaderno_ce (pasos 1–5)
-- **Última pregunta:** P-032 (¿cambias algún qué pasa si?) — ABIERTA
+- **Última pregunta:** P-033 (pantallas R1) — por preguntar
 - **Siguiente paso exacto:** cerrar R.4 con P-032; R.5 pantallas del cuaderno pasos 1–5 con bocetos (sistema de diseño aprobado). ⚠️ R.8: empresa_id automático del cerebro
 
 ## Decisiones recientes (últimas 10)
@@ -37,6 +37,7 @@
 - D-024 Tabla usuarios_objetivo
 - D-025 Dolores · D-026 Entrevistas · D-027 Competencia
 - D-028 Contenido del libro y avance; R.2 completo (16 tablas)
+- D-029 Procesos, permisos y 13 qué pasa si de R1
 
 ## Propuestas pendientes de aprobación 💡
 - <propuesta> — <por qué>

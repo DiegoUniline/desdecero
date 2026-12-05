@@ -130,3 +130,7 @@
 **Decisión:** Contenido del libro en tablas del sistema editables por Admin Uniline (pasos_metodo, ejemplos_paso, checklist_items, sin empresa) y avance del alumno (avance_pasos con estado sin_iniciar/en_progreso/terminado; avance_checklist). Revisión del mentor se agrega en R5.
 **Origen:** P-030
 **Consecuencias:** R.2 completo (16 tablas); todas aprobadas en el cerebro. ⚠️ R.8: quitar empresa_id automático de tablas de sistema y decidir empresa_id vs usuario_id en tablas del alumno (cuentas llegan en R4).
+
+### D-029 · cuaderno_ce · 2026-12-05
+**Decisión:** Aprobados procesos, permisos hasta R4 (alumno solo lo suyo; contenido del libro solo Admin Uniline) y los 13 «qué pasa si» de R1 con su lugar de garantía (rebanadas.md R.4).
+**Origen:** P-032

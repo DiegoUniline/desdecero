@@ -27,7 +27,7 @@ Etapas del libro: C·Conócete, E·Escucha, R·Resuelve, O·Organiza, GO·Arranc
 - 🧭 Criterio: los cálculos (pista, puntos de dolor, % de confirmación) se hacen en BD; el front solo los muestra (D-012).
 - Qué pasa si… (cruces): archivar un proyecto → el mentor (R5) deja de verlo en su tablero pero sus comentarios se conservan; vence la licencia (R4) → el cuaderno queda en solo lectura (D-011); la IA (R6) lee paso 1 del alumno + pasos del proyecto.
 
-## R1 · R.4 Procesos, permisos y qué pasa si — 💡 PROPUESTA (P-032)
+## R1 · R.4 Procesos, permisos y qué pasa si — ✅ D-029
 **Permisos hasta R4** (🧭 CR-07 temporal; en R4 pasan a configurables CR-08): el alumno ve y edita solo lo suyo (RLS `usuario_id = auth.uid()`, y por proyecto para tablas hijas); el contenido del libro (pasos_metodo, ejemplos_paso, checklist_items) lo lee cualquiera con sesión y solo lo edita Admin Uniline.
 
 **Procesos:** registro → se crea su perfil y su avance del paso 1 · crear proyecto desde una idea o en blanco · llenar plantillas con guardado automático por campo · marcar casillas · marcar paso terminado · archivar / restaurar.

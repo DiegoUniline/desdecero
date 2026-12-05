@@ -28,3 +28,4 @@
 - 2026-12-05 · arquitecto · P-027..P-029 respondidas · D-025..D-027 · dolores, entrevistas, competencia en cerebro
 - 2026-12-05 · arquitecto · P-030 respondida · D-028 · 16 tablas aprobadas en cerebro · R.2 cerrado · P-031
 - 2026-12-05 · arquitecto · P-031: plantillas guardadas · R.3 cerrado · R.4 propuesta (13 qué pasa si) · P-032
+- 2026-12-05 · arquitecto · P-032 respondida · D-029 · R.4 cerrado · inicia R.5

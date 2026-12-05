@@ -194,7 +194,7 @@
 **Recomendación:** A — son reutilizables para otro método o taller de Uniline.
 **Respuesta:** A) Sí, todas (2026-12-05) → 16 plantillas en .claude/cerebro/biblioteca/entidades. R.3 cerrado.
 
-### P-032 · cuaderno_ce · ALTA · ABIERTA
+### P-032 · cuaderno_ce · ALTA · RESPONDIDA
 **Contexto:** R1 · R.4. Procesos, permisos y 13 casos «qué pasa si» en rebanadas.md.
 **Pregunta:** ¿Cuáles casos cambias?
-**Respuesta:**
+**Respuesta:** Apruebo los 13 (2026-12-05) → D-029. R.4 cerrado.
