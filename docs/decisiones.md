@@ -58,3 +58,8 @@
 **Decisión:** Entran en v1: cálculos automáticos, resultado de Tres Sí, ejemplos del libro por plantilla, tablero semanal de KPI con semáforo y guardado automático (criterio).
 **Origen:** P-013
 **Consecuencias:** los cálculos se hacen en un solo lugar (BD/función), el front solo muestra; contenido de ejemplos del libro como catálogo del sistema.
+
+### D-013 · extras · 2026-12-05
+**Decisión:** Entran en v1: asistente de IA experto en el libro llamado «Diego León» (persona del autor, que es el dueño), guía de 30 días con registro diario, exportar cuaderno a PDF y tablero de avance del grupo.
+**Origen:** P-014
+**Consecuencias:** la IA se llama desde backend (Edge Function), nunca con llaves en el front; contexto = libro + respuestas del alumno. Proveedor de IA ❓ por decidir en su rebanada.

@@ -7,7 +7,7 @@
 - **Paso:** Vuelta 1 · 1.2 — Catálogo de funciones
 - **Rebanada en curso:** —
 - **Módulo en curso:** —
-- **Última pregunta:** P-014 (extras: IA, 30 días, PDF, tablero de grupo) — ABIERTA
+- **Última pregunta:** P-015 (límite de uso de la IA) — ABIERTA
 - **Siguiente paso exacto:** cerrar grupo Cuaderno; luego grupos Mentoría (extras), Escuela/reportes, Licencias/admin, Extras (IA con prompts del Anexo B, guía de 30 días, exportar PDF); después 1.3 rebanadas
 
 ## Decisiones recientes (últimas 10)
@@ -23,6 +23,7 @@
 - D-010 Código de licencia ligado a grupo con mentores
 - D-011 Vigencia por lote; vencida = solo lectura
 - D-012 Funciones del cuaderno aprobadas
+- D-013 Extras aprobados; IA «Diego León»
 
 ## Propuestas pendientes de aprobación 💡
 - <propuesta> — <por qué>

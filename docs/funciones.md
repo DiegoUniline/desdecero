@@ -16,7 +16,7 @@
 | Escuela | Grupos con mentores | Organizar | ✅ v1 | D-010 |
 | Licencias | Lotes de códigos con vigencia, canje | Acceso | ✅ v1 | D-003, D-011 |
 | Licencias | Solo lectura al vencer + aviso previo | No perder trabajo | ✅ v1 | D-011 |
-| Extras | Asistente IA que revisa cada paso (prompts del Anexo B: huecos, contradicciones, 3 acciones) | Retroalimentación sin mentor | 💡 propuesta | libro Anexo B |
-| Extras | Guía de 30 días con registro diario (lo que hice / aprendí / terminado) | Hábito y racha | 💡 propuesta | libro p.137–140 |
-| Extras | Exportar el cuaderno a PDF | Compartir / imprimir | 💡 propuesta | criterio |
-| Escuela | Tablero del grupo: avance de cada alumno por paso | Mentor/escuela ven quién va atrasado | 💡 propuesta | D-009, D-010 |
+| Extras | Asistente IA que revisa cada paso (prompts del Anexo B: huecos, contradicciones, 3 acciones) | Retroalimentación sin mentor; agente experto en el libro llamado «Diego León» | ✅ v1 | P-014 |
+| Extras | Guía de 30 días con registro diario (lo que hice / aprendí / terminado) | Hábito y racha | ✅ v1 | P-014 |
+| Extras | Exportar el cuaderno a PDF | Compartir / imprimir | ✅ v1 | P-014 |
+| Escuela | Tablero del grupo: avance de cada alumno por paso | Mentor/escuela ven quién va atrasado | ✅ v1 | P-014 |

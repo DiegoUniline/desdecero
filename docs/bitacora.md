@@ -14,3 +14,4 @@
 - 2026-12-05 · arquitecto · P-011 respondida: vigencia por lote · D-011 · resumen 1.1 · P-012
 - 2026-12-05 · arquitecto · P-012: procesos completos, 1.1 cerrado · 1.2 funciones.md propuesto · P-013
 - 2026-12-05 · arquitecto · P-013 respondida: se queda todo · D-012 · P-014 extras
+- 2026-12-05 · arquitecto · P-014 respondida: todo + IA «Diego León» · D-013 · P-015

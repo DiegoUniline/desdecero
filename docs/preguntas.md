@@ -90,7 +90,15 @@
 **Pregunta:** ¿Cuáles quitas o mandas para después? (sin marcar = entran en v1)
 **Respuesta:** se queda todo (2026-12-05) → D-012
 
-### P-014 · extras · ALTA · ABIERTA
+### P-014 · extras · ALTA · RESPONDIDA
 **Contexto:** 1.2, grupo Extras + tablero de grupo.
 **Pregunta:** ¿Cuáles quitas o mandas para después? (IA, guía 30 días, PDF, tablero de grupo)
+**Respuesta:** "se queda todo; el agente de IA es experto en el libro y se llama Diego León" (2026-12-05) → D-013
+
+### P-015 · extras · ALTA · ABIERTA
+**Contexto:** la IA cuesta por uso; con miles de alumnos el costo crece sin control.
+**Pregunta:** ¿Cómo se limita el uso del asistente «Diego León»?
+**Opciones:** A) Límite de consultas por alumno al mes, configurable por lote de licencias B) Sin límite C) Solo para algunos lotes (el admin decide si el lote incluye IA)
+**Recomendación:** A — controla el costo y permite vender lotes con más o menos consultas.
+**Impacto en datos:** campo de cuota en lote de licencias; registro de consumo por alumno.
 **Respuesta:**
