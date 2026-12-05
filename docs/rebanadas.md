@@ -48,7 +48,7 @@ Etapas del libro: C·Conócete, E·Escucha, R·Resuelve, O·Organiza, GO·Arranc
 | 12 | Un alumno intenta editar el contenido del libro | Bloqueado | RLS |
 | 13 | Vence la licencia (cuando exista R4) | Solo lectura | RLS + función (D-011) |
 
-## R1 · R.5 Pantallas — 💡 PROPUESTA (P-033) · bocetos en `docs/bocetos/r1-cuaderno.html`
+## R1 · R.5 Pantallas — ✅ D-030 · bocetos en `docs/bocetos/r1-cuaderno.html`
 1. Inicio «Mis proyectos» (tarjeta del paso 1 + proyectos con avance; nuevo desde idea o en blanco; archivar/restaurar)
 2. Paso 1 · Tú (inventario, FODA, recursos con meses de pista calculado, conclusión, checklist)
 3. Tres Sí (tabla de ideas con resultado calculado; «Crear proyecto» desde una idea; aviso desde la 4.ª idea)
@@ -59,3 +59,6 @@ Etapas del libro: C·Conócete, E·Escucha, R·Resuelve, O·Organiza, GO·Arranc
 8. Celular: barra de pasos desplazable, filas como tarjetas, barra inferior (Proyectos · Pasos · Diego León · Perfil)
 Todas: estructura aprobada en D-017 (pregunta, idea clave, ejemplo plegable, plantilla, «Guardado ✓», checklist y botón terminado).
 Nota: el botón «Preguntar a Diego León» se ve desde R1 pero funciona hasta R6 (en R1 se oculta).
+
+## ⚠️ Inconsistencia abierta antes de R.7
+- ⚠️ empresa_id automático del cerebro en tablas del alumno y de sistema vs D-011/D-015 → P-034.

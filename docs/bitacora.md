@@ -30,3 +30,4 @@
 - 2026-12-05 · arquitecto · P-031: plantillas guardadas · R.3 cerrado · R.4 propuesta (13 qué pasa si) · P-032
 - 2026-12-05 · arquitecto · P-032 respondida · D-029 · R.4 cerrado · inicia R.5
 - 2026-12-05 · arquitecto · R.5 bocetos de 8 pantallas R1 · P-033
+- 2026-12-05 · arquitecto · P-033 respondida · D-030 · R.5/R.6 cerrados · doc del módulo generado · ⚠️ empresa_id detectado · P-034

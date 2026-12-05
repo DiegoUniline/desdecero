@@ -4,11 +4,11 @@
 **Última actualización:** 2026-12-05 · **Agente:** arquitecto
 
 ## Dónde vamos
-- **Paso:** Vuelta 3 · R1 · R.5 — Pantallas y flujos
+- **Paso:** Vuelta 3 · R1 · R.7 — Cierre y aprobación
 - **Rebanada en curso:** R1 (cuaderno_ce)
 - **Módulo en curso:** cuaderno_ce (pasos 1–5)
-- **Última pregunta:** P-033 (¿cambias algo de las pantallas R1?) — ABIERTA
-- **Siguiente paso exacto:** cerrar R.4 con P-032; R.5 pantallas del cuaderno pasos 1–5 con bocetos (sistema de diseño aprobado). ⚠️ R.8: empresa_id automático del cerebro
+- **Última pregunta:** P-034 (¿cuaderno del alumno o de la escuela? — resuelve ⚠️ empresa_id) — ABIERTA
+- **Siguiente paso exacto:** resolver P-034 (⚠️ empresa_id); con 0 ⚠️, resumen de R1 y pedir `APROBADO R1`; luego cerrar-modulo, doc, R.8 migración
 
 ## Decisiones recientes (últimas 10)
 - D-001 Alumnos + mentores, cada alumno con su cuenta
@@ -38,6 +38,7 @@
 - D-025 Dolores · D-026 Entrevistas · D-027 Competencia
 - D-028 Contenido del libro y avance; R.2 completo (16 tablas)
 - D-029 Procesos, permisos y 13 qué pasa si de R1
+- D-030 Pantallas R1 aprobadas
 
 ## Propuestas pendientes de aprobación 💡
 - <propuesta> — <por qué>

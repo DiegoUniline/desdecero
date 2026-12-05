@@ -134,3 +134,7 @@
 ### D-029 · cuaderno_ce · 2026-12-05
 **Decisión:** Aprobados procesos, permisos hasta R4 (alumno solo lo suyo; contenido del libro solo Admin Uniline) y los 13 «qué pasa si» de R1 con su lugar de garantía (rebanadas.md R.4).
 **Origen:** P-032
+
+### D-030 · cuaderno_ce · 2026-12-05
+**Decisión:** Aprobadas las 8 pantallas de R1 (docs/bocetos/r1-cuaderno.html). 🧭 R.6: R1 no tiene avisos, reportes ni integraciones.
+**Origen:** P-033

@@ -199,7 +199,15 @@
 **Pregunta:** ¿Cuáles casos cambias?
 **Respuesta:** Apruebo los 13 (2026-12-05) → D-029. R.4 cerrado.
 
-### P-033 · cuaderno_ce · ALTA · ABIERTA
+### P-033 · cuaderno_ce · ALTA · RESPONDIDA
 **Contexto:** R1 · R.5. 8 bocetos en docs/bocetos/r1-cuaderno.html.
 **Pregunta:** ¿Qué cambias de las pantallas?
+**Respuesta:** Apruebo las 8 (2026-12-05) → D-030. R.5 cerrado. R.6: 🧭 sin avisos ni integraciones en R1 (avisos en R5, IA en R6).
+
+### P-034 · cuaderno_ce · ALTA · ABIERTA
+**Contexto:** R.7 exige 0 ⚠️. ⚠️ El cerebro, con multiempresa=si, pone `empresa_id NOT NULL` (la cuenta/escuela) en TODAS las tablas, incluido el cuaderno del alumno y el contenido del libro. Eso amarra el cuaderno a la escuela, choca con D-015 (cuentas llegan en R4) y con D-011 (el alumno conserva su trabajo).
+**Pregunta:** ¿De quién es el cuaderno: del alumno o de la escuela/cuenta que pagó la licencia?
+**Opciones:** A) Del alumno: lo conserva si cambia de escuela, se le vence la licencia o compra el libro; la escuela y el mentor lo ven mientras esté en su grupo B) De la escuela: queda dentro de la cuenta que pagó; si el alumno se va, empieza de cero
+**Recomendación:** A — es su trabajo personal y encaja con D-011 y D-015.
+**Impacto en datos:** A → tablas del cuaderno sin empresa_id (dueño usuario_id), cerebro `multiempresa=no` y `cuenta_id` explícito en las tablas de R4 (grupos, lotes, códigos). B → crear desde R1 la cuenta y empresa_id en todo.
 **Respuesta:**
