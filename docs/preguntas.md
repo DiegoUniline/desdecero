@@ -227,5 +227,5 @@
 **Pregunta:** ¿Variante 1 (libreta B/N con menú pizarrón) o 2 (todo pizarrón)?
 **Respuesta:** 1) Libreta B/N (2026-12-05) → D-032
 
-### P-038 · diseño · 2026-12-05 · ❓ ABIERTA
+### P-038 · diseño · 2026-12-05 · ✅ RESPONDIDA: «B limpia» → D-036
 El dueño: «el mock sigue feo, no es literal blanco y negro; quiero colores limpios tipo ChatGPT / Claude, pero no libro literal». Mockup `docs/bocetos/paleta-limpia.html` con 2 variantes: A Cálida (crema + terracota #AE5534, títulos con serifa suave) · B Limpia (blanco + gris, botón negro redondo, acento verde azulado #0E7C66). Estados vuelven a color suave + texto. Contraste AA medido (≥5:1). Si se elige, reemplaza D-032.

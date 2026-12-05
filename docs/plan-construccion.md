@@ -1,11 +1,11 @@
 # Plan de construcción — R1 (cuaderno_ce, pasos 1–5)
 Estado: 🟡 PROPUESTO · espera OK del dueño · 2026-12-05
-Base: D-030 pantallas (`docs/bocetos/r1-cuaderno.html`), D-032 diseño B/N, D-035 base de datos probada.
+Base: D-030 pantallas (`docs/bocetos/r1-cuaderno.html`), D-036 diseño B · Limpia, D-035 base de datos probada.
 Regla: cada orden se construye, se prueba y se muestra antes de pasar a la siguiente. Ninguna toca reglas ya aprobadas.
 
 | OT | Qué se construye | Cómo se comprueba | Depende de |
 |---|---|---|---|
-| OT-01 | Proyecto React (Vite + TypeScript) con el sistema de diseño B/N (colores, Lora/Montserrat, botones, tarjetas, chips por forma) | Página de muestra igual a `sistema-diseno-muestra.html`; build sin errores | — |
+| OT-01 | Proyecto React (Vite + TypeScript) con el sistema de diseño B · Limpia (blanco/gris, acento verde azulado, Inter, botón negro redondo, chips de color suave) | Página de muestra igual a `sistema-diseno-muestra.html`; build sin errores | — |
 | OT-02 | Supabase: crear proyecto y aplicar migraciones 001–003 | Repetir las 20 pruebas contra el proyecto real | ⚠️ `CONFIRMO aplicar migraciones R1` |
 | OT-03 | Entrar / registrarse (correo y contraseña), salir | Se crea alumno + perfil automáticamente; otro alumno no ve nada | OT-01, OT-02 |
 | OT-04 | Esqueleto: menú pizarrón (computadora), barra inferior (celular), mapa de 12 pasos con estado | Navegación en 375 px y 1280 px | OT-03 |

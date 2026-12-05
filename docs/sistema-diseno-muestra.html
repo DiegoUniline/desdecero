@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Desde Cero · Vista previa del sistema de diseño</title>
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--background:#FAFAF8;--card:#FFFFFF;--muted:#EFEFEC;--foreground:#141515;--muted-foreground:#5A5C5E;--primary:#141515;--primary-foreground:#FFFFFF;--accent:#1E1F20;--accent-strong:#5A5C5E;--success:#141515;--success-soft:#141515;--warning:#141515;--warning-soft:#FFFFFF;--danger:#55575A;--danger-soft:#FFFFFF;--info:#141515;--info-soft:#EFEFEC;--border:#D6D6D3;--r:8px}
+:root{--background:#FFFFFF;--card:#FFFFFF;--muted:#F7F7F8;--foreground:#0D0D0D;--muted-foreground:#6E6E80;--primary:#0D0D0D;--primary-foreground:#FFFFFF;--accent:#0E7C66;--accent-strong:#0B6655;--success:#1E6B47;--success-soft:#E8F3EC;--warning:#8A5300;--warning-soft:#FBF0DC;--danger:#A3261C;--danger-soft:#FBE9E7;--info:#0B6655;--info-soft:#EAF5F2;--border:#ECECF1;--r:10px}
 *{box-sizing:border-box}body{margin:0;background:var(--background);color:var(--foreground);font:16px/1.5 Montserrat,system-ui,sans-serif}
 .app{display:grid;grid-template-columns:260px 1fr;min-height:100vh}
 aside{background:var(--card);border-right:1px solid var(--border);padding:20px 16px}
@@ -21,11 +21,11 @@ aside{background:var(--card);border-right:1px solid var(--border);padding:20px 1
 main{padding:28px 36px;max-width:1000px}
 .kicker{color:var(--accent-strong);font-weight:700;font-size:12px;letter-spacing:.08em}
 h1{margin:4px 0 4px;font-size:32px;color:var(--primary)}
-.pregunta{font-family:Lora,serif;font-size:18px;margin:0 0 16px}
+.pregunta{font-family:inherit;font-size:18px;margin:0 0 16px}
 .card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px;margin-bottom:16px}
-.idea{font-family:Lora,serif;border-left:4px solid var(--accent);padding:4px 0 4px 14px;margin:0}
+.idea{font-family:inherit;border-left:4px solid var(--accent);padding:4px 0 4px 14px;margin:0}
 .ejemplo{background:var(--info-soft);border-radius:var(--r);padding:12px 14px;font-size:14px;margin-top:12px}
-.ejemplo strong{color:var(--info)}.ejemplo p{font-family:Lora,serif;margin:4px 0 0}
+.ejemplo strong{color:var(--info)}.ejemplo p{font-family:inherit;margin:4px 0 0}
 table{width:100%;border-collapse:collapse;font-size:14px}
 th{background:var(--muted);text-align:left;padding:10px;font-weight:600}
 td{padding:8px 10px;border-bottom:1px solid var(--border)}
@@ -34,7 +34,7 @@ td input,td select{width:100%;font:inherit;padding:6px 8px;border:1px solid var(
 .chip{display:inline-block;padding:2px 10px;border-radius:99px;font-size:12px;font-weight:700}
 .chip.v{background:var(--success-soft);color:var(--success)}.chip.a{background:var(--warning-soft);color:var(--warning)}.chip.r{background:var(--danger-soft);color:var(--danger)}
 .row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
-.btn{font:600 14px Montserrat;padding:10px 18px;border-radius:var(--r);border:1px solid transparent;cursor:pointer}
+.btn{font:600 14px Inter,system-ui;padding:10px 18px;border-radius:var(--r);border:1px solid transparent;cursor:pointer}
 .btn.p{background:var(--primary);color:#fff}.btn.s{background:#fff;color:var(--primary);border-color:var(--primary)}.btn.t{background:none;color:var(--primary)}.btn.d{background:var(--danger);color:#fff}
 .saved{color:var(--success);font-size:13px;font-weight:600;margin-left:auto}
 .check label{display:flex;gap:10px;padding:6px 0;font-size:15px}
@@ -43,13 +43,12 @@ td input,td select{width:100%;font:inherit;padding:6px 8px;border:1px solid var(
 .toast{background:var(--foreground);color:#fff;padding:10px 16px;border-radius:var(--r);font-size:14px;display:inline-block}
 @media (max-width:760px){.app{grid-template-columns:1fr}aside{border-right:0;border-bottom:1px solid var(--border)}main{padding:20px 16px}}
 
-/* Paleta B/N (D-032): estados por forma, no por color */
-aside{background:#1E1F20!important;color:#EDEDEA!important}aside .paso.activo{background:#EDEDEA!important;color:#1E1F20!important}
-aside .proj{background:transparent!important;border:1px dashed #EDEDEA}aside .logo,aside .logo b{color:#EDEDEA!important}
-.chip.v{background:#141515!important;color:#fff!important}.chip.a{background:#fff!important;color:#141515!important;border:1.5px solid #141515}
-.chip.r{background:#fff!important;color:#55575A!important;border:1.5px dashed #6A6C6E}.chip.i{background:#fff!important;color:#141515!important;border:1.5px solid #141515}
-.dot.ok{background:currentColor!important}.dot.prog{background:linear-gradient(90deg,currentColor 50%,transparent 50%)!important}.dot{border:1.5px solid currentColor;background:transparent}
-h1{font-family:Lora,serif!important;font-style:italic}
+/* Paleta B · Limpia (D-036) */
+body{font-family:Inter,"Segoe UI",system-ui,sans-serif!important}
+.pregunta,.idea,.ejemplo p{font-family:inherit!important}
+aside{background:#F7F7F8!important}aside .paso.activo{background:#ECECF1!important;color:#0D0D0D!important;font-weight:600}
+.dot{background:transparent;border:1.5px solid #6E6E80}.dot.ok{background:#0E7C66!important;border-color:#0E7C66}.dot.prog{background:linear-gradient(90deg,#0E7C66 50%,transparent 50%)!important;border-color:#0E7C66}
+.btn.p,.btn.s,.btn.d{border-radius:999px}.btn.s{border-color:#ECECF1}.logo b{color:#0E7C66}
 </style>
 </head>
 <body>
@@ -116,14 +115,14 @@ h1{font-family:Lora,serif!important;font-style:italic}
   <div class="card">
     <strong>Paleta</strong>
     <div class="palette" style="margin-top:12px">
-      <div class="sw"><div style="background:#1D4552"></div><span>primary #1D4552</span></div>
-      <div class="sw"><div style="background:#C24E1C"></div><span>accent #C24E1C</span></div>
-      <div class="sw"><div style="background:#FBF6EF"></div><span>background #FBF6EF</span></div>
-      <div class="sw"><div style="background:#F3EBE0"></div><span>muted #F3EBE0</span></div>
-      <div class="sw"><div style="background:#137738"></div><span>success #137738</span></div>
-      <div class="sw"><div style="background:#825B00"></div><span>warning #825B00</span></div>
-      <div class="sw"><div style="background:#A04038"></div><span>danger #A04038</span></div>
-      <div class="sw"><div style="background:#1666AA"></div><span>info #1666AA</span></div>
+      <div class="sw"><div style="background:#0D0D0D"></div><span>primary / texto #0D0D0D</span></div>
+      <div class="sw"><div style="background:#0E7C66"></div><span>acento #0E7C66</span></div>
+      <div class="sw"><div style="background:#FFFFFF"></div><span>fondo #FFFFFF</span></div>
+      <div class="sw"><div style="background:#F7F7F8"></div><span>menú / muted #F7F7F8</span></div>
+      <div class="sw"><div style="background:#1E6B47"></div><span>éxito #1E6B47</span></div>
+      <div class="sw"><div style="background:#8A5300"></div><span>aviso #8A5300</span></div>
+      <div class="sw"><div style="background:#A3261C"></div><span>error #A3261C</span></div>
+      <div class="sw"><div style="background:#0B6655"></div><span>info #0B6655</span></div>
     </div>
   </div>
 </main>

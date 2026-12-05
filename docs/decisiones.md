@@ -162,3 +162,8 @@
 **Decisión:** R.8 cerrado. Migraciones `docs/migraciones/001_r1_cuaderno_ce.sql` (generada por el cerebro), `002_r1_reglas_rls.sql` (RLS por alumno, cálculos por trigger, CHECK, mismo-proyecto, alta automática, sin DELETE) y `003_r1_contenido_libro.sql` (12 pasos + 21 casillas de pasos 1–5).
 **Evidencia:** `pruebas/r1/10_pruebas_r1.sql` sobre Postgres 16 local + stub de Supabase: 20/20 OK (`pruebas/r1/evidencia.txt`). Las pruebas encontraron 1 error real (trigger `validar_dueno_alumno` leía `new.idea_id` en otra tabla) y se corrigió.
 **Límite:** no aplicadas a ningún Supabase remoto; requiere `CONFIRMO aplicar migraciones R1`. Ejemplos del libro (ejemplos_paso) ❓ pendientes.
+
+### D-036 · diseño · 2026-12-05
+**Decisión:** Paleta B · Limpia (estilo asistente moderno): blanco/gris #F7F7F8, texto y botón principal #0D0D0D redondeado, acento #0E7C66, estados con color suave + texto (verde/ámbar/rojo), letra Inter en toda la app. Reemplaza D-032 (B/N libreta) y la tipografía del libro.
+**Origen:** P-038, el dueño eligió «B limpia».
+**Afecta:** `docs/sistema-diseno.md`, `docs/sistema-diseno-muestra.html`, `docs/bocetos/r1-cuaderno.html` (recoloreados). Solo estilo; pantallas, campos y reglas sin cambio.
