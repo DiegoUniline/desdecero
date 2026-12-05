@@ -6,12 +6,20 @@
 **Opciones:** A) Muchos emprendedores, cada uno con su cuenta (y tú como administrador) B) Solo uso personal C) Alumnos + mentores/grupos que revisan su avance
 **Recomendación:** A — la condición multiempresa define toda la estructura de datos.
 **Impacto en datos:** usuario/proyecto dueño de cada plantilla; RLS por usuario; tabla de grupos/mentores si C.
-**Respuesta:** C) Alumnos + mentores/grupos que revisan su avance (2026-12-05)
+**Respuesta:** C) Alumnos + mentores/grupos que revisan su avance (2026-12-05). Aclaración del dueño: "Una escuela la renta para sus maestros, o el que compra el libro lo usa, o yo como mentor puedo comprar licencias para mis mentoreados". → D-002
 
-### P-002 · general · ALTA · ABIERTA
+### P-002 · general · ALTA · RESPONDIDA
 **Contexto:** P-001 = alumnos + mentores. Falta saber cómo se agrupan.
 **Pregunta:** ¿Cómo se organiza la relación mentor–alumno?
 **Opciones:** A) Grupos/talleres (cohortes) con uno o más mentores B) Cada alumno elige o tiene asignado un mentor individual C) Organizaciones (escuelas/incubadoras) que rentan la app con sus propios mentores y alumnos
 **Recomendación:** A — encaja con el origen del método (taller) y permite revisar a todo el grupo.
 **Impacto en datos:** tablas grupos y miembros con rol; si C, capa de organización (empresa_id) arriba de los grupos.
-**Respuesta (textual, por confirmar interpretación):** "para rentar a escuelas, para que lo use el que compra el libro, para que sea un mentor, es para todo" (2026-12-05)
+**Respuesta (textual):** "para rentar a escuelas, para que lo use el que compra el libro, para que sea un mentor, es para todo" (2026-12-05). Aclaración del dueño: "Una escuela la renta para sus maestros, o el que compra el libro lo usa, o yo como mentor puedo comprar licencias para mis mentoreados". → D-002
+
+### P-003 · licencias · ALTA · ABIERTA
+**Contexto:** D-002: tres tipos de cliente que obtienen acceso (escuela, lector del libro, mentor que compra licencias).
+**Pregunta:** ¿Cómo obtiene acceso cada uno en la primera versión?
+**Opciones:** A) Paga dentro de la app con tarjeta (suscripción o paquete de licencias) B) Uniline vende por fuera y la app solo genera y canjea códigos de licencia C) Mixto: el libro trae un código; escuelas y mentores pagan en la app
+**Recomendación:** B — v1 sin pasarela de pago; el cobro en línea puede ser una rebanada posterior.
+**Impacto en datos:** tablas licencias/códigos; si A o C, integración con pasarela, pagos y suscripciones (y posible CFDI).
+**Respuesta:**

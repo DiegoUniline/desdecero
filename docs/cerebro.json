@@ -6,7 +6,10 @@
     "creado": "2026-12-05"
   },
   "condiciones": {
-    "multiempresa": "si"
+    "multiempresa": "si",
+    "almacenes": "no",
+    "lotes": "no",
+    "listas_precios": "no"
   },
   "mapa": {
     "procesos": [],
@@ -23,16 +26,37 @@
       "modulo": null,
       "texto": "¿Lo vas a rentar a varias empresas o es para un solo negocio? → Varias empresas (rentar)",
       "origen": "gancho multiempresa"
+    },
+    {
+      "id": "D-002",
+      "fecha": "2026-12-05",
+      "modulo": null,
+      "texto": "¿El inventario se controla en más de un almacén? → Un solo inventario",
+      "origen": "gancho almacenes"
+    },
+    {
+      "id": "D-003",
+      "fecha": "2026-12-05",
+      "modulo": null,
+      "texto": "¿Algún producto se controla por lote (con o sin caducidad)? → No",
+      "origen": "gancho lotes"
+    },
+    {
+      "id": "D-004",
+      "fecha": "2026-12-05",
+      "modulo": null,
+      "texto": "¿Manejas varios precios para un mismo producto (mayoreo, menudeo, por cliente)? → Un solo precio",
+      "origen": "gancho listas_precios"
     }
   ],
   "recetas_aplicadas": [],
   "sql_emitido": [],
   "migraciones": [],
   "contadores": {
-    "decision": 1,
+    "decision": 4,
     "pendiente": 0,
     "regla": 0,
-    "historial": 2
+    "historial": 5
   },
   "historial": [
     {
@@ -51,6 +75,33 @@
       "args": {
         "clave": "multiempresa",
         "valor": "si"
+      }
+    },
+    {
+      "n": 3,
+      "fecha": "2026-12-05",
+      "comando": "condicion",
+      "args": {
+        "clave": "almacenes",
+        "valor": "no"
+      }
+    },
+    {
+      "n": 4,
+      "fecha": "2026-12-05",
+      "comando": "condicion",
+      "args": {
+        "clave": "lotes",
+        "valor": "no"
+      }
+    },
+    {
+      "n": 5,
+      "fecha": "2026-12-05",
+      "comando": "condicion",
+      "args": {
+        "clave": "listas_precios",
+        "valor": "no"
       }
     }
   ]

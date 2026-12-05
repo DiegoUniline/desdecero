@@ -4,3 +4,8 @@
 **Decisión:** La app la usan muchos emprendedores (alumnos), cada uno con su cuenta, y mentores que revisan su avance. Uniline administra.
 **Origen:** P-001
 **Consecuencias:** cada cuaderno pertenece a un alumno; los mentores necesitan permiso de lectura/comentario sobre alumnos que les correspondan; cerebro condicion multiempresa=si.
+
+### D-002 · general · 2026-12-05
+**Decisión:** Hay tres formas de usar la app: 1) una escuela la renta para sus maestros (mentores) y sus alumnos; 2) quien compra el libro la usa por su cuenta; 3) un mentor independiente (p. ej. Diego) compra licencias para sus mentoreados. Uniline administra la plataforma.
+**Origen:** P-002 + aclaración del dueño
+**Consecuencias:** una «cuenta» dueña de licencias (escuela, mentor o lector individual); el alumno ocupa una licencia; el mentor ve a los alumnos de su cuenta o de las licencias que compró. 🧭 Criterio: almacenes, lotes y listas de precios = no aplican (no hay inventario de productos).
