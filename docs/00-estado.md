@@ -4,11 +4,11 @@
 **Última actualización:** 2026-12-05 · **Agente:** arquitecto
 
 ## Dónde vamos
-- **Paso:** Vuelta 2 · 2.3 — Sistema de diseño
-- **Rebanada en curso:** R1 (cuaderno_ce) — por iniciar tras 2.3
-- **Módulo en curso:** —
-- **Última pregunta:** P-018 (¿cambias algo del sistema de diseño?) — ABIERTA
-- **Siguiente paso exacto:** 2.3 sistema de diseño (skill sistema-diseno + ui-ux-pro-max) con vista previa; luego R1 · R.1 impacto del mundo cuaderno_ce
+- **Paso:** Vuelta 3 · R1 · R.1 — Contexto e impacto
+- **Rebanada en curso:** R1 (cuaderno_ce)
+- **Módulo en curso:** cuaderno_ce (pasos 1–5)
+- **Última pregunta:** P-019 (¿paso 1 del alumno o de cada proyecto?) — ABIERTA
+- **Siguiente paso exacto:** seguir R.1 (qué afecta / qué beneficia / qué pasa si) y escribir sección Impacto de R1 en rebanadas.md; luego R.2 tablas con el cerebro
 
 ## Decisiones recientes (últimas 10)
 - D-001 Alumnos + mentores, cada alumno con su cuenta
@@ -27,6 +27,7 @@
 - D-014 Cuota mensual de IA por lote
 - D-015 Orden: método completo primero, luego permisos
 - D-016 Identidad visual del libro
+- D-017 Sistema de diseño aprobado
 
 ## Propuestas pendientes de aprobación 💡
 - <propuesta> — <por qué>

@@ -117,7 +117,15 @@
 **Recomendación:** A — continuidad entre libro y app.
 **Respuesta:** A) Identidad del libro (2026-12-05) → D-016
 
-### P-018 · diseño · MEDIA · ABIERTA
+### P-018 · diseño · MEDIA · RESPONDIDA
 **Contexto:** 2.3. sistema-diseno.md + vista previa sistema-diseno-muestra.html.
 **Pregunta:** ¿Qué cambias del sistema de diseño (colores, tipografía, mapa de pasos, plantillas)? Sin cambios = aprobado.
+**Respuesta:** me quedo con todo (2026-12-05) → D-017
+
+### P-019 · cuaderno_ce · ALTA · ABIERTA
+**Contexto:** R1 · R.1 impacto. El paso 1 trata de la persona (FODA, pasión, horas, dinero, pista) y compara hasta 3 ideas con los Tres Sí; los pasos 2–12 tratan de una idea. Con varios proyectos (D-008) importa dónde vive el paso 1.
+**Pregunta:** ¿El paso 1 es del alumno (uno solo, lo reutilizan todos sus proyectos) o de cada proyecto?
+**Opciones:** A) Del alumno: un solo «Tú, el emprendedor»; la prueba de Tres Sí lista sus ideas y de la elegida nace el proyecto B) Cada proyecto repite su propio paso 1
+**Recomendación:** A — no reescribe su FODA en cada idea, y el flujo del libro (de 3 ideas eliges tu Punto Cero) queda natural.
+**Impacto en datos:** perfil emprendedor + ideas por alumno vs. todo colgando de proyectos.
 **Respuesta:**

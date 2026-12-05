@@ -1,5 +1,5 @@
 # Sistema de diseño — Desde Cero
-Estado: 💡 PROPUESTA (P-018) · 2026-12-05 · Identidad del libro ✅ D-016
+Estado: ✅ APROBADO (D-017) · 2026-12-05 · Identidad del libro ✅ D-016
 Vista previa: `docs/sistema-diseno-muestra.html`
 
 ## 1. Colores (tokens)

@@ -77,3 +77,8 @@
 ### D-016 · diseño · 2026-12-05
 **Decisión:** La app usa la identidad visual del libro: azul petróleo #1D4552, terracota #C24E1C, fondo crema; Montserrat (interfaz) y Lora (textos del libro), las fuentes del PDF.
 **Origen:** P-017
+
+### D-017 · diseño · 2026-12-05
+**Decisión:** Sistema de diseño aprobado tal como está en sistema-diseno.md y sistema-diseno-muestra.html.
+**Origen:** P-018
+**Consecuencias:** Vuelta 2 cerrada; ninguna pantalla usa colores o tamaños fuera de los tokens.
