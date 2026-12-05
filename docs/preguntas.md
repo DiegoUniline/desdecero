@@ -14,4 +14,4 @@
 **Opciones:** A) Grupos/talleres (cohortes) con uno o más mentores B) Cada alumno elige o tiene asignado un mentor individual C) Organizaciones (escuelas/incubadoras) que rentan la app con sus propios mentores y alumnos
 **Recomendación:** A — encaja con el origen del método (taller) y permite revisar a todo el grupo.
 **Impacto en datos:** tablas grupos y miembros con rol; si C, capa de organización (empresa_id) arriba de los grupos.
-**Respuesta:**
+**Respuesta (textual, por confirmar interpretación):** "para rentar a escuelas, para que lo use el que compra el libro, para que sea un mentor, es para todo" (2026-12-05)
