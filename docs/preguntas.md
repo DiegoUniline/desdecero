@@ -229,3 +229,6 @@
 
 ### P-038 · diseño · 2026-12-05 · ✅ RESPONDIDA: «B limpia» → D-036
 El dueño: «el mock sigue feo, no es literal blanco y negro; quiero colores limpios tipo ChatGPT / Claude, pero no libro literal». Mockup `docs/bocetos/paleta-limpia.html` con 2 variantes: A Cálida (crema + terracota #AE5534, títulos con serifa suave) · B Limpia (blanco + gris, botón negro redondo, acento verde azulado #0E7C66). Estados vuelven a color suave + texto. Contraste AA medido (≥5:1). Si se elige, reemplaza D-032.
+
+### P-039 · acceso · 2026-12-05 · ✅ RESPONDIDA: «Sí, confirmar correo» → D-040
+¿El alumno debe confirmar su correo (clic en un enlace) antes de entrar? Opciones: A) Sí (recomendado: evita cuentas con correos falsos o ajenos) · B) No, entra directo. Nota: el correo gratuito de Supabase envía muy pocos mensajes por hora; para operar con alumnos reales se necesita un servicio de correo propio (p. ej. Resend) — se configura antes de lanzar.

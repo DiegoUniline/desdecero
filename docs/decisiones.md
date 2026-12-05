@@ -182,3 +182,7 @@
 **Decisión:** OT-02 terminada. Migraciones 001–004 aplicadas en Supabase «Desdecero» tras `CONFIRMO aplicar migraciones R1`. 20/20 pruebas pasan en el servidor real; datos de prueba borrados.
 **Hallazgos de la revisión de Supabase:** (1) funciones de trigger llamables por /rpc → corregido con 004 (solo quita permisos); (2) es_mi_proyecto/es_mi_avance llamables por alumnos → riesgo aceptado, las requiere RLS y no exponen datos ajenos; (3) 2 índices duplicados creados por 002 (sin impacto en datos, solo escritura algo más lenta) → propuesta 005 que los quita, requiere `CONFIRMO quitar indices duplicados`.
 **Evidencia:** `pruebas/r1/evidencia-remoto.txt`.
+
+### D-040 · acceso · 2026-12-05
+**Decisión:** El alumno confirma su correo (enlace) antes de entrar. Antes de abrir a alumnos reales se conecta un servicio de correo propio (SMTP, p. ej. Resend) porque el correo incluido de Supabase envía muy pocos mensajes por hora.
+**Origen:** P-039.
