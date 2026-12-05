@@ -105,3 +105,11 @@
 ### D-022 · cuaderno_ce · 2026-12-05
 **Decisión:** Tabla ideas (Tres Sí): idea, lo_se_hacer (sí/no), me_gusta (sí/no), alguien_lo_paga (sí/no/no sé), comentario, resultado calculado. Sin límite de ideas; la app recomienda tres. 🧭 El vínculo idea→proyecto va en proyectos.idea_id (evita referencia circular).
 **Origen:** P-024
+
+### D-023 · cuaderno_ce · 2026-12-05
+**Decisión:** Tabla proyectos con 15 campos: usuario_id, idea_id, nombre, descripción; paso 4 (afirmaciones, meta_confirman, meta_entrevistas, guion, decisión); paso 5 (matriz de 4 acciones, amenazas, oportunidades). % de confirmación calculado en BD desde entrevistas.
+**Origen:** P-025
+
+### D-024 · cuaderno_ce · 2026-12-05
+**Decisión:** Tabla usuarios_objetivo con 20 campos: grupo, quién usa/paga, 3 filtros sí/no, elegido y porqué, mapa de empatía (nombre, edad, lugar, situación, piensa/siente, ve/oye, dice/hace, frustra, quiere lograr, dónde encontrarlo, suposiciones).
+**Origen:** P-026

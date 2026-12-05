@@ -161,7 +161,16 @@
 **Pregunta:** ¿Cuáles quitas o cambias?
 **Respuesta:** Apruebo todo, sin límite de ideas (2026-12-05) → D-022. (En el cerebro el porqué de `ideas` dice «P-025» por error de dedo: es P-024.)
 
-### P-025 · cuaderno_ce · ALTA · ABIERTA
+### P-025 · cuaderno_ce · ALTA · RESPONDIDA
 **Contexto:** R.2 tabla proyectos (pasos 2–12 cuelgan de aquí), con los campos de un solo valor de los pasos 4 y 5.
 **Pregunta:** ¿Cuáles campos quitas o cambias?
+**Respuesta:** Apruebo los 15 (2026-12-05) → D-023
+
+### P-026 · cuaderno_ce · ALTA · RESPONDIDA
+**Contexto:** R.2 tabla usuarios_objetivo (paso 2: grupos, filtros, mapa de empatía), 20 campos.
+**Respuesta:** Apruebo los 20 (2026-12-05) → D-024
+
+### P-027 · cuaderno_ce · ALTA · ABIERTA
+**Contexto:** R.2 tabla dolores (paso 3). El dueño contestó «Apruebo los 10» después de un reinicio de sesión SIN haber visto la tabla: se le muestra y se reconfirma.
+**Pregunta:** ¿Cuáles campos de dolores quitas o cambias?
 **Respuesta:**

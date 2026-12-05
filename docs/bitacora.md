@@ -24,3 +24,4 @@
 - 2026-12-05 · arquitecto · P-021 respondida: libre · D-020 · impacto R1 escrito · P-022
 - 2026-12-05 · arquitecto · P-022 confirmada · R.1 cerrado · R.2 tabla perfiles_emprendedor creada en cerebro · P-023
 - 2026-12-05 · arquitecto · P-023 y P-024 respondidas · D-021, D-022 · tablas usuarios, perfiles_emprendedor, ideas en cerebro · P-025
+- 2026-12-05 · arquitecto · P-025, P-026 respondidas · D-023, D-024 · proyectos y usuarios_objetivo en cerebro · tras reinicio se preguntó dolores sin mostrar tabla → P-027 reconfirma

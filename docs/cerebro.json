@@ -322,6 +322,312 @@
         }
       ],
       "unicos": []
+    },
+    "proyectos": {
+      "entidad": "proyecto",
+      "modulo": "cuaderno_ce",
+      "estado": "propuesta",
+      "origen": "dueño",
+      "campos": [
+        {
+          "nombre": "usuario_id",
+          "tipo": "referencia",
+          "obligatorio": true,
+          "por_que": "El proyecto es del alumno",
+          "fuente": "dueño",
+          "estado": "propuesto",
+          "ref": "usuarios"
+        },
+        {
+          "nombre": "idea_id",
+          "tipo": "referencia",
+          "obligatorio": false,
+          "por_que": "Idea de la que nació (D-018)",
+          "fuente": "dueño",
+          "estado": "propuesto",
+          "ref": "ideas"
+        },
+        {
+          "nombre": "nombre",
+          "tipo": "texto",
+          "obligatorio": true,
+          "por_que": "Nombre del proyecto",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "descripcion",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "De qué trata",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "dolores_afirmaciones",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "Paso 4: 3 dolores como afirmaciones comprobables",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "meta_confirman",
+          "tipo": "entero",
+          "obligatorio": false,
+          "por_que": "Paso 4: meta, cuántos deben confirmar el dolor (editable libre, D-020)",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "meta_entrevistas",
+          "tipo": "entero",
+          "obligatorio": false,
+          "por_que": "Paso 4: de cuántos entrevistados",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "guion_entrevista",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "Paso 4: guion de entrevista",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "decision_validacion",
+          "tipo": "lista",
+          "obligatorio": false,
+          "por_que": "Paso 4: decisión",
+          "fuente": "dueño",
+          "estado": "propuesto",
+          "valores": [
+            "seguir",
+            "ajustar_dolor",
+            "regresar_paso_2"
+          ]
+        },
+        {
+          "nombre": "accion_eliminar",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "Paso 5 matriz 4 acciones: eliminar",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "accion_reducir",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "Paso 5 matriz 4 acciones: reducir",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "accion_incrementar",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "Paso 5 matriz 4 acciones: incrementar",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "accion_crear",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "Paso 5 matriz 4 acciones: crear",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "amenazas_competencia",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "Paso 5: tres amenazas",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "oportunidades_competencia",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "Paso 5: tres oportunidades",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        }
+      ],
+      "unicos": []
+    },
+    "usuarios_objetivo": {
+      "entidad": "usuario_objetivo",
+      "modulo": "cuaderno_ce",
+      "estado": "propuesta",
+      "origen": "dueño",
+      "campos": [
+        {
+          "nombre": "proyecto_id",
+          "tipo": "referencia",
+          "obligatorio": true,
+          "por_que": "Grupo del proyecto",
+          "fuente": "dueño",
+          "estado": "propuesto",
+          "ref": "proyectos"
+        },
+        {
+          "nombre": "grupo",
+          "tipo": "texto",
+          "obligatorio": true,
+          "por_que": "Grupo que conozco de cerca",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "quien_usa",
+          "tipo": "texto",
+          "obligatorio": false,
+          "por_que": "Usuario: quién usaría la solución",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "quien_paga",
+          "tipo": "texto",
+          "obligatorio": false,
+          "por_que": "Cliente: quién paga",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "puedo_llegar",
+          "tipo": "si_no",
+          "obligatorio": false,
+          "por_que": "Filtro 1: ¿puedo llegar a ellos?",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "tienen_con_que_pagar",
+          "tipo": "si_no",
+          "obligatorio": false,
+          "por_que": "Filtro 2: ¿tienen con qué pagar?",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "habilidades_sirven",
+          "tipo": "si_no",
+          "obligatorio": false,
+          "por_que": "Filtro 3: ¿mis habilidades les sirven?",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "elegido",
+          "tipo": "si_no",
+          "obligatorio": false,
+          "por_que": "Uno o dos grupos elegidos",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "por_que_elegido",
+          "tipo": "texto",
+          "obligatorio": false,
+          "por_que": "Una frase de por qué lo elegí",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "persona_nombre",
+          "tipo": "texto",
+          "obligatorio": false,
+          "por_que": "Mapa de empatía: nombre ficticio",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "persona_edad",
+          "tipo": "entero",
+          "obligatorio": false,
+          "por_que": "Mapa de empatía: edad",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "persona_lugar",
+          "tipo": "texto",
+          "obligatorio": false,
+          "por_que": "Mapa de empatía: lugar",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "persona_situacion",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "A qué se dedica y su situación",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "piensa_siente",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "Qué piensa y siente",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "ve_oye",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "Qué ve y oye",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "dice_hace",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "Qué dice y hace",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "le_frustra",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "Qué le frustra",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "quiere_lograr",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "Qué quiere lograr",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "donde_encontrarlo",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "Dónde lo encuentro",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "suposiciones",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "Partes del mapa que aún son suposiciones",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        }
+      ],
+      "unicos": []
     }
   },
   "pendientes": [],
@@ -558,16 +864,275 @@
       "modulo": "cuaderno_ce",
       "texto": "ideas: agregar resultado (lista) — CALCULADO en BD desde las tres respuestas (libro p.12); no editable",
       "origen": "dueño"
+    },
+    {
+      "id": "D-034",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla nueva proyectos (proyecto) — Cuaderno de una idea; pasos 2–12 cuelgan de aquí (D-008, D-018)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-035",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "proyectos: agregar usuario_id (referencia) — El proyecto es del alumno",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-036",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "proyectos: agregar idea_id (referencia) — Idea de la que nació (D-018)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-037",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "proyectos: agregar nombre (texto) — Nombre del proyecto",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-038",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "proyectos: agregar descripcion (texto_largo) — De qué trata",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-039",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "proyectos: agregar dolores_afirmaciones (texto_largo) — Paso 4: 3 dolores como afirmaciones comprobables",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-040",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "proyectos: agregar meta_confirman (entero) — Paso 4: meta, cuántos deben confirmar el dolor (editable libre, D-020)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-041",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "proyectos: agregar meta_entrevistas (entero) — Paso 4: de cuántos entrevistados",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-042",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "proyectos: agregar guion_entrevista (texto_largo) — Paso 4: guion de entrevista",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-043",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "proyectos: agregar decision_validacion (lista) — Paso 4: decisión",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-044",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "proyectos: agregar accion_eliminar (texto_largo) — Paso 5 matriz 4 acciones: eliminar",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-045",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "proyectos: agregar accion_reducir (texto_largo) — Paso 5 matriz 4 acciones: reducir",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-046",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "proyectos: agregar accion_incrementar (texto_largo) — Paso 5 matriz 4 acciones: incrementar",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-047",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "proyectos: agregar accion_crear (texto_largo) — Paso 5 matriz 4 acciones: crear",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-048",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "proyectos: agregar amenazas_competencia (texto_largo) — Paso 5: tres amenazas",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-049",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "proyectos: agregar oportunidades_competencia (texto_largo) — Paso 5: tres oportunidades",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-050",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla nueva usuarios_objetivo (usuario_objetivo) — Paso 2 del libro: grupos, filtros y mapa de empatía (D-019)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-051",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "usuarios_objetivo: agregar proyecto_id (referencia) — Grupo del proyecto",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-052",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "usuarios_objetivo: agregar grupo (texto) — Grupo que conozco de cerca",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-053",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "usuarios_objetivo: agregar quien_usa (texto) — Usuario: quién usaría la solución",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-054",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "usuarios_objetivo: agregar quien_paga (texto) — Cliente: quién paga",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-055",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "usuarios_objetivo: agregar puedo_llegar (si_no) — Filtro 1: ¿puedo llegar a ellos?",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-056",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "usuarios_objetivo: agregar tienen_con_que_pagar (si_no) — Filtro 2: ¿tienen con qué pagar?",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-057",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "usuarios_objetivo: agregar habilidades_sirven (si_no) — Filtro 3: ¿mis habilidades les sirven?",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-058",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "usuarios_objetivo: agregar elegido (si_no) — Uno o dos grupos elegidos",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-059",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "usuarios_objetivo: agregar por_que_elegido (texto) — Una frase de por qué lo elegí",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-060",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "usuarios_objetivo: agregar persona_nombre (texto) — Mapa de empatía: nombre ficticio",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-061",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "usuarios_objetivo: agregar persona_edad (entero) — Mapa de empatía: edad",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-062",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "usuarios_objetivo: agregar persona_lugar (texto) — Mapa de empatía: lugar",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-063",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "usuarios_objetivo: agregar persona_situacion (texto_largo) — A qué se dedica y su situación",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-064",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "usuarios_objetivo: agregar piensa_siente (texto_largo) — Qué piensa y siente",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-065",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "usuarios_objetivo: agregar ve_oye (texto_largo) — Qué ve y oye",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-066",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "usuarios_objetivo: agregar dice_hace (texto_largo) — Qué dice y hace",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-067",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "usuarios_objetivo: agregar le_frustra (texto_largo) — Qué le frustra",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-068",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "usuarios_objetivo: agregar quiere_lograr (texto_largo) — Qué quiere lograr",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-069",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "usuarios_objetivo: agregar donde_encontrarlo (texto_largo) — Dónde lo encuentro",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-070",
+      "fecha": "2026-12-05",
+      "modulo": "cuaderno_ce",
+      "texto": "usuarios_objetivo: agregar suposiciones (texto_largo) — Partes del mapa que aún son suposiciones",
+      "origen": "dueño"
     }
   ],
   "recetas_aplicadas": [],
   "sql_emitido": [],
   "migraciones": [],
   "contadores": {
-    "decision": 33,
+    "decision": 70,
     "pendiente": 0,
     "regla": 0,
-    "historial": 45
+    "historial": 82
   },
   "historial": [
     {
@@ -1140,6 +1705,553 @@
         "ref": null,
         "de": null,
         "valores": "pasatiempo,chamba_que_cansa,sueno_por_aprender,punto_cero,posible_punto_cero,sin_resultado"
+      }
+    },
+    {
+      "n": 46,
+      "fecha": "2026-12-05",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "proyectos",
+        "entidad": "proyecto",
+        "modulo": "cuaderno_ce",
+        "por_que": "Cuaderno de una idea; pasos 2–12 cuelgan de aquí (D-008, D-018)"
+      }
+    },
+    {
+      "n": 47,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "proyectos",
+        "campo": "usuario_id",
+        "tipo": "referencia",
+        "obligatorio": true,
+        "por_que": "El proyecto es del alumno",
+        "ref": "usuarios",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 48,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "proyectos",
+        "campo": "idea_id",
+        "tipo": "referencia",
+        "obligatorio": false,
+        "por_que": "Idea de la que nació (D-018)",
+        "ref": "ideas",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 49,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "proyectos",
+        "campo": "nombre",
+        "tipo": "texto",
+        "obligatorio": true,
+        "por_que": "Nombre del proyecto",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 50,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "proyectos",
+        "campo": "descripcion",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "De qué trata",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 51,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "proyectos",
+        "campo": "dolores_afirmaciones",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "Paso 4: 3 dolores como afirmaciones comprobables",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 52,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "proyectos",
+        "campo": "meta_confirman",
+        "tipo": "entero",
+        "obligatorio": false,
+        "por_que": "Paso 4: meta, cuántos deben confirmar el dolor (editable libre, D-020)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 53,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "proyectos",
+        "campo": "meta_entrevistas",
+        "tipo": "entero",
+        "obligatorio": false,
+        "por_que": "Paso 4: de cuántos entrevistados",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 54,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "proyectos",
+        "campo": "guion_entrevista",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "Paso 4: guion de entrevista",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 55,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "proyectos",
+        "campo": "decision_validacion",
+        "tipo": "lista",
+        "obligatorio": false,
+        "por_que": "Paso 4: decisión",
+        "ref": null,
+        "de": null,
+        "valores": "seguir,ajustar_dolor,regresar_paso_2"
+      }
+    },
+    {
+      "n": 56,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "proyectos",
+        "campo": "accion_eliminar",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "Paso 5 matriz 4 acciones: eliminar",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 57,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "proyectos",
+        "campo": "accion_reducir",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "Paso 5 matriz 4 acciones: reducir",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 58,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "proyectos",
+        "campo": "accion_incrementar",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "Paso 5 matriz 4 acciones: incrementar",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 59,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "proyectos",
+        "campo": "accion_crear",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "Paso 5 matriz 4 acciones: crear",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 60,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "proyectos",
+        "campo": "amenazas_competencia",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "Paso 5: tres amenazas",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 61,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "proyectos",
+        "campo": "oportunidades_competencia",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "Paso 5: tres oportunidades",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 62,
+      "fecha": "2026-12-05",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "usuarios_objetivo",
+        "entidad": "usuario_objetivo",
+        "modulo": "cuaderno_ce",
+        "por_que": "Paso 2 del libro: grupos, filtros y mapa de empatía (D-019)"
+      }
+    },
+    {
+      "n": 63,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "usuarios_objetivo",
+        "campo": "proyecto_id",
+        "tipo": "referencia",
+        "obligatorio": true,
+        "por_que": "Grupo del proyecto",
+        "ref": "proyectos",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 64,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "usuarios_objetivo",
+        "campo": "grupo",
+        "tipo": "texto",
+        "obligatorio": true,
+        "por_que": "Grupo que conozco de cerca",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 65,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "usuarios_objetivo",
+        "campo": "quien_usa",
+        "tipo": "texto",
+        "obligatorio": false,
+        "por_que": "Usuario: quién usaría la solución",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 66,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "usuarios_objetivo",
+        "campo": "quien_paga",
+        "tipo": "texto",
+        "obligatorio": false,
+        "por_que": "Cliente: quién paga",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 67,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "usuarios_objetivo",
+        "campo": "puedo_llegar",
+        "tipo": "si_no",
+        "obligatorio": false,
+        "por_que": "Filtro 1: ¿puedo llegar a ellos?",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 68,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "usuarios_objetivo",
+        "campo": "tienen_con_que_pagar",
+        "tipo": "si_no",
+        "obligatorio": false,
+        "por_que": "Filtro 2: ¿tienen con qué pagar?",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 69,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "usuarios_objetivo",
+        "campo": "habilidades_sirven",
+        "tipo": "si_no",
+        "obligatorio": false,
+        "por_que": "Filtro 3: ¿mis habilidades les sirven?",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 70,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "usuarios_objetivo",
+        "campo": "elegido",
+        "tipo": "si_no",
+        "obligatorio": false,
+        "por_que": "Uno o dos grupos elegidos",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 71,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "usuarios_objetivo",
+        "campo": "por_que_elegido",
+        "tipo": "texto",
+        "obligatorio": false,
+        "por_que": "Una frase de por qué lo elegí",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 72,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "usuarios_objetivo",
+        "campo": "persona_nombre",
+        "tipo": "texto",
+        "obligatorio": false,
+        "por_que": "Mapa de empatía: nombre ficticio",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 73,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "usuarios_objetivo",
+        "campo": "persona_edad",
+        "tipo": "entero",
+        "obligatorio": false,
+        "por_que": "Mapa de empatía: edad",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 74,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "usuarios_objetivo",
+        "campo": "persona_lugar",
+        "tipo": "texto",
+        "obligatorio": false,
+        "por_que": "Mapa de empatía: lugar",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 75,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "usuarios_objetivo",
+        "campo": "persona_situacion",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "A qué se dedica y su situación",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 76,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "usuarios_objetivo",
+        "campo": "piensa_siente",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "Qué piensa y siente",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 77,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "usuarios_objetivo",
+        "campo": "ve_oye",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "Qué ve y oye",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 78,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "usuarios_objetivo",
+        "campo": "dice_hace",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "Qué dice y hace",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 79,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "usuarios_objetivo",
+        "campo": "le_frustra",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "Qué le frustra",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 80,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "usuarios_objetivo",
+        "campo": "quiere_lograr",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "Qué quiere lograr",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 81,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "usuarios_objetivo",
+        "campo": "donde_encontrarlo",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "Dónde lo encuentro",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 82,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "usuarios_objetivo",
+        "campo": "suposiciones",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "Partes del mapa que aún son suposiciones",
+        "ref": null,
+        "de": null,
+        "valores": null
       }
     }
   ]
