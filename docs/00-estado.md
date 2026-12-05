@@ -7,7 +7,7 @@
 - **Paso:** Vuelta 2 · 2.3 — Sistema de diseño
 - **Rebanada en curso:** R1 (cuaderno_ce) — por iniciar tras 2.3
 - **Módulo en curso:** —
-- **Última pregunta:** P-017 (¿identidad visual del libro?) — ABIERTA
+- **Última pregunta:** P-018 (¿cambias algo del sistema de diseño?) — ABIERTA
 - **Siguiente paso exacto:** 2.3 sistema de diseño (skill sistema-diseno + ui-ux-pro-max) con vista previa; luego R1 · R.1 impacto del mundo cuaderno_ce
 
 ## Decisiones recientes (últimas 10)
@@ -26,6 +26,7 @@
 - D-013 Extras aprobados; IA «Diego León»
 - D-014 Cuota mensual de IA por lote
 - D-015 Orden: método completo primero, luego permisos
+- D-016 Identidad visual del libro
 
 ## Propuestas pendientes de aprobación 💡
 - <propuesta> — <por qué>

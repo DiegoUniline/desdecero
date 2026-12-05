@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Desde Cero · Vista previa del sistema de diseño</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--background:#FBF6EF;--card:#FFFFFF;--muted:#F3EBE0;--foreground:#15191B;--muted-foreground:#63686A;--primary:#1D4552;--primary-foreground:#FFFFFF;--accent:#C24E1C;--accent-strong:#A8431A;--success:#137738;--success-soft:#E2F9E6;--warning:#825B00;--warning-soft:#FEF0D8;--danger:#A04038;--danger-soft:#FFEDEB;--info:#1666AA;--info-soft:#E8F3FF;--border:#E6DCCF;--r:8px}
+*{box-sizing:border-box}body{margin:0;background:var(--background);color:var(--foreground);font:16px/1.5 Montserrat,system-ui,sans-serif}
+.app{display:grid;grid-template-columns:260px 1fr;min-height:100vh}
+aside{background:var(--card);border-right:1px solid var(--border);padding:20px 16px}
+.logo{font-weight:800;font-size:20px;color:var(--primary);line-height:1}.logo b{display:block;color:var(--accent);font-size:28px;letter-spacing:.02em}
+.proj{margin:16px 0;padding:10px 12px;background:var(--muted);border-radius:var(--r);font-size:14px}
+.proj small{display:block;color:var(--muted-foreground);font-size:12px}
+.etapa{font-size:12px;font-weight:700;color:var(--muted-foreground);letter-spacing:.08em;margin:16px 0 6px}
+.paso{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:var(--r);font-size:14px;color:var(--foreground);text-decoration:none}
+.paso.activo{background:var(--primary);color:var(--primary-foreground)}
+.dot{width:10px;height:10px;border-radius:50%;flex:none;background:#C9C2B8}
+.dot.ok{background:var(--success)}.dot.prog{background:#D19A00}
+main{padding:28px 36px;max-width:1000px}
+.kicker{color:var(--accent-strong);font-weight:700;font-size:12px;letter-spacing:.08em}
+h1{margin:4px 0 4px;font-size:32px;color:var(--primary)}
+.pregunta{font-family:Lora,serif;font-size:18px;margin:0 0 16px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px;margin-bottom:16px}
+.idea{font-family:Lora,serif;border-left:4px solid var(--accent);padding:4px 0 4px 14px;margin:0}
+.ejemplo{background:var(--info-soft);border-radius:var(--r);padding:12px 14px;font-size:14px;margin-top:12px}
+.ejemplo strong{color:var(--info)}.ejemplo p{font-family:Lora,serif;margin:4px 0 0}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{background:var(--muted);text-align:left;padding:10px;font-weight:600}
+td{padding:8px 10px;border-bottom:1px solid var(--border)}
+td input,td select{width:100%;font:inherit;padding:6px 8px;border:1px solid var(--border);border-radius:6px;background:#fff}
+.calc{color:var(--muted-foreground);font-weight:700;text-align:center}
+.chip{display:inline-block;padding:2px 10px;border-radius:99px;font-size:12px;font-weight:700}
+.chip.v{background:var(--success-soft);color:var(--success)}.chip.a{background:var(--warning-soft);color:var(--warning)}.chip.r{background:var(--danger-soft);color:var(--danger)}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.btn{font:600 14px Montserrat;padding:10px 18px;border-radius:var(--r);border:1px solid transparent;cursor:pointer}
+.btn.p{background:var(--primary);color:#fff}.btn.s{background:#fff;color:var(--primary);border-color:var(--primary)}.btn.t{background:none;color:var(--primary)}.btn.d{background:var(--danger);color:#fff}
+.saved{color:var(--success);font-size:13px;font-weight:600;margin-left:auto}
+.check label{display:flex;gap:10px;padding:6px 0;font-size:15px}
+.palette{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
+.sw{border-radius:var(--r);overflow:hidden;border:1px solid var(--border);font-size:12px;background:#fff}.sw div{height:46px}.sw span{display:block;padding:6px 8px}
+.toast{background:var(--foreground);color:#fff;padding:10px 16px;border-radius:var(--r);font-size:14px;display:inline-block}
+@media (max-width:760px){.app{grid-template-columns:1fr}aside{border-right:0;border-bottom:1px solid var(--border)}main{padding:20px 16px}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside>
+  <div class="logo">Desde<b>CERO</b></div>
+  <div class="proj">Salsas artesanales<small>Proyecto · 4 de 12 pasos</small></div>
+  <div class="etapa">C · CONÓCETE</div>
+  <a class="paso" href="#"><span class="dot ok"></span>1 · Tú, el emprendedor</a>
+  <div class="etapa">E · ESCUCHA</div>
+  <a class="paso" href="#"><span class="dot ok"></span>2 · Posibles usuarios</a>
+  <a class="paso activo" href="#"><span class="dot prog"></span>3 · Puntos de dolor</a>
+  <a class="paso" href="#"><span class="dot"></span>4 · Valida el problema</a>
+  <a class="paso" href="#"><span class="dot"></span>5 · Competencia</a>
+  <div class="etapa">R · RESUELVE</div>
+  <a class="paso" href="#"><span class="dot"></span>6 · Solucionador</a>
+  <a class="paso" href="#"><span class="dot"></span>7 · Creación y validación</a>
+  <a class="paso" href="#"><span class="dot"></span>8 · Reingeniería</a>
+  <div class="etapa">O · ORGANIZA</div>
+  <a class="paso" href="#"><span class="dot"></span>9 · Modelo y números</a>
+  <a class="paso" href="#"><span class="dot"></span>10 · Posicionamiento</a>
+  <a class="paso" href="#"><span class="dot"></span>11 · KPI</a>
+  <div class="etapa">GO · ARRANCA</div>
+  <a class="paso" href="#"><span class="dot"></span>12 · Let's go</a>
+</aside>
+<main>
+  <div class="kicker">PASO 3 · ETAPA E · ESCUCHA</div>
+  <h1>Puntos de dolor</h1>
+  <p class="pregunta">¿Qué problemas tiene tu usuario que no ha podido resolver?</p>
+
+  <div class="card">
+    <p class="idea">La gente no paga por productos; paga por dejar de sentir un dolor o conseguir algo que desea.</p>
+    <div class="ejemplo"><strong>Ejemplo del libro · Carlos y doña Rosa</strong><p>“Me cobran lo que quieren porque es urgencia” · Regatear · 3 × 4 = 12 puntos</p></div>
+  </div>
+
+  <div class="card">
+    <div class="row" style="margin-bottom:12px"><strong>Tabla de dolores</strong><span class="saved">Guardado ✓</span></div>
+    <table>
+      <thead><tr><th>Dolor (en palabras del usuario)</th><th>Frecuencia</th><th>Intensidad</th><th>Puntos</th><th>Qué hace hoy</th></tr></thead>
+      <tbody>
+        <tr><td><input value="No sé cuánto me cuesta cada frasco"></td><td><select><option>4 · Diario</option></select></td><td><select><option>4 · Mucho</option></select></td><td class="calc">16 <span class="chip v">Top</span></td><td><input value="Lo calculo a ojo"></td></tr>
+        <tr><td><input value="Se me acaba el producto en ferias"></td><td><select><option>3 · Semanal</option></select></td><td><select><option>4 · Mucho</option></select></td><td class="calc">12 <span class="chip v">Top</span></td><td><input value="Llevo de más"></td></tr>
+        <tr><td><input value="No tengo etiqueta formal"></td><td><select><option>2 · Mensual</option></select></td><td><select><option>3 · Regular</option></select></td><td class="calc">6</td><td><input value="Etiqueta impresa en casa"></td></tr>
+      </tbody>
+    </table>
+    <div class="row" style="margin-top:12px"><button class="btn t">+ Agregar dolor</button></div>
+  </div>
+
+  <div class="card check">
+    <strong>Sabes que terminaste cuando…</strong>
+    <label><input type="checkbox" checked> Cada dolor tiene una consecuencia concreta.</label>
+    <label><input type="checkbox" checked> Sabes qué ha intentado tu usuario para resolverlo.</label>
+    <label><input type="checkbox"> Tienes tres dolores con 12 puntos o más.</label>
+  </div>
+
+  <div class="card">
+    <strong>Botones, estados y semáforo</strong>
+    <div class="row" style="margin:12px 0">
+      <button class="btn p">Marcar paso como terminado</button><button class="btn s">Preguntar a Diego León</button><button class="btn t">Ver ejemplo</button><button class="btn d">Eliminar proyecto</button>
+    </div>
+    <div class="row"><span class="chip v">En meta</span><span class="chip a">En riesgo</span><span class="chip r">En rojo</span><span class="toast">Paso guardado</span></div>
+  </div>
+
+  <div class="card">
+    <strong>Paleta</strong>
+    <div class="palette" style="margin-top:12px">
+      <div class="sw"><div style="background:#1D4552"></div><span>primary #1D4552</span></div>
+      <div class="sw"><div style="background:#C24E1C"></div><span>accent #C24E1C</span></div>
+      <div class="sw"><div style="background:#FBF6EF"></div><span>background #FBF6EF</span></div>
+      <div class="sw"><div style="background:#F3EBE0"></div><span>muted #F3EBE0</span></div>
+      <div class="sw"><div style="background:#137738"></div><span>success #137738</span></div>
+      <div class="sw"><div style="background:#825B00"></div><span>warning #825B00</span></div>
+      <div class="sw"><div style="background:#A04038"></div><span>danger #A04038</span></div>
+      <div class="sw"><div style="background:#1666AA"></div><span>info #1666AA</span></div>
+    </div>
+  </div>
+</main>
+</div>
+</body>
+</html>

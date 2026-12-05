@@ -110,9 +110,14 @@
 **Recomendación:** A — todo cuelga de cuenta/usuario/licencia; hacerlo después obliga a rehacer seguridad.
 **Respuesta:** "primero el método completo, luego permisos" (2026-12-05) → D-015. 1.3 cerrado.
 
-### P-017 · diseño · MEDIA · ABIERTA
+### P-017 · diseño · MEDIA · RESPONDIDA
 **Contexto:** Vuelta 2 · 2.3 sistema de diseño. La portada del libro usa azul petróleo, naranja terracota y crema.
 **Pregunta:** ¿La app usa la identidad visual del libro?
 **Opciones:** A) Sí, colores y tipografía del libro B) Colores de Uniline C) Otra
 **Recomendación:** A — continuidad entre libro y app.
+**Respuesta:** A) Identidad del libro (2026-12-05) → D-016
+
+### P-018 · diseño · MEDIA · ABIERTA
+**Contexto:** 2.3. sistema-diseno.md + vista previa sistema-diseno-muestra.html.
+**Pregunta:** ¿Qué cambias del sistema de diseño (colores, tipografía, mapa de pasos, plantillas)? Sin cambios = aprobado.
 **Respuesta:**

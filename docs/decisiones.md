@@ -73,3 +73,7 @@
 **Decisión:** Orden: primero el método completo (R1 pasos 1–5, R2 pasos 6–8, R3 pasos 9–12), después acceso, licencias y permisos (R4), mentoría (R5), IA (R6) y guía de 30 días/PDF (R7).
 **Origen:** P-016 (el dueño eligió distinto a la recomendación)
 **Consecuencias:** riesgo mitigado por criterio: el cuaderno pertenece al alumno desde R1 con login y RLS por dueño, así R4 se suma sin rehacer tablas del cuaderno.
+
+### D-016 · diseño · 2026-12-05
+**Decisión:** La app usa la identidad visual del libro: azul petróleo #1D4552, terracota #C24E1C, fondo crema; Montserrat (interfaz) y Lora (textos del libro), las fuentes del PDF.
+**Origen:** P-017
