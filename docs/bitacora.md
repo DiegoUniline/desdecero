@@ -33,3 +33,4 @@
 - 2026-12-05 · arquitecto · P-033 respondida · D-030 · R.5/R.6 cerrados · doc del módulo generado · ⚠️ empresa_id detectado · P-034
 - 2026-12-05 · arquitecto · P-034 respondida: del alumno · D-031 · cerebro rechaza cambiar multiempresa · ensayo de reconstrucción OK · P-035 pide CONFIRMO
 - 2026-12-05 · arquitecto · dueño pide paleta sobria pizarrón/gis · mockup 2 variantes · P-036 (cambia D-016/D-017 si se aprueba)
+- 2026-12-05 · arquitecto · P-036: quiere blanco y negro carbón / gris pizarrón · mockup B/N 2 variantes · P-037

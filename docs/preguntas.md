@@ -216,8 +216,13 @@
 **Contexto:** el cerebro rechaza cambiar `multiempresa` con tablas creadas (⛔ contradicción, sin opción de forzar). Ruta solo con comandos: reconstruir el cerebro con multiempresa=no repitiendo los mismos 16 tablas y campos (script docs/scripts/reconstruir-cerebro.py). Ensayo en scratchpad: 16 tablas, campos idénticos, todas aprobadas, 0 empresa_id. Reemplazar docs/cerebro.json es sobrescribir un archivo → requiere `CONFIRMO reconstruir cerebro`.
 **Respuesta:**
 
-### P-036 · diseño · MEDIA · ABIERTA
+### P-036 · diseño · MEDIA · RESPONDIDA
 **Contexto:** el dueño pide cambiar la colorimetría aprobada (D-016/D-017) por algo «muy sobrio tipo libreta, pizarrón, gis» y un mockup antes de seguir. Mockup con 2 variantes en docs/bocetos/paleta-pizarron.html (contraste medido ≥4.5:1 en texto).
 **Pregunta:** ¿Qué variante queda? A) Pizarrón + toque terracota B) Pizarrón monocromo + verde pizarra C) Ajustar
 **Afecta si cambia:** sistema-diseno.md (tokens), sistema-diseno-muestra.html, bocetos/r1-cuaderno.html. No afecta tablas ni la reconstrucción del cerebro (P-035).
+**Respuesta:** «La quiero en blanco y negro carbón o gris pizarrón, o sea algo muy diferente a lo típico» (2026-12-05). Ninguna de A/B → nuevo mockup P-037.
+
+### P-037 · diseño · MEDIA · ABIERTA
+**Contexto:** mockup monocromo sin colores en docs/bocetos/paleta-bn.html; estados por forma (relleno/contorno/punteado) + texto; contraste medido ≥6.4:1.
+**Pregunta:** ¿Variante 1 (libreta B/N con menú pizarrón) o 2 (todo pizarrón)?
 **Respuesta:**
