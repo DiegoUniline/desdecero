@@ -35,3 +35,4 @@
 - 2026-12-05 · arquitecto · dueño pide paleta sobria pizarrón/gis · mockup 2 variantes · P-036 (cambia D-016/D-017 si se aprueba)
 - 2026-12-05 · arquitecto · P-036: quiere blanco y negro carbón / gris pizarrón · mockup B/N 2 variantes · P-037
 - 2026-12-05 · arquitecto · P-037 respondida: libreta B/N · D-032 (cambia D-016/D-017) · sistema de diseño y bocetos actualizados
+- 2026-12-05 · arquitecto · dueño escribió «Aprobado R1»; queda registrado pero R1 no se cierra: falta CONFIRMO reconstruir cerebro (⚠️ empresa_id, P-035). R.7 exige 0 ⚠️

@@ -8,7 +8,7 @@
 - **Rebanada en curso:** R1 (cuaderno_ce)
 - **Módulo en curso:** cuaderno_ce (pasos 1–5)
 - **Última pregunta:** P-035 (CONFIRMO reconstruir cerebro sin empresa_id) — ABIERTA
-- **Siguiente paso exacto:** resolver P-034 (⚠️ empresa_id); con 0 ⚠️, resumen de R1 y pedir `APROBADO R1`; luego cerrar-modulo, doc, R.8 migración
+- **Siguiente paso exacto:** el dueño ya escribió «Aprobado R1» (2026-12-05); falta `CONFIRMO reconstruir cerebro` para quitar el ⚠️ empresa_id. Con eso: correr docs/scripts/reconstruir-cerebro.py, verificar 16 tablas/0 empresa_id, cerrar-modulo cuaderno_ce, doc --escribir, R.8 migración
 
 ## Decisiones recientes (últimas 10)
 - D-001 Alumnos + mentores, cada alumno con su cuenta
