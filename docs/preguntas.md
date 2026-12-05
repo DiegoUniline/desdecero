@@ -73,9 +73,14 @@
 **Recomendación:** A — el alumno no hace nada extra y la escuela organiza por generación/taller.
 **Respuesta:** A) Grupo en el código (2026-12-05) → D-010
 
-### P-011 · licencias · ALTA · ABIERTA
+### P-011 · licencias · ALTA · RESPONDIDA
 **Contexto:** 1.1, proceso Admin Uniline (generar códigos). Define qué pasa con el cuaderno al vencer.
 **Pregunta:** ¿La licencia vence?
 **Opciones:** A) Vigencia definida al generar cada lote de códigos (p. ej. 6 o 12 meses); al vencer el alumno conserva sus datos en solo lectura B) De por vida C) Lector del libro de por vida; escuelas y mentores con vigencia
 **Recomendación:** A — sirve para rentar a escuelas por ciclo y nunca se borra lo que escribió el alumno.
+**Respuesta:** A) Vigencia por lote (2026-12-05) → D-011
+
+### P-012 · general · ALTA · ABIERTA
+**Contexto:** cierre de 1.1. Procesos registrados: recorrer el método (alumno), mentoría, organizar escuela/mentoría, generar licencias (Admin Uniline).
+**Pregunta:** ¿Estos cuatro procesos cubren toda la operación o falta alguno?
 **Respuesta:**

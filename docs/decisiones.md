@@ -48,3 +48,8 @@
 **Decisión:** El admin de cuenta (escuela o mentor) arma grupos con uno o más mentores. Cada código de licencia va ligado a un grupo; al canjearlo, el alumno queda en ese grupo con sus mentores.
 **Origen:** P-010
 **Consecuencias:** tablas grupos y mentores_grupo; código de licencia con grupo_id. Lector individual: código sin grupo (sin mentor). 🟡 Cambiar a un alumno de grupo: por definir en el mundo de licencias/grupos.
+
+### D-011 · licencias · 2026-12-05
+**Decisión:** La vigencia se define al generar cada lote de códigos (p. ej. 6 o 12 meses). Al vencer, el alumno conserva su cuaderno en solo lectura; nunca se borra.
+**Origen:** P-011
+**Consecuencias:** lote de licencias con duración; licencia canjeada con fecha de vencimiento; permisos de escritura validados en BD contra la vigencia; aviso de «licencia por vencer» (notificaciones).

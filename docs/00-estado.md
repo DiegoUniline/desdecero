@@ -7,7 +7,7 @@
 - **Paso:** Vuelta 1 · 1.1 — Cuéntame cómo trabajas
 - **Rebanada en curso:** —
 - **Módulo en curso:** —
-- **Última pregunta:** P-011 (¿la licencia vence?) — ABIERTA
+- **Última pregunta:** P-012 (¿faltan procesos?) — ABIERTA
 - **Siguiente paso exacto:** seguir 1.1 con relatos de: alumno (recorrido del método), mentor (revisión), escuela/admin de cuenta (alta de grupos y licencias), Admin Uniline (códigos). Escribir historias en historias.md
 
 ## Decisiones recientes (últimas 10)
@@ -21,6 +21,7 @@
 - D-008 Varios proyectos por alumno
 - D-009 Mentor comenta y marca revisado; no edita
 - D-010 Código de licencia ligado a grupo con mentores
+- D-011 Vigencia por lote; vencida = solo lectura
 
 ## Propuestas pendientes de aprobación 💡
 - <propuesta> — <por qué>

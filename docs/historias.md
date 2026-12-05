@@ -18,3 +18,9 @@
 - Como admin de cuenta quiero repartir códigos ligados a un grupo para que el alumno quede con su mentor al canjearlo. ✅ D-010
 - Como alumno quiero canjear mi código y quedar directo en mi grupo sin pasos extra. ✅ D-010
 - Como lector del libro quiero canjear mi código y usar la app por mi cuenta, sin mentor. ✅ D-002
+
+## Proceso: Licencias (Admin Uniline)
+- Como Admin Uniline quiero dar de alta escuelas y mentores como cuentas para venderles licencias. ✅ D-002
+- Como Admin Uniline quiero generar un lote de códigos con su vigencia para entregarlo a una cuenta. ✅ D-003, D-011
+- Como alumno quiero seguir leyendo mi cuaderno aunque venza mi licencia para no perder mi trabajo. ✅ D-011
+- Como alumno quiero un aviso antes de que venza mi licencia. ✅ D-011
