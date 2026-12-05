@@ -12,3 +12,4 @@
 - 2026-12-05 · arquitecto · P-009 respondida: comenta y marca revisado · D-009 · P-010
 - 2026-12-05 · arquitecto · P-010 respondida: grupo en el código · D-010 · P-011
 - 2026-12-05 · arquitecto · P-011 respondida: vigencia por lote · D-011 · resumen 1.1 · P-012
+- 2026-12-05 · arquitecto · P-012: procesos completos, 1.1 cerrado · 1.2 funciones.md propuesto · P-013

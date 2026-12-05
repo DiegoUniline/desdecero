@@ -4,11 +4,11 @@
 **Última actualización:** 2026-12-05 · **Agente:** arquitecto
 
 ## Dónde vamos
-- **Paso:** Vuelta 1 · 1.1 — Cuéntame cómo trabajas
+- **Paso:** Vuelta 1 · 1.2 — Catálogo de funciones
 - **Rebanada en curso:** —
 - **Módulo en curso:** —
-- **Última pregunta:** P-012 (¿faltan procesos?) — ABIERTA
-- **Siguiente paso exacto:** seguir 1.1 con relatos de: alumno (recorrido del método), mentor (revisión), escuela/admin de cuenta (alta de grupos y licencias), Admin Uniline (códigos). Escribir historias en historias.md
+- **Última pregunta:** P-013 (funciones del cuaderno: ¿cuáles quitas?) — ABIERTA
+- **Siguiente paso exacto:** cerrar grupo Cuaderno; luego grupos Mentoría (extras), Escuela/reportes, Licencias/admin, Extras (IA con prompts del Anexo B, guía de 30 días, exportar PDF); después 1.3 rebanadas
 
 ## Decisiones recientes (últimas 10)
 - D-001 Alumnos + mentores, cada alumno con su cuenta

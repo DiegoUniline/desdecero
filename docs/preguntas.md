@@ -80,7 +80,12 @@
 **Recomendación:** A — sirve para rentar a escuelas por ciclo y nunca se borra lo que escribió el alumno.
 **Respuesta:** A) Vigencia por lote (2026-12-05) → D-011
 
-### P-012 · general · ALTA · ABIERTA
+### P-012 · general · ALTA · RESPONDIDA
 **Contexto:** cierre de 1.1. Procesos registrados: recorrer el método (alumno), mentoría, organizar escuela/mentoría, generar licencias (Admin Uniline).
 **Pregunta:** ¿Estos cuatro procesos cubren toda la operación o falta alguno?
+**Respuesta:** están completos (2026-12-05). 1.1 cerrado.
+
+### P-013 · cuaderno · ALTA · ABIERTA
+**Contexto:** 1.2, grupo Cuaderno: funciones 💡 de funciones.md.
+**Pregunta:** ¿Cuáles quitas o mandas para después? (sin marcar = entran en v1)
 **Respuesta:**
