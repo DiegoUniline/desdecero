@@ -42,3 +42,4 @@
 - 2026-12-05 · arquitecto · dueño rechaza B/N literal; quiere colores limpios estilo asistente moderno · mockup 2 variantes · P-038 (reemplazaría D-032)
 - 2026-12-05 · arquitecto · P-038 respondida: B limpia · D-036 · sistema de diseño, muestra y bocetos R1 actualizados · vuelve R.9 (plan espera OK)
 - 2026-12-05 · arquitecto · plan R1 aprobado · D-037 · R1 pasa a construcción (desarrollador, OT-01)
+- 2026-12-05 · desarrollador · OT-01 terminada: app/ React+TS con sistema de diseño B · Limpia, 10 pruebas, lint 0, sin colores sueltos, capturas 375/1280 · sigue OT-02 (requiere CONFIRMO)

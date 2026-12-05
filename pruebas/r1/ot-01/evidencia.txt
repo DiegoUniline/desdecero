@@ -1,0 +1,10 @@
+OK: todos los colores salen de tokens.css
+lint (oxlint --deny-warnings): 0 avisos
+      Tests  10 passed (10)
+✓ built in 239ms
+Navegador (Playwright, build de producción, /muestra):
+- 375 px y 1280 px: scroll horizontal 0, letra Inter cargada, 0 controles < 44 px, 0 errores de consola
+- Campo «Meses de pista» (calculado): se escribe «9» y sigue «2.5»
+- Botón «Crear proyecto» muestra aviso «Proyecto creado»
+- Sin letra Inter (6 archivos de letra bloqueados): cae a letra del sistema, scroll horizontal 0
+Capturas: muestra-celular-375.png · muestra-computadora-1280.png · muestra-sin-letra-375.png

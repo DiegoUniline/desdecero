@@ -5,7 +5,7 @@ Regla: cada orden se construye, se prueba y se muestra antes de pasar a la sigui
 
 | OT | Qué se construye | Cómo se comprueba | Depende de |
 |---|---|---|---|
-| OT-01 | Proyecto React (Vite + TypeScript) con el sistema de diseño B · Limpia (blanco/gris, acento verde azulado, Inter, botón negro redondo, chips de color suave) | Página de muestra igual a `sistema-diseno-muestra.html`; build sin errores | — |
+| OT-01 ✅ | Proyecto React (Vite + TypeScript) con el sistema de diseño B · Limpia (blanco/gris, acento verde azulado, Inter, botón negro redondo, chips de color suave) | Página de muestra igual a `sistema-diseno-muestra.html`; build sin errores | — |
 | OT-02 | Supabase: crear proyecto y aplicar migraciones 001–003 | Repetir las 20 pruebas contra el proyecto real | ⚠️ `CONFIRMO aplicar migraciones R1` |
 | OT-03 | Entrar / registrarse (correo y contraseña), salir | Se crea alumno + perfil automáticamente; otro alumno no ve nada | OT-01, OT-02 |
 | OT-04 | Esqueleto: menú pizarrón (computadora), barra inferior (celular), mapa de 12 pasos con estado | Navegación en 375 px y 1280 px | OT-03 |
