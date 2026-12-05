@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Desde Cero · Mockup paleta pizarrón y gis</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#D9D8D4;font:14px/1.5 Montserrat,system-ui,sans-serif;color:#1F2427}
+.wrap{max-width:1240px;margin:0 auto;padding:20px}
+.intro{margin-bottom:16px}.intro h1{margin:0;font-size:20px}.intro p{margin:4px 0;color:#4A5054}
+.var{margin-bottom:28px}.var>h2{font-size:13px;letter-spacing:.06em;margin:0 0 8px}
+.app{display:grid;grid-template-columns:240px 1fr;border-radius:14px;overflow:hidden;box-shadow:0 2px 14px rgba(0,0,0,.12);min-height:520px}
+/* pizarrón */
+aside{background:var(--board);color:var(--chalk);padding:18px 14px;background-image:radial-gradient(rgba(255,255,255,.035) 1px,transparent 1px);background-size:4px 4px}
+.logo{font-weight:800;font-size:17px;line-height:1;color:var(--chalk)}.logo b{display:block;font-size:26px;color:var(--logo2)}
+.proj{margin:14px 0;padding:8px 10px;border:1px dashed rgba(236,234,228,.35);border-radius:8px;font-size:13px}.proj small{display:block;opacity:.7;font-size:11px}
+.etapa{font-size:11px;font-weight:700;letter-spacing:.1em;opacity:.6;margin:12px 0 4px}
+.paso{display:flex;gap:8px;align-items:center;padding:6px 8px;border-radius:8px;font-size:13px}
+.paso.on{background:var(--chalk);color:var(--board);font-weight:600}
+.dot{width:9px;height:9px;border-radius:50%;border:1.5px solid currentColor;flex:none}.dot.ok{background:currentColor}.dot.prog{background:linear-gradient(90deg,currentColor 50%,transparent 50%)}
+/* libreta */
+main{background:var(--paper);padding:24px 30px}
+.kicker{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--kicker)}
+h3{margin:2px 0;font-size:28px;color:var(--ink)}
+.preg{font-family:Lora,serif;font-size:17px;margin:0 0 14px;color:#2C3236}
+.card{background:#FFFFFF;border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:12px}
+.idea{font-family:Lora,serif;border-left:3px solid var(--ink);padding:2px 0 2px 12px;margin:0}
+.ej{background:var(--soft);border-radius:8px;padding:10px 12px;font-size:13px;margin-top:10px}.ej b{color:var(--ink)}
+table{width:100%;border-collapse:collapse;font-size:13px}th{background:var(--soft);text-align:left;padding:8px;font-weight:600}td{padding:7px 8px;border-bottom:1px solid var(--line)}
+.chip{display:inline-block;padding:1px 9px;border-radius:99px;font-size:11px;font-weight:700;border:1px solid currentColor}
+.ok{color:var(--ok)}.warn{color:var(--warn)}.err{color:var(--err)}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.right{margin-left:auto}
+.saved{color:var(--ok);font-size:12px;font-weight:600}
+.btn{font:600 13px Montserrat;padding:9px 16px;border-radius:8px;border:1px solid transparent}
+.p{background:var(--ink);color:#fff}.s{background:#fff;color:var(--ink);border-color:var(--ink)}.t{background:none;color:var(--ink)}.a{background:var(--accent);color:#fff}
+.sw{display:grid;grid-template-columns:repeat(8,1fr);gap:8px;margin-top:10px}.sw div{border-radius:8px;height:40px;border:1px solid rgba(0,0,0,.1)}.sw span{display:block;font-size:11px;color:#4A5054;margin-top:3px}
+.A{--board:#2F3B40;--chalk:#ECEAE4;--logo2:#D9B8A8;--paper:#F4F3F0;--soft:#E7E6E2;--line:#DCDAD5;--ink:#2F3B40;--kicker:#9C5A43;--accent:#9C5A43;--ok:#3F6B4E;--warn:#7A5C1E;--err:#8E3B34}
+.B{--board:#2B2F31;--chalk:#ECEAE4;--logo2:#B9C7C0;--paper:#F4F3F0;--soft:#E7E6E2;--line:#DCDAD5;--ink:#2B2F31;--kicker:#3E5A50;--accent:#3E5A50;--ok:#3F6B4E;--warn:#7A5C1E;--err:#8E3B34}
+</style>
+</head>
+<body><div class="wrap">
+<div class="intro"><h1>Paleta sobria «pizarrón y gis» — dos variantes de la misma pantalla</h1>
+<p>Menú lateral como pizarrón (carbón con letra gis), área de trabajo como libreta (papel claro), estados en tonos apagados con borde, no rellenos chillones.</p></div>
+
+<div class="var A"><h2>VARIANTE A · PIZARRÓN + TOQUE TERRACOTA (conserva un guiño al libro)</h2>
+<div class="app"><aside><div class="logo">Desde<b>CERO</b></div><div class="proj">Salsas artesanales<small>4 de 12 pasos</small></div>
+<div class="etapa">C · CONÓCETE</div><div class="paso"><span class="dot ok"></span>1 · Tú, el emprendedor</div>
+<div class="etapa">E · ESCUCHA</div><div class="paso"><span class="dot ok"></span>2 · Posibles usuarios</div><div class="paso on"><span class="dot prog"></span>3 · Puntos de dolor</div><div class="paso"><span class="dot"></span>4 · Valida el problema</div><div class="paso"><span class="dot"></span>5 · Competencia</div>
+<div class="etapa">R · RESUELVE</div><div class="paso"><span class="dot"></span>6 · Solucionador</div><div class="paso"><span class="dot"></span>7 · Creación y validación</div></aside>
+<main><div class="row"><div class="kicker">PASO 3 · ETAPA E · ESCUCHA</div><span class="saved right">Guardado ✓</span></div><h3>Puntos de dolor</h3><p class="preg">¿Qué problemas tiene tu usuario que no ha podido resolver?</p>
+<div class="card"><p class="idea">La gente no paga por productos; paga por dejar de sentir un dolor o conseguir algo que desea.</p><div class="ej"><b>Ejemplo del libro · Carlos y doña Rosa</b> — “Me cobran lo que quieren porque es urgencia” · 3 × 4 = 12</div></div>
+<div class="card"><table><thead><tr><th>Dolor</th><th>F</th><th>I</th><th>Puntos</th><th>Qué hace hoy</th></tr></thead><tbody>
+<tr><td>“Las salsas que compro no saben a casera”</td><td>4</td><td>4</td><td><b>16</b> <span class="chip ok">Se paga</span></td><td>Hacerlas ella</td></tr>
+<tr><td>“Se me echan a perder si no las vendo”</td><td>3</td><td>4</td><td><b>12</b> <span class="chip warn">Revisar</span></td><td>Hacer menos</td></tr>
+<tr><td>“No tengo tiempo de picar”</td><td>2</td><td>4</td><td><b>8</b> <span class="chip err">Molestia</span></td><td>Nada</td></tr></tbody></table></div>
+<div class="row"><button class="btn p">Marcar paso como terminado</button><button class="btn s">Preguntar a Diego León</button><button class="btn a">Acento</button></div>
+<div class="sw"><div><div style="background:#2F3B40"></div><span>pizarra #2F3B40</span></div><div><div style="background:#ECEAE4"></div><span>gis #ECEAE4</span></div><div><div style="background:#F4F3F0"></div><span>papel #F4F3F0</span></div><div><div style="background:#E7E6E2"></div><span>gris suave #E7E6E2</span></div><div><div style="background:#9C5A43"></div><span>terracota #9C5A43</span></div><div><div style="background:#3F6B4E"></div><span>ok #3F6B4E</span></div><div><div style="background:#7A5C1E"></div><span>aviso #7A5C1E</span></div><div><div style="background:#8E3B34"></div><span>error #8E3B34</span></div></div>
+</main></div></div>
+
+<div class="var B"><h2>VARIANTE B · PIZARRÓN MONOCROMO + VERDE PIZARRA (más sobria aún)</h2>
+<div class="app"><aside><div class="logo">Desde<b>CERO</b></div><div class="proj">Salsas artesanales<small>4 de 12 pasos</small></div>
+<div class="etapa">C · CONÓCETE</div><div class="paso"><span class="dot ok"></span>1 · Tú, el emprendedor</div>
+<div class="etapa">E · ESCUCHA</div><div class="paso"><span class="dot ok"></span>2 · Posibles usuarios</div><div class="paso on"><span class="dot prog"></span>3 · Puntos de dolor</div><div class="paso"><span class="dot"></span>4 · Valida el problema</div><div class="paso"><span class="dot"></span>5 · Competencia</div>
+<div class="etapa">R · RESUELVE</div><div class="paso"><span class="dot"></span>6 · Solucionador</div><div class="paso"><span class="dot"></span>7 · Creación y validación</div></aside>
+<main><div class="row"><div class="kicker">PASO 3 · ETAPA E · ESCUCHA</div><span class="saved right">Guardado ✓</span></div><h3>Puntos de dolor</h3><p class="preg">¿Qué problemas tiene tu usuario que no ha podido resolver?</p>
+<div class="card"><p class="idea">La gente no paga por productos; paga por dejar de sentir un dolor o conseguir algo que desea.</p><div class="ej"><b>Ejemplo del libro · Carlos y doña Rosa</b> — “Me cobran lo que quieren porque es urgencia” · 3 × 4 = 12</div></div>
+<div class="card"><table><thead><tr><th>Dolor</th><th>F</th><th>I</th><th>Puntos</th><th>Qué hace hoy</th></tr></thead><tbody>
+<tr><td>“Las salsas que compro no saben a casera”</td><td>4</td><td>4</td><td><b>16</b> <span class="chip ok">Se paga</span></td><td>Hacerlas ella</td></tr>
+<tr><td>“Se me echan a perder si no las vendo”</td><td>3</td><td>4</td><td><b>12</b> <span class="chip warn">Revisar</span></td><td>Hacer menos</td></tr>
+<tr><td>“No tengo tiempo de picar”</td><td>2</td><td>4</td><td><b>8</b> <span class="chip err">Molestia</span></td><td>Nada</td></tr></tbody></table></div>
+<div class="row"><button class="btn p">Marcar paso como terminado</button><button class="btn s">Preguntar a Diego León</button><button class="btn a">Acento</button></div>
+<div class="sw"><div><div style="background:#2B2F31"></div><span>carbón #2B2F31</span></div><div><div style="background:#ECEAE4"></div><span>gis #ECEAE4</span></div><div><div style="background:#F4F3F0"></div><span>papel #F4F3F0</span></div><div><div style="background:#E7E6E2"></div><span>gris suave #E7E6E2</span></div><div><div style="background:#3E5A50"></div><span>verde pizarra #3E5A50</span></div><div><div style="background:#3F6B4E"></div><span>ok #3F6B4E</span></div><div><div style="background:#7A5C1E"></div><span>aviso #7A5C1E</span></div><div><div style="background:#8E3B34"></div><span>error #8E3B34</span></div></div>
+</main></div></div>
+</div></body></html>
