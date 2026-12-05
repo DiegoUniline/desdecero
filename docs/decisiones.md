@@ -33,3 +33,8 @@
 ### D-007 · cuaderno · 2026-12-05
 **Decisión:** El alumno ve los 12 pasos en orden sugerido con su avance, pero puede saltar y regresar libremente. Las listas «Sabes que terminaste cuando…» marcan avance, no bloquean.
 **Origen:** P-007
+
+### D-008 · cuaderno · 2026-12-05
+**Decisión:** Un alumno puede tener varios proyectos; cada proyecto es un cuaderno con sus 12 pasos. Cambiar de idea no borra el anterior.
+**Origen:** P-008
+**Consecuencias:** todas las plantillas cuelgan de `proyectos` (no del alumno). Cuántos proyectos permite una licencia: ❓ se decide en el mundo de licencias.

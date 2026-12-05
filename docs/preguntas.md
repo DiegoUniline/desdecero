@@ -52,9 +52,16 @@
 **Recomendación:** B con avance visible — el libro permite regresar (paso 4 → volver al 3; paso 8 vueltas).
 **Respuesta:** A) Orden sugerido, libre (2026-12-05) → D-007
 
-### P-008 · cuaderno · ALTA · ABIERTA
+### P-008 · cuaderno · ALTA · RESPONDIDA
 **Contexto:** 1.1. El libro hace la prueba de Tres Sí con hasta tres ideas y permite cambiar de rumbo (paso 8).
 **Pregunta:** ¿Un alumno puede tener varios cuadernos (uno por idea de negocio) o solo uno?
 **Opciones:** A) Varios proyectos, cada uno con sus 12 pasos B) Un solo cuaderno por alumno
 **Recomendación:** A — si en el paso 8 decide detenerse, empieza otra idea sin borrar la anterior.
+**Respuesta:** A) Varios proyectos (2026-12-05) → D-008
+
+### P-009 · mentoria · ALTA · ABIERTA
+**Contexto:** 1.1, proceso del mentor.
+**Pregunta:** ¿Qué hace el mentor sobre el cuaderno del alumno?
+**Opciones:** A) Ve y deja comentarios por paso; solo el alumno edita B) Además puede editar las respuestas del alumno C) Comenta y además marca cada paso como «revisado/aprobado»
+**Recomendación:** C — comentar sin tocar lo del alumno, y que el alumno vea qué pasos ya revisó su mentor.
 **Respuesta:**

@@ -7,7 +7,7 @@
 - **Paso:** Vuelta 1 · 1.1 — Cuéntame cómo trabajas
 - **Rebanada en curso:** —
 - **Módulo en curso:** —
-- **Última pregunta:** P-008 (¿varios proyectos por alumno?) — ABIERTA
+- **Última pregunta:** P-009 (¿qué hace el mentor sobre el cuaderno?) — ABIERTA
 - **Siguiente paso exacto:** seguir 1.1 con relatos de: alumno (recorrido del método), mentor (revisión), escuela/admin de cuenta (alta de grupos y licencias), Admin Uniline (códigos). Escribir historias en historias.md
 
 ## Decisiones recientes (últimas 10)
@@ -18,6 +18,7 @@
 - D-005 Cuatro roles; permisos configurables (CR-08)
 - D-006 Base fija aprobada completa
 - D-007 Pasos en orden sugerido, libre
+- D-008 Varios proyectos por alumno
 
 ## Propuestas pendientes de aprobación 💡
 - <propuesta> — <por qué>
