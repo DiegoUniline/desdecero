@@ -5,3 +5,4 @@
 - 2026-12-05 · arquitecto · P-002 aclarada · D-002 (escuela / lector / mentor con licencias) · ganchos almacenes, lotes, listas_precios = no (criterio) · P-003 preguntada
 - 2026-12-05 · arquitecto · P-003 respondida: A códigos de licencia · D-003 · P-004 tecnología preguntada
 - 2026-12-05 · arquitecto · P-004 respondida: React + Supabase · D-004 · ganchos completos · P-005 roles preguntada
+- 2026-12-05 · arquitecto · P-005 respondida: 4 roles · D-005 · 0.3 cerrado (00-vision Condiciones) · 0.4 base fija propuesta · P-006

@@ -32,9 +32,15 @@
 **Impacto en datos:** Postgres con RLS por cuenta vs hojas de cálculo.
 **Respuesta:** A) Web React + Supabase (2026-12-05) → D-004
 
-### P-005 · usuarios · ALTA · ABIERTA
+### P-005 · usuarios · ALTA · RESPONDIDA
 **Contexto:** gancho C2. Propuesta de roles derivada de D-001..D-003.
 **Pregunta:** ¿Cuáles de estos roles quitas o cambias? (Admin Uniline, Admin de cuenta, Mentor/maestro, Alumno/emprendedor)
 **Recomendación:** dejar los cuatro.
 **Impacto en datos:** tabla de miembros de cuenta con rol; permisos RLS.
+**Respuesta:** se quedan los cuatro (2026-12-05) → D-005
+
+### P-006 · general · ALTA · ABIERTA
+**Contexto:** paso 0.4. Base fija de criterio-uniline adaptada a D-001..D-005 (ver 00-mapa.md).
+**Pregunta:** ¿Cuáles tablas de la base fija quitas?
+**Recomendación:** dejarlas todas.
 **Respuesta:**
