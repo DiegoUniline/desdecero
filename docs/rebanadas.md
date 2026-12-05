@@ -22,3 +22,7 @@ Etapas del libro: C·Conócete, E·Escucha, R·Resuelve, O·Organiza, GO·Arranc
 - Beneficia R5: el avance y la revisión se registran por paso (paso 1 por alumno, 2–12 por proyecto) para que el mentor comente sin cambiar tablas.
 - Beneficia R4: tablas del cuaderno ligadas a `usuario_id` / `proyecto_id`; la cuenta y la licencia se suman después sin tocarlas.
 - Dolores y entrevistas ligados a su usuario objetivo; regresar al paso 2 no pierde nada (✅ D-019).
+- Meta de validación editable libremente (✅ D-020).
+- 🧭 Criterio CR-09: proyectos, ideas y usuarios objetivo se archivan (baja lógica), no se borran; un usuario objetivo con dolores o entrevistas no se elimina, se archiva.
+- 🧭 Criterio: los cálculos (pista, puntos de dolor, % de confirmación) se hacen en BD; el front solo los muestra (D-012).
+- Qué pasa si… (cruces): archivar un proyecto → el mentor (R5) deja de verlo en su tablero pero sus comentarios se conservan; vence la licencia (R4) → el cuaderno queda en solo lectura (D-011); la IA (R6) lee paso 1 del alumno + pasos del proyecto.

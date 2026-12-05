@@ -7,7 +7,7 @@
 - **Paso:** Vuelta 3 · R1 · R.1 — Contexto e impacto
 - **Rebanada en curso:** R1 (cuaderno_ce)
 - **Módulo en curso:** cuaderno_ce (pasos 1–5)
-- **Última pregunta:** P-021 (¿congelar meta de validación?) — ABIERTA
+- **Última pregunta:** P-022 (¿confirmas impacto de R1?) — ABIERTA
 - **Siguiente paso exacto:** seguir R.1 (qué afecta / qué beneficia / qué pasa si) y escribir sección Impacto de R1 en rebanadas.md; luego R.2 tablas con el cerebro
 
 ## Decisiones recientes (últimas 10)
@@ -30,6 +30,7 @@
 - D-017 Sistema de diseño aprobado
 - D-018 Paso 1 es del alumno; proyecto nace de una idea
 - D-019 Dolores y entrevistas ligados a su usuario objetivo
+- D-020 Meta de validación libre
 
 ## Propuestas pendientes de aprobación 💡
 - <propuesta> — <por qué>

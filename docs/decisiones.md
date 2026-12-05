@@ -92,3 +92,8 @@
 **Decisión:** Un proyecto puede tener varios usuarios/grupos objetivo (1–2 elegidos). Cada dolor y cada entrevista se liga al usuario al que pertenece; cambiar de usuario no borra lo anterior.
 **Origen:** P-020
 **Consecuencias:** referencia a usuario objetivo en dolores y entrevistas; la vista filtra por usuario.
+
+### D-020 · cuaderno_ce · 2026-12-05
+**Decisión:** La meta de validación (paso 4, y paso 7 en R2) se edita libremente, sin congelarse ni guardar historial.
+**Origen:** P-021 (el dueño eligió distinto a la recomendación)
+**Consecuencias:** campo simple en el proyecto/paso; sin tabla de rondas.

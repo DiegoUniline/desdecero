@@ -138,10 +138,15 @@
 **Impacto en datos:** usuario_objetivo_id en dolores y entrevistas.
 **Respuesta:** A) Sí, ligados (2026-12-05) → D-019
 
-### P-021 · cuaderno_ce · ALTA · ABIERTA
+### P-021 · cuaderno_ce · ALTA · RESPONDIDA
 **Contexto:** R1 · R.1. El libro insiste: la meta de validación se escribe ANTES de la primera entrevista (paso 4) y antes de ofrecer el PMV (paso 7, R2), para no acomodarla al resultado.
 **Pregunta:** ¿La app congela la meta de validación cuando se registra la primera entrevista?
 **Opciones:** A) Sí: queda congelada con su fecha; para cambiarla se abre una ronda nueva y la anterior queda en el historial B) Se puede editar siempre, pero queda registrada la fecha y el valor original C) Libre, sin control
 **Recomendación:** A — hace cumplir la regla del método sin perder la historia.
 **Impacto en datos:** rondas de validación con meta, fecha y estado; entrevistas ligadas a su ronda.
+**Respuesta:** C) Libre (2026-12-05) → D-020
+
+### P-022 · cuaderno_ce · ALTA · ABIERTA
+**Contexto:** cierre de R1 · R.1. Resumen de impacto en rebanadas.md.
+**Pregunta:** ¿Confirmas el impacto de R1 para pasar a definir tablas y campos?
 **Respuesta:**

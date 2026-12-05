@@ -21,3 +21,4 @@
 - 2026-12-05 · arquitecto · P-018 respondida: aprobado · D-017 · Vuelta 2 cerrada · inicia R1·R.1 · P-019
 - 2026-12-05 · arquitecto · P-019 respondida: paso 1 del alumno · D-018 · P-020
 - 2026-12-05 · arquitecto · P-020 respondida: ligados · D-019 · P-021
+- 2026-12-05 · arquitecto · P-021 respondida: libre · D-020 · impacto R1 escrito · P-022
