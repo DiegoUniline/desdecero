@@ -19,3 +19,4 @@
 - 2026-12-05 · arquitecto · P-016 respondida: método completo primero · D-015 · mapa en cerebro · Vuelta 1 cerrada · P-017
 - 2026-12-05 · arquitecto · P-017 respondida: identidad del libro · D-016 · sistema-diseno.md + muestra propuestos · P-018
 - 2026-12-05 · arquitecto · P-018 respondida: aprobado · D-017 · Vuelta 2 cerrada · inicia R1·R.1 · P-019
+- 2026-12-05 · arquitecto · P-019 respondida: paso 1 del alumno · D-018 · P-020

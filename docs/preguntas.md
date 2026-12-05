@@ -122,10 +122,18 @@
 **Pregunta:** ¿Qué cambias del sistema de diseño (colores, tipografía, mapa de pasos, plantillas)? Sin cambios = aprobado.
 **Respuesta:** me quedo con todo (2026-12-05) → D-017
 
-### P-019 · cuaderno_ce · ALTA · ABIERTA
+### P-019 · cuaderno_ce · ALTA · RESPONDIDA
 **Contexto:** R1 · R.1 impacto. El paso 1 trata de la persona (FODA, pasión, horas, dinero, pista) y compara hasta 3 ideas con los Tres Sí; los pasos 2–12 tratan de una idea. Con varios proyectos (D-008) importa dónde vive el paso 1.
 **Pregunta:** ¿El paso 1 es del alumno (uno solo, lo reutilizan todos sus proyectos) o de cada proyecto?
 **Opciones:** A) Del alumno: un solo «Tú, el emprendedor»; la prueba de Tres Sí lista sus ideas y de la elegida nace el proyecto B) Cada proyecto repite su propio paso 1
 **Recomendación:** A — no reescribe su FODA en cada idea, y el flujo del libro (de 3 ideas eliges tu Punto Cero) queda natural.
 **Impacto en datos:** perfil emprendedor + ideas por alumno vs. todo colgando de proyectos.
+**Respuesta:** A) Del alumno (2026-12-05) → D-018
+
+### P-020 · cuaderno_ce · ALTA · ABIERTA
+**Contexto:** R1 · R.1. El paso 2 permite elegir «uno o dos grupos» y el paso 4 puede mandar de regreso al paso 2 con otro usuario. Dolores (paso 3) y entrevistas (paso 4) dependen del usuario.
+**Pregunta:** ¿Los dolores y las entrevistas se ligan al usuario (grupo) al que pertenecen?
+**Opciones:** A) Sí: cada dolor y entrevista dice de qué usuario es; si cambia de usuario, lo anterior queda guardado y se ve por separado B) No: un solo usuario por proyecto y todo se mezcla
+**Recomendación:** A — el libro permite dos grupos y regresar al paso 2 sin perder lo ya investigado.
+**Impacto en datos:** usuario_objetivo_id en dolores y entrevistas.
 **Respuesta:**

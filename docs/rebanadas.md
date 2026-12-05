@@ -16,3 +16,8 @@ Etapas del libro: C·Conócete, E·Escucha, R·Resuelve, O·Organiza, GO·Arranc
 ## Impacto ya previsto (para no rehacer)
 - 🧭 Criterio: desde R1 cada proyecto pertenece a su alumno (`usuario_id`) con RLS «solo el dueño»; R4 agrega cuentas/licencias y R5 abre lectura al mentor del grupo sin cambiar las tablas del cuaderno.
 - 💡 Hasta R4 el registro es libre (cualquiera crea su cuenta); al entrar R4 se exige código vigente para editar (D-011). Por confirmar en R4·R.1.
+
+## Impacto R1 (cuaderno_ce) — en curso
+- Paso 1 vive en el alumno; pasos 2–12 en el proyecto (✅ D-018).
+- Beneficia R5: el avance y la revisión se registran por paso (paso 1 por alumno, 2–12 por proyecto) para que el mentor comente sin cambiar tablas.
+- Beneficia R4: tablas del cuaderno ligadas a `usuario_id` / `proyecto_id`; la cuenta y la licencia se suman después sin tocarlas.

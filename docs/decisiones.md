@@ -82,3 +82,8 @@
 **Decisión:** Sistema de diseño aprobado tal como está en sistema-diseno.md y sistema-diseno-muestra.html.
 **Origen:** P-018
 **Consecuencias:** Vuelta 2 cerrada; ninguna pantalla usa colores o tamaños fuera de los tokens.
+
+### D-018 · cuaderno_ce · 2026-12-05
+**Decisión:** El paso 1 («Tú, el emprendedor») es del alumno, uno solo y compartido por todos sus proyectos. Su prueba de Tres Sí lista sus ideas; de la idea elegida nace el proyecto (pasos 2–12).
+**Origen:** P-019
+**Consecuencias:** perfil del emprendedor (FODA, habilidades, pasión, recursos, pista) e ideas cuelgan del alumno; proyectos pueden nacer de una idea. Comentario del mentor en paso 1 se liga al alumno, no al proyecto (R5).

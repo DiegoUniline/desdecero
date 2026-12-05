@@ -7,7 +7,7 @@
 - **Paso:** Vuelta 3 · R1 · R.1 — Contexto e impacto
 - **Rebanada en curso:** R1 (cuaderno_ce)
 - **Módulo en curso:** cuaderno_ce (pasos 1–5)
-- **Última pregunta:** P-019 (¿paso 1 del alumno o de cada proyecto?) — ABIERTA
+- **Última pregunta:** P-020 (¿dolores/entrevistas ligados al usuario-grupo?) — ABIERTA
 - **Siguiente paso exacto:** seguir R.1 (qué afecta / qué beneficia / qué pasa si) y escribir sección Impacto de R1 en rebanadas.md; luego R.2 tablas con el cerebro
 
 ## Decisiones recientes (últimas 10)
@@ -28,6 +28,7 @@
 - D-015 Orden: método completo primero, luego permisos
 - D-016 Identidad visual del libro
 - D-017 Sistema de diseño aprobado
+- D-018 Paso 1 es del alumno; proyecto nace de una idea
 
 ## Propuestas pendientes de aprobación 💡
 - <propuesta> — <por qué>
