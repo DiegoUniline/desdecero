@@ -148,3 +148,12 @@
 **Decisión:** Cambia la colorimetría: libreta en blanco y negro carbón (papel #FAFAF8, tinta #141515) con menú tipo pizarrón (#1E1F20, letra gis #EDEDEA); sin colores; estados por forma (relleno / contorno / punteado) + texto; títulos en Lora cursiva. Tipografías del libro se conservan.
 **Origen:** P-036, P-037 (cambia D-016 y los colores de D-017)
 **Consecuencias:** actualizados sistema-diseno.md, sistema-diseno-muestra.html y bocetos/r1-cuaderno.html. Sin efecto en tablas.
+
+### D-033 · general · 2026-12-05
+**Decisión:** Cerebro reconstruido con multiempresa=no (sin empresa_id automático) mediante docs/scripts/reconstruir-cerebro.py, solo con comandos. Versión anterior en git (commit 20ab55c).
+**Origen:** P-035 (CONFIRMO del dueño)
+**Verificación:** 16 tablas con campos idénticos (comparación automática), todas aprobadas, `sql` con 0 empresa_id, sin pendientes. Nota: el gancho «multiempresa=no» en el cerebro significa «sin empresa_id por tabla»; la app SÍ se renta (D-002) y en R4 se agrega `cuenta_id` explícito.
+
+### D-034 · cuaderno_ce · 2026-12-05
+**Decisión:** APROBADO R1 (mundo cuaderno_ce, pasos 1–5). Mundo cerrado en el cerebro; doc en docs/cerebro/cuaderno_ce.md.
+**Origen:** el dueño escribió «Aprobado R1»; 0 ⚠️ tras D-033.

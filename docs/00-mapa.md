@@ -15,3 +15,10 @@
 
 🧭 Criterio: sin `sucursales` (C3 = no) ni `folios` (no hay documentos numerados; los códigos de licencia no son folios).
 Las licencias y los cuadernos NO son base fija: se diseñan como mundos en las rebanadas.
+
+## Módulos y tablas aprobadas
+| Módulo | Estado | Tablas | Doc |
+|---|---|---|---|
+| cuaderno_ce (R1, pasos 1–5) | ✅ APROBADO D-034 | usuarios, perfiles_emprendedor, ideas, proyectos, usuarios_objetivo, dolores, entrevistas, entrevista_dolores, competidores, criterios_comparacion, calificaciones_competencia, pasos_metodo, ejemplos_paso, checklist_items, avance_pasos, avance_checklist | docs/cerebro/cuaderno_ce.md |
+
+Dueño de los datos del cuaderno: el alumno (`usuario_id`), sin empresa_id (D-031). Contenido del libro: tablas de sistema sin dueño.

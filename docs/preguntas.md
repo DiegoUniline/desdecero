@@ -212,9 +212,9 @@
 **Impacto en datos:** A → tablas del cuaderno sin empresa_id (dueño usuario_id), cerebro `multiempresa=no` y `cuenta_id` explícito en las tablas de R4 (grupos, lotes, códigos). B → crear desde R1 la cuenta y empresa_id en todo.
 **Respuesta:** A) Del alumno (2026-12-05) → D-031
 
-### P-035 · cuaderno_ce · ALTA · ABIERTA
+### P-035 · cuaderno_ce · ALTA · RESPONDIDA
 **Contexto:** el cerebro rechaza cambiar `multiempresa` con tablas creadas (⛔ contradicción, sin opción de forzar). Ruta solo con comandos: reconstruir el cerebro con multiempresa=no repitiendo los mismos 16 tablas y campos (script docs/scripts/reconstruir-cerebro.py). Ensayo en scratchpad: 16 tablas, campos idénticos, todas aprobadas, 0 empresa_id. Reemplazar docs/cerebro.json es sobrescribir un archivo → requiere `CONFIRMO reconstruir cerebro`.
-**Respuesta:**
+**Respuesta:** CONFIRMO reconstruir cerebro (2026-12-05) → D-033
 
 ### P-036 · diseño · MEDIA · RESPONDIDA
 **Contexto:** el dueño pide cambiar la colorimetría aprobada (D-016/D-017) por algo «muy sobrio tipo libreta, pizarrón, gis» y un mockup antes de seguir. Mockup con 2 variantes en docs/bocetos/paleta-pizarron.html (contraste medido ≥4.5:1 en texto).

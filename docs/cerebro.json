@@ -6,7 +6,7 @@
     "creado": "2026-12-05"
   },
   "condiciones": {
-    "multiempresa": "si",
+    "multiempresa": "no",
     "almacenes": "no",
     "lotes": "no",
     "listas_precios": "no",
@@ -24,7 +24,7 @@
       {
         "id": "cuaderno_ce",
         "nombre": "Cuaderno · Conócete y Escucha (pasos 1–5)",
-        "estado": "en_curso",
+        "estado": "cerrado",
         "depende_de": []
       },
       {
@@ -1265,7 +1265,7 @@
       "id": "D-001",
       "fecha": "2026-12-05",
       "modulo": null,
-      "texto": "¿Lo vas a rentar a varias empresas o es para un solo negocio? → Varias empresas (rentar)",
+      "texto": "¿Lo vas a rentar a varias empresas o es para un solo negocio? → Un solo negocio",
       "origen": "gancho multiempresa"
     },
     {
@@ -1307,1057 +1307,1057 @@
       "id": "D-007",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "Tabla nueva perfiles_emprendedor (emprendedor) — Paso 1 del libro: quién es el emprendedor; uno por alumno y compartido por sus proyectos (D-018)",
+      "texto": "Tabla nueva perfiles_emprendedor (emprendedor) — reconstrucción multiempresa=no (D-031)",
       "origen": "dueño"
     },
     {
       "id": "D-008",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "perfiles_emprendedor: agregar habilidades_tecnicas (texto_largo) — Libro paso 1: inventario de habilidades técnicas",
+      "texto": "Tabla nueva usuarios (usuario) — reconstrucción multiempresa=no (D-031)",
       "origen": "dueño"
     },
     {
       "id": "D-009",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "perfiles_emprendedor: agregar habilidades_personales (texto_largo) — Libro paso 1: inventario de habilidades personales",
+      "texto": "Tabla nueva ideas (idea) — reconstrucción multiempresa=no (D-031)",
       "origen": "dueño"
     },
     {
       "id": "D-010",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "perfiles_emprendedor: agregar para_que_me_buscan (texto_largo) — Libro paso 1: respuestas de 3 personas a ¿para qué me buscarías?",
+      "texto": "Tabla nueva proyectos (proyecto) — reconstrucción multiempresa=no (D-031)",
       "origen": "dueño"
     },
     {
       "id": "D-011",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "perfiles_emprendedor: agregar pasion (texto_largo) — Libro paso 1: lo que me apasiona y 3 evidencias",
+      "texto": "Tabla nueva usuarios_objetivo (usuario_objetivo) — reconstrucción multiempresa=no (D-031)",
       "origen": "dueño"
     },
     {
       "id": "D-012",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "perfiles_emprendedor: agregar fortalezas (texto_largo) — FODA: lo que sé hacer mejor que la mayoría",
+      "texto": "Tabla nueva dolores (dolor) — reconstrucción multiempresa=no (D-031)",
       "origen": "dueño"
     },
     {
       "id": "D-013",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "perfiles_emprendedor: agregar debilidades (texto_largo) — FODA: lo que me cuesta o no sé",
+      "texto": "Tabla nueva entrevistas (entrevista) — reconstrucción multiempresa=no (D-031)",
       "origen": "dueño"
     },
     {
       "id": "D-014",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "perfiles_emprendedor: agregar oportunidades (texto_largo) — FODA: lo que pasa afuera y me favorece",
+      "texto": "Tabla nueva entrevista_dolores (entrevista_dolor) — reconstrucción multiempresa=no (D-031)",
       "origen": "dueño"
     },
     {
       "id": "D-015",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "perfiles_emprendedor: agregar amenazas (texto_largo) — FODA: lo que pasa afuera y me pone en riesgo",
+      "texto": "Tabla nueva competidores (competidor) — reconstrucción multiempresa=no (D-031)",
       "origen": "dueño"
     },
     {
       "id": "D-016",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "perfiles_emprendedor: agregar horas_semana (decimal) — Horas reales disponibles por semana",
+      "texto": "Tabla nueva criterios_comparacion (criterio_comparacion) — reconstrucción multiempresa=no (D-031)",
       "origen": "dueño"
     },
     {
       "id": "D-017",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "perfiles_emprendedor: agregar dinero_arriesgable (dinero) — Dinero que puedo arriesgar sin afectar a mi familia",
+      "texto": "Tabla nueva calificaciones_competencia (calificacion_competencia) — reconstrucción multiempresa=no (D-031)",
       "origen": "dueño"
     },
     {
       "id": "D-018",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "perfiles_emprendedor: agregar gasto_minimo_mensual (dinero) — Gasto mínimo mensual para vivir",
+      "texto": "Tabla nueva pasos_metodo (paso_metodo) — reconstrucción multiempresa=no (D-031)",
       "origen": "dueño"
     },
     {
       "id": "D-019",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "perfiles_emprendedor: agregar meses_pista (decimal) — CALCULADO en BD: dinero_arriesgable / gasto_minimo_mensual (no editable)",
+      "texto": "Tabla nueva ejemplos_paso (ejemplo_paso) — reconstrucción multiempresa=no (D-031)",
       "origen": "dueño"
     },
     {
       "id": "D-020",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "perfiles_emprendedor: agregar conclusion (texto) — Mayor ventaja y lo que me puede frenar, en una línea",
+      "texto": "Tabla nueva checklist_items (checklist_item) — reconstrucción multiempresa=no (D-031)",
       "origen": "dueño"
     },
     {
       "id": "D-021",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "Tabla nueva usuarios (usuario) — Base fija D-006 (perfil ligado a Supabase Auth; id = auth.users.id); mínima en R1 por D-015",
+      "texto": "Tabla nueva avance_pasos (avance_paso) — reconstrucción multiempresa=no (D-031)",
       "origen": "dueño"
     },
     {
       "id": "D-022",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "usuarios: agregar nombre (texto) — Base fija CR: nombre del usuario",
+      "texto": "Tabla nueva avance_checklist (avance_checklist) — reconstrucción multiempresa=no (D-031)",
       "origen": "dueño"
     },
     {
       "id": "D-023",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "usuarios: agregar telefono (texto) — Base fija CR: teléfono",
+      "texto": "perfiles_emprendedor: agregar habilidades_tecnicas (texto_largo) — Libro paso 1: inventario de habilidades técnicas",
       "origen": "dueño"
     },
     {
       "id": "D-024",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "usuarios: agregar foto (archivo) — Base fija CR: foto (Storage)",
+      "texto": "perfiles_emprendedor: agregar habilidades_personales (texto_largo) — Libro paso 1: inventario de habilidades personales",
       "origen": "dueño"
     },
     {
       "id": "D-025",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "perfiles_emprendedor: agregar usuario_id (referencia) — Dueño del perfil; uno por alumno (D-018)",
+      "texto": "perfiles_emprendedor: agregar para_que_me_buscan (texto_largo) — Libro paso 1: respuestas de 3 personas a ¿para qué me buscarías?",
       "origen": "dueño"
     },
     {
       "id": "D-026",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "Tabla nueva ideas (idea) — Paso 1 del libro: prueba de los Tres Sí; ideas del alumno, sin límite (P-025)",
+      "texto": "perfiles_emprendedor: agregar pasion (texto_largo) — Libro paso 1: lo que me apasiona y 3 evidencias",
       "origen": "dueño"
     },
     {
       "id": "D-027",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "ideas: agregar usuario_id (referencia) — Las ideas son del alumno (D-018)",
+      "texto": "perfiles_emprendedor: agregar fortalezas (texto_largo) — FODA: lo que sé hacer mejor que la mayoría",
       "origen": "dueño"
     },
     {
       "id": "D-028",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "ideas: agregar idea (texto) — La idea de negocio",
+      "texto": "perfiles_emprendedor: agregar debilidades (texto_largo) — FODA: lo que me cuesta o no sé",
       "origen": "dueño"
     },
     {
       "id": "D-029",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "ideas: agregar lo_se_hacer (lista) — Tres Sí: talento",
+      "texto": "perfiles_emprendedor: agregar oportunidades (texto_largo) — FODA: lo que pasa afuera y me favorece",
       "origen": "dueño"
     },
     {
       "id": "D-030",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "ideas: agregar me_gusta (lista) — Tres Sí: pasión",
+      "texto": "perfiles_emprendedor: agregar amenazas (texto_largo) — FODA: lo que pasa afuera y me pone en riesgo",
       "origen": "dueño"
     },
     {
       "id": "D-031",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "ideas: agregar alguien_lo_paga (lista) — Tres Sí: mercado; el paso 4 lo confirma",
+      "texto": "perfiles_emprendedor: agregar horas_semana (decimal) — Horas reales disponibles por semana",
       "origen": "dueño"
     },
     {
       "id": "D-032",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "ideas: agregar comentario (texto_largo) — Explicación de cada respuesta (ej. No: nadie las compró)",
+      "texto": "perfiles_emprendedor: agregar dinero_arriesgable (dinero) — Dinero que puedo arriesgar sin afectar a mi familia",
       "origen": "dueño"
     },
     {
       "id": "D-033",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "ideas: agregar resultado (lista) — CALCULADO en BD desde las tres respuestas (libro p.12); no editable",
+      "texto": "perfiles_emprendedor: agregar gasto_minimo_mensual (dinero) — Gasto mínimo mensual para vivir",
       "origen": "dueño"
     },
     {
       "id": "D-034",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "Tabla nueva proyectos (proyecto) — Cuaderno de una idea; pasos 2–12 cuelgan de aquí (D-008, D-018)",
+      "texto": "perfiles_emprendedor: agregar meses_pista (decimal) — CALCULADO en BD: dinero_arriesgable / gasto_minimo_mensual (no editable)",
       "origen": "dueño"
     },
     {
       "id": "D-035",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "proyectos: agregar usuario_id (referencia) — El proyecto es del alumno",
+      "texto": "perfiles_emprendedor: agregar conclusion (texto) — Mayor ventaja y lo que me puede frenar, en una línea",
       "origen": "dueño"
     },
     {
       "id": "D-036",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "proyectos: agregar idea_id (referencia) — Idea de la que nació (D-018)",
+      "texto": "perfiles_emprendedor: agregar usuario_id (referencia) — Dueño del perfil; uno por alumno (D-018)",
       "origen": "dueño"
     },
     {
       "id": "D-037",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "proyectos: agregar nombre (texto) — Nombre del proyecto",
+      "texto": "Tabla perfiles_emprendedor aprobada (14 campos)",
       "origen": "dueño"
     },
     {
       "id": "D-038",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "proyectos: agregar descripcion (texto_largo) — De qué trata",
+      "texto": "usuarios: agregar nombre (texto) — Base fija CR: nombre del usuario",
       "origen": "dueño"
     },
     {
       "id": "D-039",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "proyectos: agregar dolores_afirmaciones (texto_largo) — Paso 4: 3 dolores como afirmaciones comprobables",
+      "texto": "usuarios: agregar telefono (texto) — Base fija CR: teléfono",
       "origen": "dueño"
     },
     {
       "id": "D-040",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "proyectos: agregar meta_confirman (entero) — Paso 4: meta, cuántos deben confirmar el dolor (editable libre, D-020)",
+      "texto": "usuarios: agregar foto (archivo) — Base fija CR: foto (Storage)",
       "origen": "dueño"
     },
     {
       "id": "D-041",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "proyectos: agregar meta_entrevistas (entero) — Paso 4: de cuántos entrevistados",
+      "texto": "Tabla usuarios aprobada (3 campos)",
       "origen": "dueño"
     },
     {
       "id": "D-042",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "proyectos: agregar guion_entrevista (texto_largo) — Paso 4: guion de entrevista",
+      "texto": "ideas: agregar usuario_id (referencia) — Las ideas son del alumno (D-018)",
       "origen": "dueño"
     },
     {
       "id": "D-043",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "proyectos: agregar decision_validacion (lista) — Paso 4: decisión",
+      "texto": "ideas: agregar idea (texto) — La idea de negocio",
       "origen": "dueño"
     },
     {
       "id": "D-044",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "proyectos: agregar accion_eliminar (texto_largo) — Paso 5 matriz 4 acciones: eliminar",
+      "texto": "ideas: agregar lo_se_hacer (lista) — Tres Sí: talento",
       "origen": "dueño"
     },
     {
       "id": "D-045",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "proyectos: agregar accion_reducir (texto_largo) — Paso 5 matriz 4 acciones: reducir",
+      "texto": "ideas: agregar me_gusta (lista) — Tres Sí: pasión",
       "origen": "dueño"
     },
     {
       "id": "D-046",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "proyectos: agregar accion_incrementar (texto_largo) — Paso 5 matriz 4 acciones: incrementar",
+      "texto": "ideas: agregar alguien_lo_paga (lista) — Tres Sí: mercado; el paso 4 lo confirma",
       "origen": "dueño"
     },
     {
       "id": "D-047",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "proyectos: agregar accion_crear (texto_largo) — Paso 5 matriz 4 acciones: crear",
+      "texto": "ideas: agregar comentario (texto_largo) — Explicación de cada respuesta (ej. No: nadie las compró)",
       "origen": "dueño"
     },
     {
       "id": "D-048",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "proyectos: agregar amenazas_competencia (texto_largo) — Paso 5: tres amenazas",
+      "texto": "ideas: agregar resultado (lista) — CALCULADO en BD desde las tres respuestas (libro p.12); no editable",
       "origen": "dueño"
     },
     {
       "id": "D-049",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "proyectos: agregar oportunidades_competencia (texto_largo) — Paso 5: tres oportunidades",
+      "texto": "Tabla ideas aprobada (7 campos)",
       "origen": "dueño"
     },
     {
       "id": "D-050",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "Tabla nueva usuarios_objetivo (usuario_objetivo) — Paso 2 del libro: grupos, filtros y mapa de empatía (D-019)",
+      "texto": "proyectos: agregar usuario_id (referencia) — El proyecto es del alumno",
       "origen": "dueño"
     },
     {
       "id": "D-051",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "usuarios_objetivo: agregar proyecto_id (referencia) — Grupo del proyecto",
+      "texto": "proyectos: agregar idea_id (referencia) — Idea de la que nació (D-018)",
       "origen": "dueño"
     },
     {
       "id": "D-052",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "usuarios_objetivo: agregar grupo (texto) — Grupo que conozco de cerca",
+      "texto": "proyectos: agregar nombre (texto) — Nombre del proyecto",
       "origen": "dueño"
     },
     {
       "id": "D-053",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "usuarios_objetivo: agregar quien_usa (texto) — Usuario: quién usaría la solución",
+      "texto": "proyectos: agregar descripcion (texto_largo) — De qué trata",
       "origen": "dueño"
     },
     {
       "id": "D-054",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "usuarios_objetivo: agregar quien_paga (texto) — Cliente: quién paga",
+      "texto": "proyectos: agregar dolores_afirmaciones (texto_largo) — Paso 4: 3 dolores como afirmaciones comprobables",
       "origen": "dueño"
     },
     {
       "id": "D-055",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "usuarios_objetivo: agregar puedo_llegar (si_no) — Filtro 1: ¿puedo llegar a ellos?",
+      "texto": "proyectos: agregar meta_confirman (entero) — Paso 4: meta, cuántos deben confirmar el dolor (editable libre, D-020)",
       "origen": "dueño"
     },
     {
       "id": "D-056",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "usuarios_objetivo: agregar tienen_con_que_pagar (si_no) — Filtro 2: ¿tienen con qué pagar?",
+      "texto": "proyectos: agregar meta_entrevistas (entero) — Paso 4: de cuántos entrevistados",
       "origen": "dueño"
     },
     {
       "id": "D-057",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "usuarios_objetivo: agregar habilidades_sirven (si_no) — Filtro 3: ¿mis habilidades les sirven?",
+      "texto": "proyectos: agregar guion_entrevista (texto_largo) — Paso 4: guion de entrevista",
       "origen": "dueño"
     },
     {
       "id": "D-058",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "usuarios_objetivo: agregar elegido (si_no) — Uno o dos grupos elegidos",
+      "texto": "proyectos: agregar decision_validacion (lista) — Paso 4: decisión",
       "origen": "dueño"
     },
     {
       "id": "D-059",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "usuarios_objetivo: agregar por_que_elegido (texto) — Una frase de por qué lo elegí",
+      "texto": "proyectos: agregar accion_eliminar (texto_largo) — Paso 5 matriz 4 acciones: eliminar",
       "origen": "dueño"
     },
     {
       "id": "D-060",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "usuarios_objetivo: agregar persona_nombre (texto) — Mapa de empatía: nombre ficticio",
+      "texto": "proyectos: agregar accion_reducir (texto_largo) — Paso 5 matriz 4 acciones: reducir",
       "origen": "dueño"
     },
     {
       "id": "D-061",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "usuarios_objetivo: agregar persona_edad (entero) — Mapa de empatía: edad",
+      "texto": "proyectos: agregar accion_incrementar (texto_largo) — Paso 5 matriz 4 acciones: incrementar",
       "origen": "dueño"
     },
     {
       "id": "D-062",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "usuarios_objetivo: agregar persona_lugar (texto) — Mapa de empatía: lugar",
+      "texto": "proyectos: agregar accion_crear (texto_largo) — Paso 5 matriz 4 acciones: crear",
       "origen": "dueño"
     },
     {
       "id": "D-063",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "usuarios_objetivo: agregar persona_situacion (texto_largo) — A qué se dedica y su situación",
+      "texto": "proyectos: agregar amenazas_competencia (texto_largo) — Paso 5: tres amenazas",
       "origen": "dueño"
     },
     {
       "id": "D-064",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "usuarios_objetivo: agregar piensa_siente (texto_largo) — Qué piensa y siente",
+      "texto": "proyectos: agregar oportunidades_competencia (texto_largo) — Paso 5: tres oportunidades",
       "origen": "dueño"
     },
     {
       "id": "D-065",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "usuarios_objetivo: agregar ve_oye (texto_largo) — Qué ve y oye",
+      "texto": "Tabla proyectos aprobada (15 campos)",
       "origen": "dueño"
     },
     {
       "id": "D-066",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "usuarios_objetivo: agregar dice_hace (texto_largo) — Qué dice y hace",
+      "texto": "usuarios_objetivo: agregar proyecto_id (referencia) — Grupo del proyecto",
       "origen": "dueño"
     },
     {
       "id": "D-067",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "usuarios_objetivo: agregar le_frustra (texto_largo) — Qué le frustra",
+      "texto": "usuarios_objetivo: agregar grupo (texto) — Grupo que conozco de cerca",
       "origen": "dueño"
     },
     {
       "id": "D-068",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "usuarios_objetivo: agregar quiere_lograr (texto_largo) — Qué quiere lograr",
+      "texto": "usuarios_objetivo: agregar quien_usa (texto) — Usuario: quién usaría la solución",
       "origen": "dueño"
     },
     {
       "id": "D-069",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "usuarios_objetivo: agregar donde_encontrarlo (texto_largo) — Dónde lo encuentro",
+      "texto": "usuarios_objetivo: agregar quien_paga (texto) — Cliente: quién paga",
       "origen": "dueño"
     },
     {
       "id": "D-070",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "usuarios_objetivo: agregar suposiciones (texto_largo) — Partes del mapa que aún son suposiciones",
+      "texto": "usuarios_objetivo: agregar puedo_llegar (si_no) — Filtro 1: ¿puedo llegar a ellos?",
       "origen": "dueño"
     },
     {
       "id": "D-071",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "Tabla nueva dolores (dolor) — Paso 3 del libro: tabla de dolores",
+      "texto": "usuarios_objetivo: agregar tienen_con_que_pagar (si_no) — Filtro 2: ¿tienen con qué pagar?",
       "origen": "dueño"
     },
     {
       "id": "D-072",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "dolores: agregar proyecto_id (referencia) — Dolor del proyecto",
+      "texto": "usuarios_objetivo: agregar habilidades_sirven (si_no) — Filtro 3: ¿mis habilidades les sirven?",
       "origen": "dueño"
     },
     {
       "id": "D-073",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "dolores: agregar usuario_objetivo_id (referencia) — Grupo al que pertenece el dolor (D-019)",
+      "texto": "usuarios_objetivo: agregar elegido (si_no) — Uno o dos grupos elegidos",
       "origen": "dueño"
     },
     {
       "id": "D-074",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "dolores: agregar dolor (texto_largo) — En palabras del usuario",
+      "texto": "usuarios_objetivo: agregar por_que_elegido (texto) — Una frase de por qué lo elegí",
       "origen": "dueño"
     },
     {
       "id": "D-075",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "dolores: agregar consecuencia (texto) — Consecuencia concreta",
+      "texto": "usuarios_objetivo: agregar persona_nombre (texto) — Mapa de empatía: nombre ficticio",
       "origen": "dueño"
     },
     {
       "id": "D-076",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "dolores: agregar lo_que_ya_intento (texto) — Qué hace hoy para resolverlo",
+      "texto": "usuarios_objetivo: agregar persona_edad (entero) — Mapa de empatía: edad",
       "origen": "dueño"
     },
     {
       "id": "D-077",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "dolores: agregar cuanto_le_cuesta (texto) — Dinero, tiempo o tranquilidad (Anexo A)",
+      "texto": "usuarios_objetivo: agregar persona_lugar (texto) — Mapa de empatía: lugar",
       "origen": "dueño"
     },
     {
       "id": "D-078",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "dolores: agregar frecuencia (entero) — 1 a 5: cada cuánto pasa (CHECK 1-5)",
+      "texto": "usuarios_objetivo: agregar persona_situacion (texto_largo) — A qué se dedica y su situación",
       "origen": "dueño"
     },
     {
       "id": "D-079",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "dolores: agregar intensidad (entero) — 1 a 5: cuánto le cuesta cuando pasa (CHECK 1-5)",
+      "texto": "usuarios_objetivo: agregar piensa_siente (texto_largo) — Qué piensa y siente",
       "origen": "dueño"
     },
     {
       "id": "D-080",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "dolores: agregar puntos (entero) — CALCULADO en BD: frecuencia x intensidad (1-25); ≥16 se paga, <9 molestia",
+      "texto": "usuarios_objetivo: agregar ve_oye (texto_largo) — Qué ve y oye",
       "origen": "dueño"
     },
     {
       "id": "D-081",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "dolores: agregar para_validar (si_no) — Top 3 elegidos para el paso 4",
+      "texto": "usuarios_objetivo: agregar dice_hace (texto_largo) — Qué dice y hace",
       "origen": "dueño"
     },
     {
       "id": "D-082",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "Tabla nueva entrevistas (entrevista) — Paso 4 del libro: entrevistas de validación",
+      "texto": "usuarios_objetivo: agregar le_frustra (texto_largo) — Qué le frustra",
       "origen": "dueño"
     },
     {
       "id": "D-083",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "entrevistas: agregar proyecto_id (referencia) — Entrevista del proyecto",
+      "texto": "usuarios_objetivo: agregar quiere_lograr (texto_largo) — Qué quiere lograr",
       "origen": "dueño"
     },
     {
       "id": "D-084",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "entrevistas: agregar usuario_objetivo_id (referencia) — Grupo al que pertenece (D-019)",
+      "texto": "usuarios_objetivo: agregar donde_encontrarlo (texto_largo) — Dónde lo encuentro",
       "origen": "dueño"
     },
     {
       "id": "D-085",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "entrevistas: agregar fecha (fecha) — Fecha de la entrevista",
+      "texto": "usuarios_objetivo: agregar suposiciones (texto_largo) — Partes del mapa que aún son suposiciones",
       "origen": "dueño"
     },
     {
       "id": "D-086",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "entrevistas: agregar entrevistado (texto) — Quién o qué negocio",
+      "texto": "Tabla usuarios_objetivo aprobada (20 campos)",
       "origen": "dueño"
     },
     {
       "id": "D-087",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "entrevistas: agregar es_conocido (si_no) — Checklist: 10 entrevistas con no amigos",
+      "texto": "dolores: agregar proyecto_id (referencia) — Dolor del proyecto",
       "origen": "dueño"
     },
     {
       "id": "D-088",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "entrevistas: agregar ultima_vez (texto) — ¿Cuándo fue la última vez que te pasó?",
+      "texto": "dolores: agregar usuario_objetivo_id (referencia) — Grupo al que pertenece el dolor (D-019)",
       "origen": "dueño"
     },
     {
       "id": "D-089",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "entrevistas: agregar cuanto_le_costo (texto) — Dinero o tiempo",
+      "texto": "dolores: agregar dolor (texto_largo) — En palabras del usuario",
       "origen": "dueño"
     },
     {
       "id": "D-090",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "entrevistas: agregar ha_pagado (si_no) — ¿Ha pagado por resolverlo? señal fuerte",
+      "texto": "dolores: agregar consecuencia (texto) — Consecuencia concreta",
       "origen": "dueño"
     },
     {
       "id": "D-091",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "entrevistas: agregar que_ha_probado (texto_largo) — Qué hizo y qué no le gustó",
+      "texto": "dolores: agregar lo_que_ya_intento (texto) — Qué hace hoy para resolverlo",
       "origen": "dueño"
     },
     {
       "id": "D-092",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "entrevistas: agregar frase_textual (texto_largo) — Frases textuales",
+      "texto": "dolores: agregar cuanto_le_cuesta (texto) — Dinero, tiempo o tranquilidad (Anexo A)",
       "origen": "dueño"
     },
     {
       "id": "D-093",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "entrevistas: agregar sorpresa (texto_largo) — Algo que no estaba en la lista",
+      "texto": "dolores: agregar frecuencia (entero) — 1 a 5: cada cuánto pasa (CHECK 1-5)",
       "origen": "dueño"
     },
     {
       "id": "D-094",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "entrevistas: agregar recomienda_a (texto) — Siguiente entrevista referida",
+      "texto": "dolores: agregar intensidad (entero) — 1 a 5: cuánto le cuesta cuando pasa (CHECK 1-5)",
       "origen": "dueño"
     },
     {
       "id": "D-095",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "Tabla nueva entrevista_dolores (entrevista_dolor) — Paso 4: qué dolores confirmó cada entrevistado; base del conteo X de N",
+      "texto": "dolores: agregar puntos (entero) — CALCULADO en BD: frecuencia x intensidad (1-25); ≥16 se paga, <9 molestia",
       "origen": "dueño"
     },
     {
       "id": "D-096",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "entrevista_dolores: agregar entrevista_id (referencia) — Entrevista",
+      "texto": "dolores: agregar para_validar (si_no) — Top 3 elegidos para el paso 4",
       "origen": "dueño"
     },
     {
       "id": "D-097",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "entrevista_dolores: agregar dolor_id (referencia) — Dolor para validar",
+      "texto": "Tabla dolores aprobada (10 campos)",
       "origen": "dueño"
     },
     {
       "id": "D-098",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "entrevista_dolores: agregar confirmo (si_no) — ¿Le pasó? (conteo por dolor vs meta)",
+      "texto": "entrevistas: agregar proyecto_id (referencia) — Entrevista del proyecto",
       "origen": "dueño"
     },
     {
       "id": "D-099",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "Tabla nueva competidores (competidor) — Paso 5: fichas de competidores",
+      "texto": "entrevistas: agregar usuario_objetivo_id (referencia) — Grupo al que pertenece (D-019)",
       "origen": "dueño"
     },
     {
       "id": "D-100",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "competidores: agregar proyecto_id (referencia) — Competidor del proyecto",
+      "texto": "entrevistas: agregar fecha (fecha) — Fecha de la entrevista",
       "origen": "dueño"
     },
     {
       "id": "D-101",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "competidores: agregar nombre (texto) — Nombre del competidor o alternativa",
+      "texto": "entrevistas: agregar entrevistado (texto) — Quién o qué negocio",
       "origen": "dueño"
     },
     {
       "id": "D-102",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "competidores: agregar tipo (lista) — Libro: directa, indirecta, alternativa (no hacer nada)",
+      "texto": "entrevistas: agregar es_conocido (si_no) — Checklist: 10 entrevistas con no amigos",
       "origen": "dueño"
     },
     {
       "id": "D-103",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "competidores: agregar que_ofrece (texto_largo) — Qué ofrece",
+      "texto": "entrevistas: agregar ultima_vez (texto) — ¿Cuándo fue la última vez que te pasó?",
       "origen": "dueño"
     },
     {
       "id": "D-104",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "competidores: agregar precio (texto) — Cuánto cobra",
+      "texto": "entrevistas: agregar cuanto_le_costo (texto) — Dinero o tiempo",
       "origen": "dueño"
     },
     {
       "id": "D-105",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "competidores: agregar como_vende (texto) — Cómo llega a sus clientes",
+      "texto": "entrevistas: agregar ha_pagado (si_no) — ¿Ha pagado por resolverlo? señal fuerte",
       "origen": "dueño"
     },
     {
       "id": "D-106",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "competidores: agregar que_hace_bien (texto_largo) — Qué hace bien",
+      "texto": "entrevistas: agregar que_ha_probado (texto_largo) — Qué hizo y qué no le gustó",
       "origen": "dueño"
     },
     {
       "id": "D-107",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "competidores: agregar que_le_falta (texto_largo) — Qué le falta",
+      "texto": "entrevistas: agregar frase_textual (texto_largo) — Frases textuales",
       "origen": "dueño"
     },
     {
       "id": "D-108",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "competidores: agregar que_dicen_clientes (texto_largo) — Reseñas y quejas",
+      "texto": "entrevistas: agregar sorpresa (texto_largo) — Algo que no estaba en la lista",
       "origen": "dueño"
     },
     {
       "id": "D-109",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "competidores: agregar le_compre (si_no) — Cómprale a uno",
+      "texto": "entrevistas: agregar recomienda_a (texto) — Siguiente entrevista referida",
       "origen": "dueño"
     },
     {
       "id": "D-110",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "Tabla nueva criterios_comparacion (criterio_comparacion) — Paso 5: criterios de la tabla comparativa (salen de entrevistas)",
+      "texto": "Tabla entrevistas aprobada (12 campos)",
       "origen": "dueño"
     },
     {
       "id": "D-111",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "criterios_comparacion: agregar proyecto_id (referencia) — Criterio del proyecto",
+      "texto": "entrevista_dolores: agregar entrevista_id (referencia) — Entrevista",
       "origen": "dueño"
     },
     {
       "id": "D-112",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "criterios_comparacion: agregar criterio (texto) — Lo que le importa al usuario",
+      "texto": "entrevista_dolores: agregar dolor_id (referencia) — Dolor para validar",
       "origen": "dueño"
     },
     {
       "id": "D-113",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "criterios_comparacion: agregar mi_oferta (texto) — Tú: lo que pretendes ofrecer",
+      "texto": "entrevista_dolores: agregar confirmo (si_no) — ¿Le pasó? (conteo por dolor vs meta)",
       "origen": "dueño"
     },
     {
       "id": "D-114",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "Tabla nueva calificaciones_competencia (calificacion_competencia) — Paso 5: celda criterio x competidor",
+      "texto": "Tabla entrevista_dolores aprobada (3 campos)",
       "origen": "dueño"
     },
     {
       "id": "D-115",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "calificaciones_competencia: agregar criterio_id (referencia) — Criterio",
+      "texto": "competidores: agregar proyecto_id (referencia) — Competidor del proyecto",
       "origen": "dueño"
     },
     {
       "id": "D-116",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "calificaciones_competencia: agregar competidor_id (referencia) — Competidor",
+      "texto": "competidores: agregar nombre (texto) — Nombre del competidor o alternativa",
       "origen": "dueño"
     },
     {
       "id": "D-117",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "calificaciones_competencia: agregar calificacion (lista) — Libro: bien/regular/mal",
+      "texto": "competidores: agregar tipo (lista) — Libro: directa, indirecta, alternativa (no hacer nada)",
       "origen": "dueño"
     },
     {
       "id": "D-118",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "Tabla nueva pasos_metodo (paso_metodo) — Contenido del libro (catálogo del sistema, sin empresa): 12 pasos",
+      "texto": "competidores: agregar que_ofrece (texto_largo) — Qué ofrece",
       "origen": "dueño"
     },
     {
       "id": "D-119",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "pasos_metodo: agregar numero (entero) — 1 a 12",
+      "texto": "competidores: agregar precio (texto) — Cuánto cobra",
       "origen": "dueño"
     },
     {
       "id": "D-120",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "pasos_metodo: agregar etapa (lista) — Etapa del libro",
+      "texto": "competidores: agregar como_vende (texto) — Cómo llega a sus clientes",
       "origen": "dueño"
     },
     {
       "id": "D-121",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "pasos_metodo: agregar titulo (texto) — Título del paso",
+      "texto": "competidores: agregar que_hace_bien (texto_largo) — Qué hace bien",
       "origen": "dueño"
     },
     {
       "id": "D-122",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "pasos_metodo: agregar pregunta (texto) — La pregunta del paso",
+      "texto": "competidores: agregar que_le_falta (texto_largo) — Qué le falta",
       "origen": "dueño"
     },
     {
       "id": "D-123",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "pasos_metodo: agregar idea_clave (texto_largo) — La idea clave",
+      "texto": "competidores: agregar que_dicen_clientes (texto_largo) — Reseñas y quejas",
       "origen": "dueño"
     },
     {
       "id": "D-124",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "Tabla nueva ejemplos_paso (ejemplo_paso) — Ejemplos del libro por plantilla (D-012)",
+      "texto": "competidores: agregar le_compre (si_no) — Cómprale a uno",
       "origen": "dueño"
     },
     {
       "id": "D-125",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "ejemplos_paso: agregar paso_id (referencia) — Paso",
+      "texto": "Tabla competidores aprobada (10 campos)",
       "origen": "dueño"
     },
     {
       "id": "D-126",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "ejemplos_paso: agregar caso (texto) — Carlos, Fernanda, Lucía, doña Rosa",
+      "texto": "criterios_comparacion: agregar proyecto_id (referencia) — Criterio del proyecto",
       "origen": "dueño"
     },
     {
       "id": "D-127",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "ejemplos_paso: agregar texto (texto_largo) — Texto del ejemplo",
+      "texto": "criterios_comparacion: agregar criterio (texto) — Lo que le importa al usuario",
       "origen": "dueño"
     },
     {
       "id": "D-128",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "ejemplos_paso: agregar orden (entero) — Orden",
+      "texto": "criterios_comparacion: agregar mi_oferta (texto) — Tú: lo que pretendes ofrecer",
       "origen": "dueño"
     },
     {
       "id": "D-129",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "Tabla nueva checklist_items (checklist_item) — Sabes que terminaste cuando… (catálogo del sistema)",
+      "texto": "Tabla criterios_comparacion aprobada (3 campos)",
       "origen": "dueño"
     },
     {
       "id": "D-130",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "checklist_items: agregar paso_id (referencia) — Paso",
+      "texto": "calificaciones_competencia: agregar criterio_id (referencia) — Criterio",
       "origen": "dueño"
     },
     {
       "id": "D-131",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "checklist_items: agregar texto (texto) — Renglón del checklist",
+      "texto": "calificaciones_competencia: agregar competidor_id (referencia) — Competidor",
       "origen": "dueño"
     },
     {
       "id": "D-132",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "checklist_items: agregar orden (entero) — Orden",
+      "texto": "calificaciones_competencia: agregar calificacion (lista) — Libro: bien/regular/mal",
       "origen": "dueño"
     },
     {
       "id": "D-133",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "Tabla nueva avance_pasos (avance_paso) — Avance del alumno por paso (D-007); paso 1 sin proyecto (D-018)",
+      "texto": "Tabla calificaciones_competencia aprobada (3 campos)",
       "origen": "dueño"
     },
     {
       "id": "D-134",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "avance_pasos: agregar usuario_id (referencia) — Alumno",
+      "texto": "pasos_metodo: agregar numero (entero) — 1 a 12",
       "origen": "dueño"
     },
     {
       "id": "D-135",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "avance_pasos: agregar proyecto_id (referencia) — Vacío en paso 1 (D-018)",
+      "texto": "pasos_metodo: agregar etapa (lista) — Etapa del libro",
       "origen": "dueño"
     },
     {
       "id": "D-136",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "avance_pasos: agregar paso_id (referencia) — Paso",
+      "texto": "pasos_metodo: agregar titulo (texto) — Título del paso",
       "origen": "dueño"
     },
     {
       "id": "D-137",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "avance_pasos: agregar estado (lista) — Estado del paso (no bloquea, D-007)",
+      "texto": "pasos_metodo: agregar pregunta (texto) — La pregunta del paso",
       "origen": "dueño"
     },
     {
       "id": "D-138",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "avance_pasos: agregar terminado_at (fecha_hora) — Cuándo lo terminó",
+      "texto": "pasos_metodo: agregar idea_clave (texto_largo) — La idea clave",
       "origen": "dueño"
     },
     {
       "id": "D-139",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "Tabla nueva avance_checklist (avance_checklist) — Casillas marcadas del checklist",
+      "texto": "Tabla pasos_metodo aprobada (5 campos)",
       "origen": "dueño"
     },
     {
       "id": "D-140",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "avance_checklist: agregar avance_paso_id (referencia) — Avance del paso",
+      "texto": "ejemplos_paso: agregar paso_id (referencia) — Paso",
       "origen": "dueño"
     },
     {
       "id": "D-141",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "avance_checklist: agregar checklist_item_id (referencia) — Renglón",
+      "texto": "ejemplos_paso: agregar caso (texto) — Carlos, Fernanda, Lucía, doña Rosa",
       "origen": "dueño"
     },
     {
       "id": "D-142",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "avance_checklist: agregar marcado (si_no) — Marcado",
+      "texto": "ejemplos_paso: agregar texto (texto_largo) — Texto del ejemplo",
       "origen": "dueño"
     },
     {
       "id": "D-143",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "Tabla usuarios aprobada (3 campos)",
+      "texto": "ejemplos_paso: agregar orden (entero) — Orden",
       "origen": "dueño"
     },
     {
       "id": "D-144",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "Tabla perfiles_emprendedor aprobada (14 campos)",
+      "texto": "Tabla ejemplos_paso aprobada (4 campos)",
       "origen": "dueño"
     },
     {
       "id": "D-145",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "Tabla ideas aprobada (7 campos)",
+      "texto": "checklist_items: agregar paso_id (referencia) — Paso",
       "origen": "dueño"
     },
     {
       "id": "D-146",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "Tabla proyectos aprobada (15 campos)",
+      "texto": "checklist_items: agregar texto (texto) — Renglón del checklist",
       "origen": "dueño"
     },
     {
       "id": "D-147",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "Tabla usuarios_objetivo aprobada (20 campos)",
+      "texto": "checklist_items: agregar orden (entero) — Orden",
       "origen": "dueño"
     },
     {
       "id": "D-148",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "Tabla dolores aprobada (10 campos)",
+      "texto": "Tabla checklist_items aprobada (3 campos)",
       "origen": "dueño"
     },
     {
       "id": "D-149",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "Tabla entrevistas aprobada (12 campos)",
+      "texto": "avance_pasos: agregar usuario_id (referencia) — Alumno",
       "origen": "dueño"
     },
     {
       "id": "D-150",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "Tabla entrevista_dolores aprobada (3 campos)",
+      "texto": "avance_pasos: agregar proyecto_id (referencia) — Vacío en paso 1 (D-018)",
       "origen": "dueño"
     },
     {
       "id": "D-151",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "Tabla competidores aprobada (10 campos)",
+      "texto": "avance_pasos: agregar paso_id (referencia) — Paso",
       "origen": "dueño"
     },
     {
       "id": "D-152",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "Tabla criterios_comparacion aprobada (3 campos)",
+      "texto": "avance_pasos: agregar estado (lista) — Estado del paso (no bloquea, D-007)",
       "origen": "dueño"
     },
     {
       "id": "D-153",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "Tabla calificaciones_competencia aprobada (3 campos)",
+      "texto": "avance_pasos: agregar terminado_at (fecha_hora) — Cuándo lo terminó",
       "origen": "dueño"
     },
     {
       "id": "D-154",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "Tabla pasos_metodo aprobada (5 campos)",
+      "texto": "Tabla avance_pasos aprobada (5 campos)",
       "origen": "dueño"
     },
     {
       "id": "D-155",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "Tabla ejemplos_paso aprobada (4 campos)",
+      "texto": "avance_checklist: agregar avance_paso_id (referencia) — Avance del paso",
       "origen": "dueño"
     },
     {
       "id": "D-156",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "Tabla checklist_items aprobada (3 campos)",
+      "texto": "avance_checklist: agregar checklist_item_id (referencia) — Renglón",
       "origen": "dueño"
     },
     {
       "id": "D-157",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "Tabla avance_pasos aprobada (5 campos)",
+      "texto": "avance_checklist: agregar marcado (si_no) — Marcado",
       "origen": "dueño"
     },
     {
@@ -2371,112 +2371,7 @@
       "id": "D-159",
       "fecha": "2026-12-05",
       "modulo": "cuaderno_ce",
-      "texto": "Plantilla «usuario» guardada en la biblioteca (3 campos)",
-      "origen": "dueño"
-    },
-    {
-      "id": "D-160",
-      "fecha": "2026-12-05",
-      "modulo": "cuaderno_ce",
-      "texto": "Plantilla «emprendedor» guardada en la biblioteca (14 campos)",
-      "origen": "dueño"
-    },
-    {
-      "id": "D-161",
-      "fecha": "2026-12-05",
-      "modulo": "cuaderno_ce",
-      "texto": "Plantilla «idea» guardada en la biblioteca (7 campos)",
-      "origen": "dueño"
-    },
-    {
-      "id": "D-162",
-      "fecha": "2026-12-05",
-      "modulo": "cuaderno_ce",
-      "texto": "Plantilla «proyecto» guardada en la biblioteca (15 campos)",
-      "origen": "dueño"
-    },
-    {
-      "id": "D-163",
-      "fecha": "2026-12-05",
-      "modulo": "cuaderno_ce",
-      "texto": "Plantilla «usuario_objetivo» guardada en la biblioteca (20 campos)",
-      "origen": "dueño"
-    },
-    {
-      "id": "D-164",
-      "fecha": "2026-12-05",
-      "modulo": "cuaderno_ce",
-      "texto": "Plantilla «dolor» guardada en la biblioteca (10 campos)",
-      "origen": "dueño"
-    },
-    {
-      "id": "D-165",
-      "fecha": "2026-12-05",
-      "modulo": "cuaderno_ce",
-      "texto": "Plantilla «entrevista» guardada en la biblioteca (12 campos)",
-      "origen": "dueño"
-    },
-    {
-      "id": "D-166",
-      "fecha": "2026-12-05",
-      "modulo": "cuaderno_ce",
-      "texto": "Plantilla «entrevista_dolor» guardada en la biblioteca (3 campos)",
-      "origen": "dueño"
-    },
-    {
-      "id": "D-167",
-      "fecha": "2026-12-05",
-      "modulo": "cuaderno_ce",
-      "texto": "Plantilla «competidor» guardada en la biblioteca (10 campos)",
-      "origen": "dueño"
-    },
-    {
-      "id": "D-168",
-      "fecha": "2026-12-05",
-      "modulo": "cuaderno_ce",
-      "texto": "Plantilla «criterio_comparacion» guardada en la biblioteca (3 campos)",
-      "origen": "dueño"
-    },
-    {
-      "id": "D-169",
-      "fecha": "2026-12-05",
-      "modulo": "cuaderno_ce",
-      "texto": "Plantilla «calificacion_competencia» guardada en la biblioteca (3 campos)",
-      "origen": "dueño"
-    },
-    {
-      "id": "D-170",
-      "fecha": "2026-12-05",
-      "modulo": "cuaderno_ce",
-      "texto": "Plantilla «paso_metodo» guardada en la biblioteca (5 campos)",
-      "origen": "dueño"
-    },
-    {
-      "id": "D-171",
-      "fecha": "2026-12-05",
-      "modulo": "cuaderno_ce",
-      "texto": "Plantilla «ejemplo_paso» guardada en la biblioteca (4 campos)",
-      "origen": "dueño"
-    },
-    {
-      "id": "D-172",
-      "fecha": "2026-12-05",
-      "modulo": "cuaderno_ce",
-      "texto": "Plantilla «checklist_item» guardada en la biblioteca (3 campos)",
-      "origen": "dueño"
-    },
-    {
-      "id": "D-173",
-      "fecha": "2026-12-05",
-      "modulo": "cuaderno_ce",
-      "texto": "Plantilla «avance_paso» guardada en la biblioteca (5 campos)",
-      "origen": "dueño"
-    },
-    {
-      "id": "D-174",
-      "fecha": "2026-12-05",
-      "modulo": "cuaderno_ce",
-      "texto": "Plantilla «avance_checklist» guardada en la biblioteca (3 campos)",
+      "texto": "Módulo cuaderno_ce cerrado: perfiles_emprendedor, usuarios, ideas, proyectos, usuarios_objetivo, dolores, entrevistas, entrevista_dolores, competidores, criterios_comparacion, calificaciones_competencia, pasos_metodo, ejemplos_paso, checklist_items, avance_pasos, avance_checklist",
       "origen": "dueño"
     }
   ],
@@ -2484,10 +2379,10 @@
   "sql_emitido": [],
   "migraciones": [],
   "contadores": {
-    "decision": 174,
+    "decision": 159,
     "pendiente": 0,
     "regla": 0,
-    "historial": 186
+    "historial": 171
   },
   "historial": [
     {
@@ -2505,7 +2400,7 @@
       "comando": "condicion",
       "args": {
         "clave": "multiempresa",
-        "valor": "si"
+        "valor": "no"
       }
     },
     {
@@ -2677,11 +2572,176 @@
         "tabla": "perfiles_emprendedor",
         "entidad": "emprendedor",
         "modulo": "cuaderno_ce",
-        "por_que": "Paso 1 del libro: quién es el emprendedor; uno por alumno y compartido por sus proyectos (D-018)"
+        "por_que": "reconstrucción multiempresa=no (D-031)"
       }
     },
     {
       "n": 20,
+      "fecha": "2026-12-05",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "usuarios",
+        "entidad": "usuario",
+        "modulo": "cuaderno_ce",
+        "por_que": "reconstrucción multiempresa=no (D-031)"
+      }
+    },
+    {
+      "n": 21,
+      "fecha": "2026-12-05",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "ideas",
+        "entidad": "idea",
+        "modulo": "cuaderno_ce",
+        "por_que": "reconstrucción multiempresa=no (D-031)"
+      }
+    },
+    {
+      "n": 22,
+      "fecha": "2026-12-05",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "proyectos",
+        "entidad": "proyecto",
+        "modulo": "cuaderno_ce",
+        "por_que": "reconstrucción multiempresa=no (D-031)"
+      }
+    },
+    {
+      "n": 23,
+      "fecha": "2026-12-05",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "usuarios_objetivo",
+        "entidad": "usuario_objetivo",
+        "modulo": "cuaderno_ce",
+        "por_que": "reconstrucción multiempresa=no (D-031)"
+      }
+    },
+    {
+      "n": 24,
+      "fecha": "2026-12-05",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "dolores",
+        "entidad": "dolor",
+        "modulo": "cuaderno_ce",
+        "por_que": "reconstrucción multiempresa=no (D-031)"
+      }
+    },
+    {
+      "n": 25,
+      "fecha": "2026-12-05",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "entrevistas",
+        "entidad": "entrevista",
+        "modulo": "cuaderno_ce",
+        "por_que": "reconstrucción multiempresa=no (D-031)"
+      }
+    },
+    {
+      "n": 26,
+      "fecha": "2026-12-05",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "entrevista_dolores",
+        "entidad": "entrevista_dolor",
+        "modulo": "cuaderno_ce",
+        "por_que": "reconstrucción multiempresa=no (D-031)"
+      }
+    },
+    {
+      "n": 27,
+      "fecha": "2026-12-05",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "competidores",
+        "entidad": "competidor",
+        "modulo": "cuaderno_ce",
+        "por_que": "reconstrucción multiempresa=no (D-031)"
+      }
+    },
+    {
+      "n": 28,
+      "fecha": "2026-12-05",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "criterios_comparacion",
+        "entidad": "criterio_comparacion",
+        "modulo": "cuaderno_ce",
+        "por_que": "reconstrucción multiempresa=no (D-031)"
+      }
+    },
+    {
+      "n": 29,
+      "fecha": "2026-12-05",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "calificaciones_competencia",
+        "entidad": "calificacion_competencia",
+        "modulo": "cuaderno_ce",
+        "por_que": "reconstrucción multiempresa=no (D-031)"
+      }
+    },
+    {
+      "n": 30,
+      "fecha": "2026-12-05",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "pasos_metodo",
+        "entidad": "paso_metodo",
+        "modulo": "cuaderno_ce",
+        "por_que": "reconstrucción multiempresa=no (D-031)"
+      }
+    },
+    {
+      "n": 31,
+      "fecha": "2026-12-05",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "ejemplos_paso",
+        "entidad": "ejemplo_paso",
+        "modulo": "cuaderno_ce",
+        "por_que": "reconstrucción multiempresa=no (D-031)"
+      }
+    },
+    {
+      "n": 32,
+      "fecha": "2026-12-05",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "checklist_items",
+        "entidad": "checklist_item",
+        "modulo": "cuaderno_ce",
+        "por_que": "reconstrucción multiempresa=no (D-031)"
+      }
+    },
+    {
+      "n": 33,
+      "fecha": "2026-12-05",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "avance_pasos",
+        "entidad": "avance_paso",
+        "modulo": "cuaderno_ce",
+        "por_que": "reconstrucción multiempresa=no (D-031)"
+      }
+    },
+    {
+      "n": 34,
+      "fecha": "2026-12-05",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "avance_checklist",
+        "entidad": "avance_checklist",
+        "modulo": "cuaderno_ce",
+        "por_que": "reconstrucción multiempresa=no (D-031)"
+      }
+    },
+    {
+      "n": 35,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -2696,7 +2756,7 @@
       }
     },
     {
-      "n": 21,
+      "n": 36,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -2711,7 +2771,7 @@
       }
     },
     {
-      "n": 22,
+      "n": 37,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -2726,7 +2786,7 @@
       }
     },
     {
-      "n": 23,
+      "n": 38,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -2741,7 +2801,7 @@
       }
     },
     {
-      "n": 24,
+      "n": 39,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -2756,7 +2816,7 @@
       }
     },
     {
-      "n": 25,
+      "n": 40,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -2771,7 +2831,7 @@
       }
     },
     {
-      "n": 26,
+      "n": 41,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -2786,7 +2846,7 @@
       }
     },
     {
-      "n": 27,
+      "n": 42,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -2801,7 +2861,7 @@
       }
     },
     {
-      "n": 28,
+      "n": 43,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -2816,7 +2876,7 @@
       }
     },
     {
-      "n": 29,
+      "n": 44,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -2831,7 +2891,7 @@
       }
     },
     {
-      "n": 30,
+      "n": 45,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -2846,7 +2906,7 @@
       }
     },
     {
-      "n": 31,
+      "n": 46,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -2861,7 +2921,7 @@
       }
     },
     {
-      "n": 32,
+      "n": 47,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -2876,63 +2936,7 @@
       }
     },
     {
-      "n": 33,
-      "fecha": "2026-12-05",
-      "comando": "tabla-nueva",
-      "args": {
-        "tabla": "usuarios",
-        "entidad": "usuario",
-        "modulo": "cuaderno_ce",
-        "por_que": "Base fija D-006 (perfil ligado a Supabase Auth; id = auth.users.id); mínima en R1 por D-015"
-      }
-    },
-    {
-      "n": 34,
-      "fecha": "2026-12-05",
-      "comando": "agregar",
-      "args": {
-        "tabla": "usuarios",
-        "campo": "nombre",
-        "tipo": "texto",
-        "obligatorio": true,
-        "por_que": "Base fija CR: nombre del usuario",
-        "ref": null,
-        "de": null,
-        "valores": null
-      }
-    },
-    {
-      "n": 35,
-      "fecha": "2026-12-05",
-      "comando": "agregar",
-      "args": {
-        "tabla": "usuarios",
-        "campo": "telefono",
-        "tipo": "texto",
-        "obligatorio": false,
-        "por_que": "Base fija CR: teléfono",
-        "ref": null,
-        "de": null,
-        "valores": null
-      }
-    },
-    {
-      "n": 36,
-      "fecha": "2026-12-05",
-      "comando": "agregar",
-      "args": {
-        "tabla": "usuarios",
-        "campo": "foto",
-        "tipo": "archivo",
-        "obligatorio": false,
-        "por_que": "Base fija CR: foto (Storage)",
-        "ref": null,
-        "de": null,
-        "valores": null
-      }
-    },
-    {
-      "n": 37,
+      "n": 48,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -2947,18 +2951,68 @@
       }
     },
     {
-      "n": 38,
+      "n": 49,
       "fecha": "2026-12-05",
-      "comando": "tabla-nueva",
+      "comando": "aprobar",
       "args": {
-        "tabla": "ideas",
-        "entidad": "idea",
-        "modulo": "cuaderno_ce",
-        "por_que": "Paso 1 del libro: prueba de los Tres Sí; ideas del alumno, sin límite (P-025)"
+        "tabla": "perfiles_emprendedor"
       }
     },
     {
-      "n": 39,
+      "n": 50,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "usuarios",
+        "campo": "nombre",
+        "tipo": "texto",
+        "obligatorio": true,
+        "por_que": "Base fija CR: nombre del usuario",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 51,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "usuarios",
+        "campo": "telefono",
+        "tipo": "texto",
+        "obligatorio": false,
+        "por_que": "Base fija CR: teléfono",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 52,
+      "fecha": "2026-12-05",
+      "comando": "agregar",
+      "args": {
+        "tabla": "usuarios",
+        "campo": "foto",
+        "tipo": "archivo",
+        "obligatorio": false,
+        "por_que": "Base fija CR: foto (Storage)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 53,
+      "fecha": "2026-12-05",
+      "comando": "aprobar",
+      "args": {
+        "tabla": "usuarios"
+      }
+    },
+    {
+      "n": 54,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -2973,7 +3027,7 @@
       }
     },
     {
-      "n": 40,
+      "n": 55,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -2988,7 +3042,7 @@
       }
     },
     {
-      "n": 41,
+      "n": 56,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3003,7 +3057,7 @@
       }
     },
     {
-      "n": 42,
+      "n": 57,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3018,7 +3072,7 @@
       }
     },
     {
-      "n": 43,
+      "n": 58,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3033,7 +3087,7 @@
       }
     },
     {
-      "n": 44,
+      "n": 59,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3048,7 +3102,7 @@
       }
     },
     {
-      "n": 45,
+      "n": 60,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3063,18 +3117,15 @@
       }
     },
     {
-      "n": 46,
+      "n": 61,
       "fecha": "2026-12-05",
-      "comando": "tabla-nueva",
+      "comando": "aprobar",
       "args": {
-        "tabla": "proyectos",
-        "entidad": "proyecto",
-        "modulo": "cuaderno_ce",
-        "por_que": "Cuaderno de una idea; pasos 2–12 cuelgan de aquí (D-008, D-018)"
+        "tabla": "ideas"
       }
     },
     {
-      "n": 47,
+      "n": 62,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3089,7 +3140,7 @@
       }
     },
     {
-      "n": 48,
+      "n": 63,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3104,7 +3155,7 @@
       }
     },
     {
-      "n": 49,
+      "n": 64,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3119,7 +3170,7 @@
       }
     },
     {
-      "n": 50,
+      "n": 65,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3134,7 +3185,7 @@
       }
     },
     {
-      "n": 51,
+      "n": 66,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3149,7 +3200,7 @@
       }
     },
     {
-      "n": 52,
+      "n": 67,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3164,7 +3215,7 @@
       }
     },
     {
-      "n": 53,
+      "n": 68,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3179,7 +3230,7 @@
       }
     },
     {
-      "n": 54,
+      "n": 69,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3194,7 +3245,7 @@
       }
     },
     {
-      "n": 55,
+      "n": 70,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3209,7 +3260,7 @@
       }
     },
     {
-      "n": 56,
+      "n": 71,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3224,7 +3275,7 @@
       }
     },
     {
-      "n": 57,
+      "n": 72,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3239,7 +3290,7 @@
       }
     },
     {
-      "n": 58,
+      "n": 73,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3254,7 +3305,7 @@
       }
     },
     {
-      "n": 59,
+      "n": 74,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3269,7 +3320,7 @@
       }
     },
     {
-      "n": 60,
+      "n": 75,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3284,7 +3335,7 @@
       }
     },
     {
-      "n": 61,
+      "n": 76,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3299,18 +3350,15 @@
       }
     },
     {
-      "n": 62,
+      "n": 77,
       "fecha": "2026-12-05",
-      "comando": "tabla-nueva",
+      "comando": "aprobar",
       "args": {
-        "tabla": "usuarios_objetivo",
-        "entidad": "usuario_objetivo",
-        "modulo": "cuaderno_ce",
-        "por_que": "Paso 2 del libro: grupos, filtros y mapa de empatía (D-019)"
+        "tabla": "proyectos"
       }
     },
     {
-      "n": 63,
+      "n": 78,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3325,7 +3373,7 @@
       }
     },
     {
-      "n": 64,
+      "n": 79,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3340,7 +3388,7 @@
       }
     },
     {
-      "n": 65,
+      "n": 80,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3355,7 +3403,7 @@
       }
     },
     {
-      "n": 66,
+      "n": 81,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3370,7 +3418,7 @@
       }
     },
     {
-      "n": 67,
+      "n": 82,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3385,7 +3433,7 @@
       }
     },
     {
-      "n": 68,
+      "n": 83,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3400,7 +3448,7 @@
       }
     },
     {
-      "n": 69,
+      "n": 84,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3415,7 +3463,7 @@
       }
     },
     {
-      "n": 70,
+      "n": 85,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3430,7 +3478,7 @@
       }
     },
     {
-      "n": 71,
+      "n": 86,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3445,7 +3493,7 @@
       }
     },
     {
-      "n": 72,
+      "n": 87,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3460,7 +3508,7 @@
       }
     },
     {
-      "n": 73,
+      "n": 88,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3475,7 +3523,7 @@
       }
     },
     {
-      "n": 74,
+      "n": 89,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3490,7 +3538,7 @@
       }
     },
     {
-      "n": 75,
+      "n": 90,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3505,7 +3553,7 @@
       }
     },
     {
-      "n": 76,
+      "n": 91,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3520,7 +3568,7 @@
       }
     },
     {
-      "n": 77,
+      "n": 92,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3535,7 +3583,7 @@
       }
     },
     {
-      "n": 78,
+      "n": 93,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3550,7 +3598,7 @@
       }
     },
     {
-      "n": 79,
+      "n": 94,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3565,7 +3613,7 @@
       }
     },
     {
-      "n": 80,
+      "n": 95,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3580,7 +3628,7 @@
       }
     },
     {
-      "n": 81,
+      "n": 96,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3595,7 +3643,7 @@
       }
     },
     {
-      "n": 82,
+      "n": 97,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3610,18 +3658,15 @@
       }
     },
     {
-      "n": 83,
+      "n": 98,
       "fecha": "2026-12-05",
-      "comando": "tabla-nueva",
+      "comando": "aprobar",
       "args": {
-        "tabla": "dolores",
-        "entidad": "dolor",
-        "modulo": "cuaderno_ce",
-        "por_que": "Paso 3 del libro: tabla de dolores"
+        "tabla": "usuarios_objetivo"
       }
     },
     {
-      "n": 84,
+      "n": 99,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3636,7 +3681,7 @@
       }
     },
     {
-      "n": 85,
+      "n": 100,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3651,7 +3696,7 @@
       }
     },
     {
-      "n": 86,
+      "n": 101,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3666,7 +3711,7 @@
       }
     },
     {
-      "n": 87,
+      "n": 102,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3681,7 +3726,7 @@
       }
     },
     {
-      "n": 88,
+      "n": 103,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3696,7 +3741,7 @@
       }
     },
     {
-      "n": 89,
+      "n": 104,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3711,7 +3756,7 @@
       }
     },
     {
-      "n": 90,
+      "n": 105,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3726,7 +3771,7 @@
       }
     },
     {
-      "n": 91,
+      "n": 106,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3741,7 +3786,7 @@
       }
     },
     {
-      "n": 92,
+      "n": 107,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3756,7 +3801,7 @@
       }
     },
     {
-      "n": 93,
+      "n": 108,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3771,18 +3816,15 @@
       }
     },
     {
-      "n": 94,
+      "n": 109,
       "fecha": "2026-12-05",
-      "comando": "tabla-nueva",
+      "comando": "aprobar",
       "args": {
-        "tabla": "entrevistas",
-        "entidad": "entrevista",
-        "modulo": "cuaderno_ce",
-        "por_que": "Paso 4 del libro: entrevistas de validación"
+        "tabla": "dolores"
       }
     },
     {
-      "n": 95,
+      "n": 110,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3797,7 +3839,7 @@
       }
     },
     {
-      "n": 96,
+      "n": 111,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3812,7 +3854,7 @@
       }
     },
     {
-      "n": 97,
+      "n": 112,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3827,7 +3869,7 @@
       }
     },
     {
-      "n": 98,
+      "n": 113,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3842,7 +3884,7 @@
       }
     },
     {
-      "n": 99,
+      "n": 114,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3857,7 +3899,7 @@
       }
     },
     {
-      "n": 100,
+      "n": 115,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3872,7 +3914,7 @@
       }
     },
     {
-      "n": 101,
+      "n": 116,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3887,7 +3929,7 @@
       }
     },
     {
-      "n": 102,
+      "n": 117,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3902,7 +3944,7 @@
       }
     },
     {
-      "n": 103,
+      "n": 118,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3917,7 +3959,7 @@
       }
     },
     {
-      "n": 104,
+      "n": 119,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3932,7 +3974,7 @@
       }
     },
     {
-      "n": 105,
+      "n": 120,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3947,7 +3989,7 @@
       }
     },
     {
-      "n": 106,
+      "n": 121,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3962,18 +4004,15 @@
       }
     },
     {
-      "n": 107,
+      "n": 122,
       "fecha": "2026-12-05",
-      "comando": "tabla-nueva",
+      "comando": "aprobar",
       "args": {
-        "tabla": "entrevista_dolores",
-        "entidad": "entrevista_dolor",
-        "modulo": "cuaderno_ce",
-        "por_que": "Paso 4: qué dolores confirmó cada entrevistado; base del conteo X de N"
+        "tabla": "entrevistas"
       }
     },
     {
-      "n": 108,
+      "n": 123,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -3988,7 +4027,7 @@
       }
     },
     {
-      "n": 109,
+      "n": 124,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4003,7 +4042,7 @@
       }
     },
     {
-      "n": 110,
+      "n": 125,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4018,18 +4057,15 @@
       }
     },
     {
-      "n": 111,
+      "n": 126,
       "fecha": "2026-12-05",
-      "comando": "tabla-nueva",
+      "comando": "aprobar",
       "args": {
-        "tabla": "competidores",
-        "entidad": "competidor",
-        "modulo": "cuaderno_ce",
-        "por_que": "Paso 5: fichas de competidores"
+        "tabla": "entrevista_dolores"
       }
     },
     {
-      "n": 112,
+      "n": 127,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4044,7 +4080,7 @@
       }
     },
     {
-      "n": 113,
+      "n": 128,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4059,7 +4095,7 @@
       }
     },
     {
-      "n": 114,
+      "n": 129,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4074,7 +4110,7 @@
       }
     },
     {
-      "n": 115,
+      "n": 130,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4089,7 +4125,7 @@
       }
     },
     {
-      "n": 116,
+      "n": 131,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4104,7 +4140,7 @@
       }
     },
     {
-      "n": 117,
+      "n": 132,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4119,7 +4155,7 @@
       }
     },
     {
-      "n": 118,
+      "n": 133,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4134,7 +4170,7 @@
       }
     },
     {
-      "n": 119,
+      "n": 134,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4149,7 +4185,7 @@
       }
     },
     {
-      "n": 120,
+      "n": 135,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4164,7 +4200,7 @@
       }
     },
     {
-      "n": 121,
+      "n": 136,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4179,18 +4215,15 @@
       }
     },
     {
-      "n": 122,
+      "n": 137,
       "fecha": "2026-12-05",
-      "comando": "tabla-nueva",
+      "comando": "aprobar",
       "args": {
-        "tabla": "criterios_comparacion",
-        "entidad": "criterio_comparacion",
-        "modulo": "cuaderno_ce",
-        "por_que": "Paso 5: criterios de la tabla comparativa (salen de entrevistas)"
+        "tabla": "competidores"
       }
     },
     {
-      "n": 123,
+      "n": 138,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4205,7 +4238,7 @@
       }
     },
     {
-      "n": 124,
+      "n": 139,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4220,7 +4253,7 @@
       }
     },
     {
-      "n": 125,
+      "n": 140,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4235,18 +4268,15 @@
       }
     },
     {
-      "n": 126,
+      "n": 141,
       "fecha": "2026-12-05",
-      "comando": "tabla-nueva",
+      "comando": "aprobar",
       "args": {
-        "tabla": "calificaciones_competencia",
-        "entidad": "calificacion_competencia",
-        "modulo": "cuaderno_ce",
-        "por_que": "Paso 5: celda criterio x competidor"
+        "tabla": "criterios_comparacion"
       }
     },
     {
-      "n": 127,
+      "n": 142,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4261,7 +4291,7 @@
       }
     },
     {
-      "n": 128,
+      "n": 143,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4276,7 +4306,7 @@
       }
     },
     {
-      "n": 129,
+      "n": 144,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4291,18 +4321,15 @@
       }
     },
     {
-      "n": 130,
+      "n": 145,
       "fecha": "2026-12-05",
-      "comando": "tabla-nueva",
+      "comando": "aprobar",
       "args": {
-        "tabla": "pasos_metodo",
-        "entidad": "paso_metodo",
-        "modulo": "cuaderno_ce",
-        "por_que": "Contenido del libro (catálogo del sistema, sin empresa): 12 pasos"
+        "tabla": "calificaciones_competencia"
       }
     },
     {
-      "n": 131,
+      "n": 146,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4317,7 +4344,7 @@
       }
     },
     {
-      "n": 132,
+      "n": 147,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4332,7 +4359,7 @@
       }
     },
     {
-      "n": 133,
+      "n": 148,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4347,7 +4374,7 @@
       }
     },
     {
-      "n": 134,
+      "n": 149,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4362,7 +4389,7 @@
       }
     },
     {
-      "n": 135,
+      "n": 150,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4377,18 +4404,15 @@
       }
     },
     {
-      "n": 136,
+      "n": 151,
       "fecha": "2026-12-05",
-      "comando": "tabla-nueva",
+      "comando": "aprobar",
       "args": {
-        "tabla": "ejemplos_paso",
-        "entidad": "ejemplo_paso",
-        "modulo": "cuaderno_ce",
-        "por_que": "Ejemplos del libro por plantilla (D-012)"
+        "tabla": "pasos_metodo"
       }
     },
     {
-      "n": 137,
+      "n": 152,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4403,7 +4427,7 @@
       }
     },
     {
-      "n": 138,
+      "n": 153,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4418,7 +4442,7 @@
       }
     },
     {
-      "n": 139,
+      "n": 154,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4433,7 +4457,7 @@
       }
     },
     {
-      "n": 140,
+      "n": 155,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4448,18 +4472,15 @@
       }
     },
     {
-      "n": 141,
+      "n": 156,
       "fecha": "2026-12-05",
-      "comando": "tabla-nueva",
+      "comando": "aprobar",
       "args": {
-        "tabla": "checklist_items",
-        "entidad": "checklist_item",
-        "modulo": "cuaderno_ce",
-        "por_que": "Sabes que terminaste cuando… (catálogo del sistema)"
+        "tabla": "ejemplos_paso"
       }
     },
     {
-      "n": 142,
+      "n": 157,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4474,7 +4495,7 @@
       }
     },
     {
-      "n": 143,
+      "n": 158,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4489,7 +4510,7 @@
       }
     },
     {
-      "n": 144,
+      "n": 159,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4504,18 +4525,15 @@
       }
     },
     {
-      "n": 145,
+      "n": 160,
       "fecha": "2026-12-05",
-      "comando": "tabla-nueva",
+      "comando": "aprobar",
       "args": {
-        "tabla": "avance_pasos",
-        "entidad": "avance_paso",
-        "modulo": "cuaderno_ce",
-        "por_que": "Avance del alumno por paso (D-007); paso 1 sin proyecto (D-018)"
+        "tabla": "checklist_items"
       }
     },
     {
-      "n": 146,
+      "n": 161,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4530,7 +4548,7 @@
       }
     },
     {
-      "n": 147,
+      "n": 162,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4545,7 +4563,7 @@
       }
     },
     {
-      "n": 148,
+      "n": 163,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4560,7 +4578,7 @@
       }
     },
     {
-      "n": 149,
+      "n": 164,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4575,7 +4593,7 @@
       }
     },
     {
-      "n": 150,
+      "n": 165,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4590,18 +4608,15 @@
       }
     },
     {
-      "n": 151,
+      "n": 166,
       "fecha": "2026-12-05",
-      "comando": "tabla-nueva",
+      "comando": "aprobar",
       "args": {
-        "tabla": "avance_checklist",
-        "entidad": "avance_checklist",
-        "modulo": "cuaderno_ce",
-        "por_que": "Casillas marcadas del checklist"
+        "tabla": "avance_pasos"
       }
     },
     {
-      "n": 152,
+      "n": 167,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4616,7 +4631,7 @@
       }
     },
     {
-      "n": 153,
+      "n": 168,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4631,7 +4646,7 @@
       }
     },
     {
-      "n": 154,
+      "n": 169,
       "fecha": "2026-12-05",
       "comando": "agregar",
       "args": {
@@ -4646,126 +4661,6 @@
       }
     },
     {
-      "n": 155,
-      "fecha": "2026-12-05",
-      "comando": "aprobar",
-      "args": {
-        "tabla": "usuarios"
-      }
-    },
-    {
-      "n": 156,
-      "fecha": "2026-12-05",
-      "comando": "aprobar",
-      "args": {
-        "tabla": "perfiles_emprendedor"
-      }
-    },
-    {
-      "n": 157,
-      "fecha": "2026-12-05",
-      "comando": "aprobar",
-      "args": {
-        "tabla": "ideas"
-      }
-    },
-    {
-      "n": 158,
-      "fecha": "2026-12-05",
-      "comando": "aprobar",
-      "args": {
-        "tabla": "proyectos"
-      }
-    },
-    {
-      "n": 159,
-      "fecha": "2026-12-05",
-      "comando": "aprobar",
-      "args": {
-        "tabla": "usuarios_objetivo"
-      }
-    },
-    {
-      "n": 160,
-      "fecha": "2026-12-05",
-      "comando": "aprobar",
-      "args": {
-        "tabla": "dolores"
-      }
-    },
-    {
-      "n": 161,
-      "fecha": "2026-12-05",
-      "comando": "aprobar",
-      "args": {
-        "tabla": "entrevistas"
-      }
-    },
-    {
-      "n": 162,
-      "fecha": "2026-12-05",
-      "comando": "aprobar",
-      "args": {
-        "tabla": "entrevista_dolores"
-      }
-    },
-    {
-      "n": 163,
-      "fecha": "2026-12-05",
-      "comando": "aprobar",
-      "args": {
-        "tabla": "competidores"
-      }
-    },
-    {
-      "n": 164,
-      "fecha": "2026-12-05",
-      "comando": "aprobar",
-      "args": {
-        "tabla": "criterios_comparacion"
-      }
-    },
-    {
-      "n": 165,
-      "fecha": "2026-12-05",
-      "comando": "aprobar",
-      "args": {
-        "tabla": "calificaciones_competencia"
-      }
-    },
-    {
-      "n": 166,
-      "fecha": "2026-12-05",
-      "comando": "aprobar",
-      "args": {
-        "tabla": "pasos_metodo"
-      }
-    },
-    {
-      "n": 167,
-      "fecha": "2026-12-05",
-      "comando": "aprobar",
-      "args": {
-        "tabla": "ejemplos_paso"
-      }
-    },
-    {
-      "n": 168,
-      "fecha": "2026-12-05",
-      "comando": "aprobar",
-      "args": {
-        "tabla": "checklist_items"
-      }
-    },
-    {
-      "n": 169,
-      "fecha": "2026-12-05",
-      "comando": "aprobar",
-      "args": {
-        "tabla": "avance_pasos"
-      }
-    },
-    {
       "n": 170,
       "fecha": "2026-12-05",
       "comando": "aprobar",
@@ -4776,145 +4671,9 @@
     {
       "n": 171,
       "fecha": "2026-12-05",
-      "comando": "guardar-plantilla",
+      "comando": "cerrar-modulo",
       "args": {
-        "tabla": "usuarios",
-        "reemplazar": false
-      }
-    },
-    {
-      "n": 172,
-      "fecha": "2026-12-05",
-      "comando": "guardar-plantilla",
-      "args": {
-        "tabla": "perfiles_emprendedor",
-        "reemplazar": false
-      }
-    },
-    {
-      "n": 173,
-      "fecha": "2026-12-05",
-      "comando": "guardar-plantilla",
-      "args": {
-        "tabla": "ideas",
-        "reemplazar": false
-      }
-    },
-    {
-      "n": 174,
-      "fecha": "2026-12-05",
-      "comando": "guardar-plantilla",
-      "args": {
-        "tabla": "proyectos",
-        "reemplazar": false
-      }
-    },
-    {
-      "n": 175,
-      "fecha": "2026-12-05",
-      "comando": "guardar-plantilla",
-      "args": {
-        "tabla": "usuarios_objetivo",
-        "reemplazar": false
-      }
-    },
-    {
-      "n": 176,
-      "fecha": "2026-12-05",
-      "comando": "guardar-plantilla",
-      "args": {
-        "tabla": "dolores",
-        "reemplazar": false
-      }
-    },
-    {
-      "n": 177,
-      "fecha": "2026-12-05",
-      "comando": "guardar-plantilla",
-      "args": {
-        "tabla": "entrevistas",
-        "reemplazar": false
-      }
-    },
-    {
-      "n": 178,
-      "fecha": "2026-12-05",
-      "comando": "guardar-plantilla",
-      "args": {
-        "tabla": "entrevista_dolores",
-        "reemplazar": false
-      }
-    },
-    {
-      "n": 179,
-      "fecha": "2026-12-05",
-      "comando": "guardar-plantilla",
-      "args": {
-        "tabla": "competidores",
-        "reemplazar": false
-      }
-    },
-    {
-      "n": 180,
-      "fecha": "2026-12-05",
-      "comando": "guardar-plantilla",
-      "args": {
-        "tabla": "criterios_comparacion",
-        "reemplazar": false
-      }
-    },
-    {
-      "n": 181,
-      "fecha": "2026-12-05",
-      "comando": "guardar-plantilla",
-      "args": {
-        "tabla": "calificaciones_competencia",
-        "reemplazar": false
-      }
-    },
-    {
-      "n": 182,
-      "fecha": "2026-12-05",
-      "comando": "guardar-plantilla",
-      "args": {
-        "tabla": "pasos_metodo",
-        "reemplazar": false
-      }
-    },
-    {
-      "n": 183,
-      "fecha": "2026-12-05",
-      "comando": "guardar-plantilla",
-      "args": {
-        "tabla": "ejemplos_paso",
-        "reemplazar": false
-      }
-    },
-    {
-      "n": 184,
-      "fecha": "2026-12-05",
-      "comando": "guardar-plantilla",
-      "args": {
-        "tabla": "checklist_items",
-        "reemplazar": false
-      }
-    },
-    {
-      "n": 185,
-      "fecha": "2026-12-05",
-      "comando": "guardar-plantilla",
-      "args": {
-        "tabla": "avance_pasos",
-        "reemplazar": false
-      }
-    },
-    {
-      "n": 186,
-      "fecha": "2026-12-05",
-      "comando": "guardar-plantilla",
-      "args": {
-        "tabla": "avance_checklist",
-        "reemplazar": false
+        "id": "cuaderno_ce"
       }
     }
   ]

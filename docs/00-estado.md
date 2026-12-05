@@ -4,11 +4,11 @@
 **Última actualización:** 2026-12-05 · **Agente:** arquitecto
 
 ## Dónde vamos
-- **Paso:** Vuelta 3 · R1 · R.7 — Cierre y aprobación
+- **Paso:** Vuelta 3 · R1 · R.8 — Base de datos de la rebanada
 - **Rebanada en curso:** R1 (cuaderno_ce)
 - **Módulo en curso:** cuaderno_ce (pasos 1–5)
-- **Última pregunta:** P-035 (CONFIRMO reconstruir cerebro sin empresa_id) — ABIERTA
-- **Siguiente paso exacto:** el dueño ya escribió «Aprobado R1» (2026-12-05); falta `CONFIRMO reconstruir cerebro` para quitar el ⚠️ empresa_id. Con eso: correr docs/scripts/reconstruir-cerebro.py, verificar 16 tablas/0 empresa_id, cerrar-modulo cuaderno_ce, doc --escribir, R.8 migración
+- **Última pregunta:** — (ninguna abierta)
+- **Siguiente paso exacto:** R.8: `cerebro.cjs migracion r1_cuaderno_ce` en rama + RLS por usuario (rls-multiempresa), columnas calculadas (meses_pista, puntos), CHECK 1–5, triggers (mismo proyecto en entrevista_dolores), funciones de archivado, seed del contenido del libro, reversa. Sin aplicar a BD remota sin CONFIRMO
 
 ## Decisiones recientes (últimas 10)
 - D-001 Alumnos + mentores, cada alumno con su cuenta
@@ -41,6 +41,8 @@
 - D-030 Pantallas R1 aprobadas
 - D-031 El cuaderno es del alumno (sin empresa_id)
 - D-032 Paleta blanco y negro carbón con menú pizarrón
+- D-033 Cerebro reconstruido sin empresa_id
+- D-034 APROBADO R1
 
 ## Propuestas pendientes de aprobación 💡
 - <propuesta> — <por qué>

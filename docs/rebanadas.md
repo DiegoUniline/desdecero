@@ -3,7 +3,7 @@ Estado: ✅ APROBADO el orden (D-015, 2026-12-05) · registrado en el cerebro (`
 
 | # | Mundo (id cerebro) | Tablas principales (por diseñar con el cerebro) | Historias / funciones | Depende de | Estado |
 |---|---|---|---|---|---|
-| R1 | Cuaderno · Conócete y Escucha, pasos 1–5 (`cuaderno_ce`) | usuarios (base mínima con login), proyectos, avance por paso, checklist, FODA/Tres Sí/recursos, usuarios y mapa de empatía, dolores, entrevistas, competidores | D-007, D-008, D-012 | — | siguiente |
+| R1 | Cuaderno · Conócete y Escucha, pasos 1–5 (`cuaderno_ce`) | usuarios (base mínima con login), proyectos, avance por paso, checklist, FODA/Tres Sí/recursos, usuarios y mapa de empatía, dolores, entrevistas, competidores | D-007, D-008, D-012 | — | ✅ APROBADO (D-034) |
 | R2 | Cuaderno · Resuelve, pasos 6–8 (`cuaderno_r`) | solución/propuesta de valor, PMV y prueba, vueltas de reingeniería | D-012 | R1 | pendiente |
 | R3 | Cuaderno · Organiza y Arranca, pasos 9–12 (`cuaderno_ogo`) | números y Lean Canvas, posicionamiento, KPI semanal con semáforo, actividades, riesgos | D-012 | R1 | pendiente |
 | R4 | Acceso y licencias (`acceso`) | cuentas, roles, usuarios_cuenta, permisos, grupos, mentores del grupo, lotes (vigencia, cuota IA), códigos, canje | D-002, D-003, D-005, D-010, D-011, D-014 | R1 | pendiente |
@@ -60,5 +60,5 @@ Etapas del libro: C·Conócete, E·Escucha, R·Resuelve, O·Organiza, GO·Arranc
 Todas: estructura aprobada en D-017 (pregunta, idea clave, ejemplo plegable, plantilla, «Guardado ✓», checklist y botón terminado).
 Nota: el botón «Preguntar a Diego León» se ve desde R1 pero funciona hasta R6 (en R1 se oculta).
 
-## ⚠️ Inconsistencia abierta antes de R.7
-- ⚠️ empresa_id automático del cerebro en tablas del alumno y de sistema vs D-011/D-015 → P-034.
+## Inconsistencia resuelta
+- ✅ empresa_id automático → resuelto por D-031 y D-033.
