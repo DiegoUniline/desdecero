@@ -46,3 +46,4 @@
 - 2026-12-05 · desarrollador · D-038: Supabase «Desdecero» (vacío, comprobado) + despliegue Cloudflare (OT-13 agregada) · OT-02 espera CONFIRMO
 - 2026-12-05 · desarrollador · CONFIRMO aplicar migraciones R1 · 001–003 en Supabase Desdecero · 20/20 OK remoto · revisión Supabase: 004 endurece funciones (8→2 avisos aceptados) · 2 índices duplicados → 005 pendiente de CONFIRMO · D-039
 - 2026-12-05 · desarrollador · OT-03 propuesta · P-039 respondida: confirmar correo · D-040
+- 2026-12-05 · desarrollador · OT-03 terminada: acceso con confirmación de correo, 16 comprobaciones e2e contra Supabase real + 23 unitarias · red: host del proyecto agregado a Default y entorno «desdecero» creado (aprobados) · pendiente dueño: URLs de Auth en Supabase

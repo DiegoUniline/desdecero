@@ -7,7 +7,7 @@ Regla: cada orden se construye, se prueba y se muestra antes de pasar a la sigui
 |---|---|---|---|
 | OT-01 ✅ | Proyecto React (Vite + TypeScript) con el sistema de diseño B · Limpia (blanco/gris, acento verde azulado, Inter, botón negro redondo, chips de color suave) | Página de muestra igual a `sistema-diseno-muestra.html`; build sin errores | — |
 | OT-02 ✅ | Supabase «Desdecero» (D-038): aplicar migraciones 001–003 | Repetir las 20 pruebas contra el proyecto real | ⚠️ `CONFIRMO aplicar migraciones R1` |
-| OT-03 | Entrar / registrarse (correo y contraseña), salir | Se crea alumno + perfil automáticamente; otro alumno no ve nada | OT-01, OT-02 |
+| OT-03 ✅ | Entrar / registrarse (correo y contraseña), salir | Se crea alumno + perfil automáticamente; otro alumno no ve nada | OT-01, OT-02 |
 | OT-04 | Esqueleto: menú pizarrón (computadora), barra inferior (celular), mapa de 12 pasos con estado | Navegación en 375 px y 1280 px | OT-03 |
 | OT-05 | Paso 1 «Tú, el emprendedor»: habilidades, FODA, pista (meses calculados), conclusión; guardado automático «Guardado ✓» | Pista 30 000 / 12 000 = 2.5; gasto 0 = vacío | OT-04 |
 | OT-06 | Tres Sí: lista de ideas con resultado calculado; «Crear proyecto desde esta idea» | 5 resultados del libro; proyecto nace de la idea | OT-05 |

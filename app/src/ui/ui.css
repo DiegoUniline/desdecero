@@ -116,3 +116,14 @@ textarea.campo__control { min-height: 88px; resize: vertical; }
 .vacio__icono { color: var(--color-texto-suave); }
 .vacio p { margin: 0; }
 .vacio__titulo { color: var(--color-texto); font-weight: 600; }
+
+/* Aviso */
+.aviso { padding: var(--e-3) var(--e-4); border-radius: var(--radio); font-size: var(--t-14); line-height: 1.45; }
+.aviso--error { background: var(--color-peligro-suave); color: var(--color-peligro); font-weight: 600; }
+.aviso--exito { background: var(--color-exito-suave); color: var(--color-exito); }
+.aviso--info { background: var(--color-info-suave); color: var(--color-info); }
+.aviso a { color: inherit; font-weight: 700; }
+
+.cargando { padding: var(--e-8); text-align: center; color: var(--color-texto-suave); }
+.aviso__texto { margin: 0; display: inline; }
+.aviso__accion { margin-top: var(--e-3); }

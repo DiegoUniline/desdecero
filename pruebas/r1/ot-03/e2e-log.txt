@@ -1,0 +1,17 @@
+OK sin sesión, ruta interna → Entrar
+OK validación: campos vacíos muestran qué falta
+OK crear cuenta → «Revisa tu correo»
+OK entrar sin confirmar → «Confirma tu correo» + reenviar
+OK contraseña incorrecta → mensaje sin decir cuál dato
+OK entrar → «Hola, Prueba E2E» (nombre desde la tabla usuarios)
+OK la sesión se conserva al recargar
+OK con sesión, Entrar regresa al inicio
+OK salir → Entrar
+OK tras salir, el inicio vuelve a pedir Entrar
+OK correo ya registrado → mensaje + enlace a Entrar
+OK nueva contraseña sin enlace válido → pide uno nuevo
+OK sin conexión → «No hay conexión…», sin pantalla en blanco
+OK entrar en computadora (1280 px)
+375px: scroll horizontal 0, controles <44px 0
+1280px: scroll horizontal 0, controles <44px 0
+errores de página: 0
