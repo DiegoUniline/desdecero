@@ -14,3 +14,8 @@
 **Decisión:** En v1 el acceso es por códigos de licencia. Uniline vende por fuera (transferencia, tienda, libro) y la app genera y canjea los códigos. Sin pasarela de pago en v1.
 **Origen:** P-003
 **Consecuencias:** tablas de lotes de licencias y códigos (cuenta dueña, vigencia, quién la canjeó). Cobro en línea queda ⏭️ para una rebanada posterior. CFDI: no se emite desde la app en v1 (Uniline factura por fuera) — 🟡 confirmar.
+
+### D-004 · general · 2026-12-05
+**Decisión:** Tecnología: app web responsiva en React + Supabase (Postgres con RLS).
+**Origen:** P-004
+**Consecuencias:** se usa en computadora y celular desde el navegador (C5 cubierto por diseño responsivo — 🧭 criterio). 🧭 Criterio: sucursales = no (los planteles de una escuela se manejan como grupos) y CFDI = no en v1 (Uniline factura por fuera, D-003).

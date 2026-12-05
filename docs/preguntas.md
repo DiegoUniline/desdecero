@@ -24,10 +24,17 @@
 **Impacto en datos:** tablas licencias/códigos; si A o C, integración con pasarela, pagos y suscripciones (y posible CFDI).
 **Respuesta:** B) Códigos de licencia; Uniline vende por fuera (2026-12-05) → D-003
 
-### P-004 · general · ALTA · ABIERTA
+### P-004 · general · ALTA · RESPONDIDA
 **Contexto:** gancho C6. El método Uniline exige preguntar la tecnología.
 **Pregunta:** ¿Con qué tecnología se construye?
 **Opciones:** A) App web (React) + Supabase B) AppSheet + Google Sheets C) Otra
 **Recomendación:** A — muchos usuarios de distintas escuelas, cálculos, semáforos, licencias y seguridad por cuenta; AppSheet cobra por usuario y escala mal a miles de alumnos.
 **Impacto en datos:** Postgres con RLS por cuenta vs hojas de cálculo.
+**Respuesta:** A) Web React + Supabase (2026-12-05) → D-004
+
+### P-005 · usuarios · ALTA · ABIERTA
+**Contexto:** gancho C2. Propuesta de roles derivada de D-001..D-003.
+**Pregunta:** ¿Cuáles de estos roles quitas o cambias? (Admin Uniline, Admin de cuenta, Mentor/maestro, Alumno/emprendedor)
+**Recomendación:** dejar los cuatro.
+**Impacto en datos:** tabla de miembros de cuenta con rol; permisos RLS.
 **Respuesta:**

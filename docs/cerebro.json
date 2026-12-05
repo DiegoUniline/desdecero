@@ -9,7 +9,9 @@
     "multiempresa": "si",
     "almacenes": "no",
     "lotes": "no",
-    "listas_precios": "no"
+    "listas_precios": "no",
+    "sucursales": "no",
+    "cfdi": "no"
   },
   "mapa": {
     "procesos": [],
@@ -47,16 +49,30 @@
       "modulo": null,
       "texto": "¿Manejas varios precios para un mismo producto (mayoreo, menudeo, por cliente)? → Un solo precio",
       "origen": "gancho listas_precios"
+    },
+    {
+      "id": "D-005",
+      "fecha": "2026-12-05",
+      "modulo": null,
+      "texto": "¿Tiene varias sucursales o sedes? → No",
+      "origen": "gancho sucursales"
+    },
+    {
+      "id": "D-006",
+      "fecha": "2026-12-05",
+      "modulo": null,
+      "texto": "¿Vas a facturar CFDI desde el sistema? → No",
+      "origen": "gancho cfdi"
     }
   ],
   "recetas_aplicadas": [],
   "sql_emitido": [],
   "migraciones": [],
   "contadores": {
-    "decision": 4,
+    "decision": 6,
     "pendiente": 0,
     "regla": 0,
-    "historial": 5
+    "historial": 7
   },
   "historial": [
     {
@@ -101,6 +117,24 @@
       "comando": "condicion",
       "args": {
         "clave": "listas_precios",
+        "valor": "no"
+      }
+    },
+    {
+      "n": 6,
+      "fecha": "2026-12-05",
+      "comando": "condicion",
+      "args": {
+        "clave": "sucursales",
+        "valor": "no"
+      }
+    },
+    {
+      "n": 7,
+      "fecha": "2026-12-05",
+      "comando": "condicion",
+      "args": {
+        "clave": "cfdi",
         "valor": "no"
       }
     }
