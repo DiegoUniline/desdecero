@@ -71,4 +71,4 @@ Nota: el botón «Preguntar a Diego León» se ve desde R1 pero funciona hasta R
 | `docs/migraciones/003_r1_contenido_libro.sql` | Contenido del libro: 12 pasos y 21 casillas (pasos 1–5) |
 | `pruebas/r1/` | Stub Supabase + 20 pruebas (QPS-1…12) · evidencia 20/20 OK |
 
-⚠️ Sin aplicar a Supabase remoto (requiere CONFIRMO).
+✅ Aplicadas en Supabase «Desdecero» (D-039) + `004_r1_endurecer_funciones.sql`; 20/20 OK remoto (`pruebas/r1/evidencia-remoto.txt`).

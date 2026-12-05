@@ -8,9 +8,11 @@
 - **Rebanada en curso:** R1 (cuaderno_ce)
 - **Módulo en curso:** cuaderno_ce (pasos 1–5)
 - **Última pregunta:** — (ninguna abierta)
-- **Siguiente paso exacto:** OT-02: aplicar 001–003 en Supabase «Desdecero» (aukpdnphbujecxvenvky, vacío) en cuanto el dueño escriba `CONFIRMO aplicar migraciones R1`; luego correr las 20 pruebas allí. Despliegue Cloudflare = OT-13.
+- **Siguiente paso exacto:** OT-02 ✅ (D-039). Sigue OT-03 (entrar/registrarse) — mostrar orden y esperar OK. Pendiente menor: 005 quitar 2 índices duplicados (`CONFIRMO quitar indices duplicados`).
 
 ## Decisiones recientes (últimas 10)
+- D-039 Migraciones R1 aplicadas en Supabase Desdecero, 20/20 OK remoto
+- D-038 Supabase «Desdecero» + despliegue en Cloudflare
 - D-037 Plan de construcción R1 aprobado
 - D-036 Paleta B · Limpia (reemplaza D-032)
 - D-035 R.8 base de datos R1 generada y probada localmente (sin aplicar a remoto)

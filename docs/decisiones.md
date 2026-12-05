@@ -177,3 +177,8 @@
 **Origen:** el dueño: «Desdecero así se llama el proyecto en Supabase y desplegaré en Cloudflare».
 **Comprobado (solo lectura):** proyecto creado hoy, activo, 0 tablas en public, 0 migraciones.
 **Pendiente:** aplicar migraciones 001–003 requiere `CONFIRMO aplicar migraciones R1`. Despliegue en Cloudflare se agrega al plan como OT-13.
+
+### D-039 · cuaderno_ce · 2026-12-05
+**Decisión:** OT-02 terminada. Migraciones 001–004 aplicadas en Supabase «Desdecero» tras `CONFIRMO aplicar migraciones R1`. 20/20 pruebas pasan en el servidor real; datos de prueba borrados.
+**Hallazgos de la revisión de Supabase:** (1) funciones de trigger llamables por /rpc → corregido con 004 (solo quita permisos); (2) es_mi_proyecto/es_mi_avance llamables por alumnos → riesgo aceptado, las requiere RLS y no exponen datos ajenos; (3) 2 índices duplicados creados por 002 (sin impacto en datos, solo escritura algo más lenta) → propuesta 005 que los quita, requiere `CONFIRMO quitar indices duplicados`.
+**Evidencia:** `pruebas/r1/evidencia-remoto.txt`.
