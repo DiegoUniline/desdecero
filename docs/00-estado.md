@@ -1,14 +1,14 @@
 # Estado del proyecto — DOCUMENTO VIVO
 > Se lee al iniciar cada sesión y se actualiza después de cada respuesta, decisión, cambio o hallazgo.
 
-**Última actualización:** — · **Agente:** —
+**Última actualización:** 2026-12-05 · **Agente:** arquitecto
 
 ## Dónde vamos
-- **Paso:** Vuelta 0 · 0.1 — Arranque
+- **Paso:** Vuelta 0 · 0.3 — Condiciones y ganchos
 - **Rebanada en curso:** —
 - **Módulo en curso:** —
-- **Última pregunta:** —
-- **Siguiente paso exacto:** el dueño escribe "Quiero un sistema para …"; el agente hace 0.2 (investigación del giro) y 0.3 (condiciones)
+- **Última pregunta:** P-001 (multiempresa: ¿para quién es la app?) — ABIERTA
+- **Siguiente paso exacto:** registrar respuesta P-001 con `cerebro.cjs condicion multiempresa …`; seguir con ganchos (sucursales/almacenes/lotes/precios/cfdi probablemente no aplican: confirmarlo de un jalón), luego C2 usuarios y roles, C5 dispositivo, C6 tecnología
 
 ## Decisiones recientes (últimas 10)
 - (ninguna)

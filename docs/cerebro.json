@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "proyecto": {
+    "nombre": "Desde Cero",
+    "giro": "metodo-emprendimiento",
+    "creado": "2026-12-05"
+  },
+  "condiciones": {},
+  "mapa": {
+    "procesos": [],
+    "modulos": []
+  },
+  "tablas": {},
+  "pendientes": [],
+  "compromisos": [],
+  "reglas": [],
+  "decisiones": [],
+  "recetas_aplicadas": [],
+  "sql_emitido": [],
+  "migraciones": [],
+  "contadores": {
+    "decision": 0,
+    "pendiente": 0,
+    "regla": 0,
+    "historial": 1
+  },
+  "historial": [
+    {
+      "n": 1,
+      "fecha": "2026-12-05",
+      "comando": "init",
+      "args": {
+        "nombre": "Desde Cero",
+        "giro": "metodo-emprendimiento"
+      }
+    }
+  ]
+}
