@@ -24,7 +24,7 @@
       {
         "id": "cuaderno_ce",
         "nombre": "Cuaderno · Conócete y Escucha (pasos 1–5)",
-        "estado": "reabierto",
+        "estado": "cerrado",
         "depende_de": []
       },
       {
@@ -1259,7 +1259,7 @@
     "habilidades": {
       "entidad": "habilidad",
       "modulo": "cuaderno_ce",
-      "estado": "propuesta",
+      "estado": "aprobada",
       "origen": "dueño",
       "campos": [
         {
@@ -1268,7 +1268,7 @@
           "obligatorio": true,
           "por_que": "Dueño de la habilidad; del alumno como su perfil (D-018)",
           "fuente": "dueño",
-          "estado": "propuesto",
+          "estado": "aprobado",
           "ref": "usuarios"
         },
         {
@@ -1277,7 +1277,7 @@
           "obligatorio": true,
           "por_que": "Libro p. 24–25: dos columnas, técnicas y personales",
           "fuente": "dueño",
-          "estado": "propuesto",
+          "estado": "aprobado",
           "valores": [
             "tecnica",
             "personal"
@@ -1289,7 +1289,7 @@
           "obligatorio": true,
           "por_que": "La habilidad, escrita sin filtrar (libro p. 24)",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "nivel",
@@ -1297,7 +1297,7 @@
           "obligatorio": false,
           "por_que": "1 a 5, qué tan bueno soy (P-040, escala del libro p. 41); agregado de la app, no del libro",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "me_lo_dijeron_otros",
@@ -1305,7 +1305,7 @@
           "obligatorio": false,
           "por_que": "💡 PROPUESTO: libro p. 30, al menos una fortaleza vino de lo que te dijeron otros",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         }
       ],
       "unicos": []
@@ -2469,6 +2469,20 @@
       "modulo": "cuaderno_ce",
       "texto": "habilidades: agregar me_lo_dijeron_otros (si_no) — 💡 PROPUESTO: libro p. 30, al menos una fortaleza vino de lo que te dijeron otros",
       "origen": "dueño"
+    },
+    {
+      "id": "D-166",
+      "fecha": "2026-12-06",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla habilidades aprobada (5 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-167",
+      "fecha": "2026-12-06",
+      "modulo": "cuaderno_ce",
+      "texto": "Módulo cuaderno_ce cerrado: perfiles_emprendedor, usuarios, ideas, proyectos, usuarios_objetivo, dolores, entrevistas, entrevista_dolores, competidores, criterios_comparacion, calificaciones_competencia, pasos_metodo, ejemplos_paso, checklist_items, avance_pasos, avance_checklist, habilidades",
+      "origen": "dueño"
     }
   ],
   "recetas_aplicadas": [],
@@ -2608,7 +2622,13 @@
     "avance_checklist",
     "avance_checklist.avance_paso_id",
     "avance_checklist.checklist_item_id",
-    "avance_checklist.marcado"
+    "avance_checklist.marcado",
+    "habilidades",
+    "habilidades.usuario_id",
+    "habilidades.tipo",
+    "habilidades.habilidad",
+    "habilidades.nivel",
+    "habilidades.me_lo_dijeron_otros"
   ],
   "migraciones": [
     {
@@ -2617,13 +2637,20 @@
       "archivo": "migraciones/001_r1_cuaderno_ce.sql",
       "fecha": "2026-12-05",
       "elementos": 136
+    },
+    {
+      "numero": "002",
+      "nombre": "007_r1_habilidades",
+      "archivo": "migraciones/002_007_r1_habilidades.sql",
+      "fecha": "2026-12-06",
+      "elementos": 6
     }
   ],
   "contadores": {
-    "decision": 165,
+    "decision": 167,
     "pendiente": 0,
     "regla": 0,
-    "historial": 178
+    "historial": 181
   },
   "historial": [
     {
@@ -5009,6 +5036,30 @@
         "ref": null,
         "de": null,
         "valores": null
+      }
+    },
+    {
+      "n": 179,
+      "fecha": "2026-12-06",
+      "comando": "aprobar",
+      "args": {
+        "tabla": "habilidades"
+      }
+    },
+    {
+      "n": 180,
+      "fecha": "2026-12-06",
+      "comando": "cerrar-modulo",
+      "args": {
+        "id": "cuaderno_ce"
+      }
+    },
+    {
+      "n": 181,
+      "fecha": "2026-12-06",
+      "comando": "migracion",
+      "args": {
+        "nombre": "007_r1_habilidades"
       }
     }
   ]

@@ -1,0 +1,12 @@
+Pruebas 007+008 habilidades · BD local PG16 limpia (001–006 + 10_pruebas_r1 + texto viejo de Ana) · 2026-12-06
+OK lo ya escrito pasó a la lista, un renglón = una habilidad, sin borrar el texto
+OK agregar habilidad con nivel 4
+OK nivel 6 rechazado (1 a 5)
+OK misma habilidad (mayúsculas/espacios) no se duplica
+OK habilidad vacía rechazada
+OK Ana no puede agregar habilidades a Beto (RLS)
+OK no se puede borrar (sin política DELETE)
+OK archivada no impide volver a agregarla
+OK Beto no ve ni cambia habilidades de Ana
+OK sin sesión no se puede leer
+Resultado: 10/10 OK. Remoto: pendiente de CONFIRMO.
