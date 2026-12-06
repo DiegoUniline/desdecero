@@ -1,0 +1,78 @@
+{
+  "entidad": "avance_paso",
+  "tabla": "avance_pasos",
+  "descripcion": "Guardada desde «Desde Cero» el 2026-12-05",
+  "origen": {
+    "proyecto": "Desde Cero",
+    "fecha": "2026-12-05"
+  },
+  "campos": [
+    {
+      "nombre": "usuario",
+      "tipo": "referencia",
+      "obligatorio": true,
+      "por_que": "Alumno",
+      "fuente": "dueño",
+      "decision": {
+        "entidad": "usuario",
+        "pregunta": "¿«usuario» es tabla o lista fija?",
+        "recomendacion": {
+          "si_multiempresa": "tabla",
+          "si_no": "lista"
+        },
+        "regla": "CR-03 / CR-04"
+      }
+    },
+    {
+      "nombre": "proyecto",
+      "tipo": "referencia",
+      "obligatorio": false,
+      "por_que": "Vacío en paso 1 (D-018)",
+      "fuente": "dueño",
+      "decision": {
+        "entidad": "proyecto",
+        "pregunta": "¿«proyecto» es tabla o lista fija?",
+        "recomendacion": {
+          "si_multiempresa": "tabla",
+          "si_no": "lista"
+        },
+        "regla": "CR-03 / CR-04"
+      }
+    },
+    {
+      "nombre": "paso",
+      "tipo": "referencia",
+      "obligatorio": true,
+      "por_que": "Paso",
+      "fuente": "dueño",
+      "decision": {
+        "entidad": "paso_metodo",
+        "pregunta": "¿«paso» es tabla o lista fija?",
+        "recomendacion": {
+          "si_multiempresa": "tabla",
+          "si_no": "lista"
+        },
+        "regla": "CR-03 / CR-04"
+      }
+    },
+    {
+      "nombre": "estado",
+      "tipo": "lista",
+      "obligatorio": true,
+      "valores": [
+        "sin_iniciar",
+        "en_progreso",
+        "terminado"
+      ],
+      "por_que": "Estado del paso (no bloquea, D-007)",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "terminado_at",
+      "tipo": "fecha_hora",
+      "obligatorio": false,
+      "por_que": "Cuándo lo terminó",
+      "fuente": "dueño"
+    }
+  ]
+}

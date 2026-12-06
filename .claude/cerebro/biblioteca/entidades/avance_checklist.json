@@ -1,0 +1,50 @@
+{
+  "entidad": "avance_checklist",
+  "tabla": "avance_checklist",
+  "descripcion": "Guardada desde «Desde Cero» el 2026-12-05",
+  "origen": {
+    "proyecto": "Desde Cero",
+    "fecha": "2026-12-05"
+  },
+  "campos": [
+    {
+      "nombre": "avance_paso",
+      "tipo": "referencia",
+      "obligatorio": true,
+      "por_que": "Avance del paso",
+      "fuente": "dueño",
+      "decision": {
+        "entidad": "avance_paso",
+        "pregunta": "¿«avance_paso» es tabla o lista fija?",
+        "recomendacion": {
+          "si_multiempresa": "tabla",
+          "si_no": "lista"
+        },
+        "regla": "CR-03 / CR-04"
+      }
+    },
+    {
+      "nombre": "checklist_item",
+      "tipo": "referencia",
+      "obligatorio": true,
+      "por_que": "Renglón",
+      "fuente": "dueño",
+      "decision": {
+        "entidad": "checklist_item",
+        "pregunta": "¿«checklist_item» es tabla o lista fija?",
+        "recomendacion": {
+          "si_multiempresa": "tabla",
+          "si_no": "lista"
+        },
+        "regla": "CR-03 / CR-04"
+      }
+    },
+    {
+      "nombre": "marcado",
+      "tipo": "si_no",
+      "obligatorio": true,
+      "por_que": "Marcado",
+      "fuente": "dueño"
+    }
+  ]
+}

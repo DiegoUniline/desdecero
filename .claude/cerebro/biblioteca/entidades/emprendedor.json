@@ -1,0 +1,119 @@
+{
+  "entidad": "emprendedor",
+  "tabla": "perfiles_emprendedor",
+  "descripcion": "Guardada desde «Desde Cero» el 2026-12-05",
+  "origen": {
+    "proyecto": "Desde Cero",
+    "fecha": "2026-12-05"
+  },
+  "campos": [
+    {
+      "nombre": "habilidades_tecnicas",
+      "tipo": "texto_largo",
+      "obligatorio": false,
+      "por_que": "Libro paso 1: inventario de habilidades técnicas",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "habilidades_personales",
+      "tipo": "texto_largo",
+      "obligatorio": false,
+      "por_que": "Libro paso 1: inventario de habilidades personales",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "para_que_me_buscan",
+      "tipo": "texto_largo",
+      "obligatorio": false,
+      "por_que": "Libro paso 1: respuestas de 3 personas a ¿para qué me buscarías?",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "pasion",
+      "tipo": "texto_largo",
+      "obligatorio": false,
+      "por_que": "Libro paso 1: lo que me apasiona y 3 evidencias",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "fortalezas",
+      "tipo": "texto_largo",
+      "obligatorio": false,
+      "por_que": "FODA: lo que sé hacer mejor que la mayoría",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "debilidades",
+      "tipo": "texto_largo",
+      "obligatorio": false,
+      "por_que": "FODA: lo que me cuesta o no sé",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "oportunidades",
+      "tipo": "texto_largo",
+      "obligatorio": false,
+      "por_que": "FODA: lo que pasa afuera y me favorece",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "amenazas",
+      "tipo": "texto_largo",
+      "obligatorio": false,
+      "por_que": "FODA: lo que pasa afuera y me pone en riesgo",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "horas_semana",
+      "tipo": "decimal",
+      "obligatorio": false,
+      "por_que": "Horas reales disponibles por semana",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "dinero_arriesgable",
+      "tipo": "dinero",
+      "obligatorio": false,
+      "por_que": "Dinero que puedo arriesgar sin afectar a mi familia",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "gasto_minimo_mensual",
+      "tipo": "dinero",
+      "obligatorio": false,
+      "por_que": "Gasto mínimo mensual para vivir",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "meses_pista",
+      "tipo": "decimal",
+      "obligatorio": false,
+      "por_que": "CALCULADO en BD: dinero_arriesgable / gasto_minimo_mensual (no editable)",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "conclusion",
+      "tipo": "texto",
+      "obligatorio": false,
+      "por_que": "Mayor ventaja y lo que me puede frenar, en una línea",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "usuario",
+      "tipo": "referencia",
+      "obligatorio": true,
+      "unico": true,
+      "por_que": "Dueño del perfil; uno por alumno (D-018)",
+      "fuente": "dueño",
+      "decision": {
+        "entidad": "usuario",
+        "pregunta": "¿«usuario» es tabla o lista fija?",
+        "recomendacion": {
+          "si_multiempresa": "tabla",
+          "si_no": "lista"
+        },
+        "regla": "CR-03 / CR-04"
+      }
+    }
+  ]
+}

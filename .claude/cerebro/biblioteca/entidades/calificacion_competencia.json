@@ -1,0 +1,55 @@
+{
+  "entidad": "calificacion_competencia",
+  "tabla": "calificaciones_competencia",
+  "descripcion": "Guardada desde «Desde Cero» el 2026-12-05",
+  "origen": {
+    "proyecto": "Desde Cero",
+    "fecha": "2026-12-05"
+  },
+  "campos": [
+    {
+      "nombre": "criterio",
+      "tipo": "referencia",
+      "obligatorio": true,
+      "por_que": "Criterio",
+      "fuente": "dueño",
+      "decision": {
+        "entidad": "criterio_comparacion",
+        "pregunta": "¿«criterio» es tabla o lista fija?",
+        "recomendacion": {
+          "si_multiempresa": "tabla",
+          "si_no": "lista"
+        },
+        "regla": "CR-03 / CR-04"
+      }
+    },
+    {
+      "nombre": "competidor",
+      "tipo": "referencia",
+      "obligatorio": true,
+      "por_que": "Competidor",
+      "fuente": "dueño",
+      "decision": {
+        "entidad": "competidor",
+        "pregunta": "¿«competidor» es tabla o lista fija?",
+        "recomendacion": {
+          "si_multiempresa": "tabla",
+          "si_no": "lista"
+        },
+        "regla": "CR-03 / CR-04"
+      }
+    },
+    {
+      "nombre": "calificacion",
+      "tipo": "lista",
+      "obligatorio": false,
+      "valores": [
+        "bien",
+        "regular",
+        "mal"
+      ],
+      "por_que": "Libro: bien/regular/mal",
+      "fuente": "dueño"
+    }
+  ]
+}

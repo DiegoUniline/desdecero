@@ -1,1 +1,53 @@
 # Bitácora
+- 2026-12-05 · arquitecto · Pedido: software para llenar las plantillas del libro «Desde Cero» · 0.1 cerebro creado · 0.2 investigacion-giro.md desde el libro · P-001 preguntada
+- 2026-12-05 · arquitecto · P-001 respondida: C (alumnos + mentores) · D-001 · P-002 preguntada
+- 2026-12-05 · arquitecto · P-002 respondida en texto libre (escuelas + lector individual + mentores); interpretación por confirmar
+- 2026-12-05 · arquitecto · P-002 aclarada · D-002 (escuela / lector / mentor con licencias) · ganchos almacenes, lotes, listas_precios = no (criterio) · P-003 preguntada
+- 2026-12-05 · arquitecto · P-003 respondida: A códigos de licencia · D-003 · P-004 tecnología preguntada
+- 2026-12-05 · arquitecto · P-004 respondida: React + Supabase · D-004 · ganchos completos · P-005 roles preguntada
+- 2026-12-05 · arquitecto · P-005 respondida: 4 roles · D-005 · 0.3 cerrado (00-vision Condiciones) · 0.4 base fija propuesta · P-006
+- 2026-12-05 · arquitecto · P-006 respondida: se queda todo · D-006 · Vuelta 0 cerrada · inicia 1.1 · P-007
+- 2026-12-05 · arquitecto · P-007 respondida: orden libre · D-007 · historias del alumno · P-008
+- 2026-12-05 · arquitecto · P-008 respondida: varios proyectos · D-008 · P-009 (mentor)
+- 2026-12-05 · arquitecto · P-009 respondida: comenta y marca revisado · D-009 · P-010
+- 2026-12-05 · arquitecto · P-010 respondida: grupo en el código · D-010 · P-011
+- 2026-12-05 · arquitecto · P-011 respondida: vigencia por lote · D-011 · resumen 1.1 · P-012
+- 2026-12-05 · arquitecto · P-012: procesos completos, 1.1 cerrado · 1.2 funciones.md propuesto · P-013
+- 2026-12-05 · arquitecto · P-013 respondida: se queda todo · D-012 · P-014 extras
+- 2026-12-05 · arquitecto · P-014 respondida: todo + IA «Diego León» · D-013 · P-015
+- 2026-12-05 · arquitecto · P-015 respondida: cuota por lote · D-014 · 1.2 cerrado · 1.3 rebanadas propuestas · P-016
+- 2026-12-05 · arquitecto · P-016 respondida: método completo primero · D-015 · mapa en cerebro · Vuelta 1 cerrada · P-017
+- 2026-12-05 · arquitecto · P-017 respondida: identidad del libro · D-016 · sistema-diseno.md + muestra propuestos · P-018
+- 2026-12-05 · arquitecto · P-018 respondida: aprobado · D-017 · Vuelta 2 cerrada · inicia R1·R.1 · P-019
+- 2026-12-05 · arquitecto · P-019 respondida: paso 1 del alumno · D-018 · P-020
+- 2026-12-05 · arquitecto · P-020 respondida: ligados · D-019 · P-021
+- 2026-12-05 · arquitecto · P-021 respondida: libre · D-020 · impacto R1 escrito · P-022
+- 2026-12-05 · arquitecto · P-022 confirmada · R.1 cerrado · R.2 tabla perfiles_emprendedor creada en cerebro · P-023
+- 2026-12-05 · arquitecto · P-023 y P-024 respondidas · D-021, D-022 · tablas usuarios, perfiles_emprendedor, ideas en cerebro · P-025
+- 2026-12-05 · arquitecto · P-025, P-026 respondidas · D-023, D-024 · proyectos y usuarios_objetivo en cerebro · tras reinicio se preguntó dolores sin mostrar tabla → P-027 reconfirma
+- 2026-12-05 · arquitecto · P-027..P-029 respondidas · D-025..D-027 · dolores, entrevistas, competencia en cerebro
+- 2026-12-05 · arquitecto · P-030 respondida · D-028 · 16 tablas aprobadas en cerebro · R.2 cerrado · P-031
+- 2026-12-05 · arquitecto · P-031: plantillas guardadas · R.3 cerrado · R.4 propuesta (13 qué pasa si) · P-032
+- 2026-12-05 · arquitecto · P-032 respondida · D-029 · R.4 cerrado · inicia R.5
+- 2026-12-05 · arquitecto · R.5 bocetos de 8 pantallas R1 · P-033
+- 2026-12-05 · arquitecto · P-033 respondida · D-030 · R.5/R.6 cerrados · doc del módulo generado · ⚠️ empresa_id detectado · P-034
+- 2026-12-05 · arquitecto · P-034 respondida: del alumno · D-031 · cerebro rechaza cambiar multiempresa · ensayo de reconstrucción OK · P-035 pide CONFIRMO
+- 2026-12-05 · arquitecto · dueño pide paleta sobria pizarrón/gis · mockup 2 variantes · P-036 (cambia D-016/D-017 si se aprueba)
+- 2026-12-05 · arquitecto · P-036: quiere blanco y negro carbón / gris pizarrón · mockup B/N 2 variantes · P-037
+- 2026-12-05 · arquitecto · P-037 respondida: libreta B/N · D-032 (cambia D-016/D-017) · sistema de diseño y bocetos actualizados
+- 2026-12-05 · arquitecto · dueño escribió «Aprobado R1»; queda registrado pero R1 no se cierra: falta CONFIRMO reconstruir cerebro (⚠️ empresa_id, P-035). R.7 exige 0 ⚠️
+- 2026-12-05 · arquitecto · CONFIRMO recibido · cerebro reconstruido y verificado (16 tablas, 0 empresa_id) · D-033 · APROBADO R1 · D-034 · cuaderno_ce cerrado · inicia R.8
+- 2026-12-05 · arquitecto · R.8: migraciones 001–003 + pruebas locales 20/20 OK (1 bug de trigger hallado y corregido) · D-035 · inicia R.9 plan de construcción
+- 2026-12-05 · arquitecto · R.9: plan de construcción R1 propuesto (OT-01…OT-12 + QA), espera OK
+- 2026-12-05 · arquitecto · dueño rechaza B/N literal; quiere colores limpios estilo asistente moderno · mockup 2 variantes · P-038 (reemplazaría D-032)
+- 2026-12-05 · arquitecto · P-038 respondida: B limpia · D-036 · sistema de diseño, muestra y bocetos R1 actualizados · vuelve R.9 (plan espera OK)
+- 2026-12-05 · arquitecto · plan R1 aprobado · D-037 · R1 pasa a construcción (desarrollador, OT-01)
+- 2026-12-05 · desarrollador · OT-01 terminada: app/ React+TS con sistema de diseño B · Limpia, 10 pruebas, lint 0, sin colores sueltos, capturas 375/1280 · sigue OT-02 (requiere CONFIRMO)
+- 2026-12-05 · desarrollador · D-038: Supabase «Desdecero» (vacío, comprobado) + despliegue Cloudflare (OT-13 agregada) · OT-02 espera CONFIRMO
+- 2026-12-05 · desarrollador · CONFIRMO aplicar migraciones R1 · 001–003 en Supabase Desdecero · 20/20 OK remoto · revisión Supabase: 004 endurece funciones (8→2 avisos aceptados) · 2 índices duplicados → 005 pendiente de CONFIRMO · D-039
+- 2026-12-05 · desarrollador · OT-03 propuesta · P-039 respondida: confirmar correo · D-040
+- 2026-12-05 · desarrollador · OT-03 terminada: acceso con confirmación de correo, 16 comprobaciones e2e contra Supabase real + 23 unitarias · red: host del proyecto agregado a Default y entorno «desdecero» creado (aprobados) · pendiente dueño: URLs de Auth en Supabase
+- 2026-12-06 · desarrollador · D-041: R1 solo web por ahora, celular después (OT-M)
+- 2026-12-06 · desarrollador · D-042: OT-04…OT-12 de corrido (elección del dueño)
+- 2026-12-06 · desarrollador · OT-04…OT-12 terminadas (web): marco, pasos 1–5, Tres Sí, Mis proyectos, listas y terminar/reabrir · 15/15 e2e contra Supabase real + 35 unitarias · alumno de prueba borrado · sigue OT-13 Cloudflare (dueño)
+- 2026-12-06 · desarrollador · CONFIRMO quitar indices duplicados · migración 006 aplicada en Supabase (ix_ideas_usuario, ix_avance_pasos_proyecto) · OT-13 preparada: wrangler.jsonc (Workers, modo SPA) + app/.env.production con datos públicos; revisión de wrangler OK

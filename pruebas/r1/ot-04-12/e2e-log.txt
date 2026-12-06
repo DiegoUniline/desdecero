@@ -1,0 +1,17 @@
+OK entrar → Mis proyectos «Hola, Ana Prueba»
+OK paso 1: perfil se guarda solo y la casilla de la lista se marca
+OK Tres Sí: sí/sí/sí → «Punto Cero» (calculado en BD)
+OK crear proyecto desde la idea → paso 2 del proyecto
+OK paso 2: grupo elegido abre su mapa de empatía
+OK paso 3: 4 × 4 = 16 puntos (BD) → «Vale validar»
+OK paso 3: intensidad 9 → «Usa un valor del 1 al 5.» y no se guarda
+OK paso 4: 1 entrevista, 1 confirmó, meta 3 → «Aún no cumple» (vista resultado_validacion)
+OK paso 4: bajar la meta a 1 → «Cumple la meta»
+OK paso 5: competidor con ficha, criterio, calificación «Mal» y acción Crear
+OK paso 5: «Marcar paso como terminado» → Terminado
+OK al recargar, todo sigue ahí (calificación y puntos)
+OK Mis proyectos: avance «1 de 12 pasos · siguiente: 2 · Posibles usuarios»
+OK paso 7 → «llega en la siguiente parte», sin pantalla rota
+OK proyecto ajeno o inexistente → aviso, sin datos
+1280px: scroll horizontal 0
+errores de página/consola: 0

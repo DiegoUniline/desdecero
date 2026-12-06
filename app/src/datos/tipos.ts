@@ -1,0 +1,185 @@
+/** Filas de las tablas de R1 (docs/cerebro/cuaderno_ce.md). Solo los campos que usa la app. */
+export interface Base {
+  id: string
+  activo: boolean
+  created_at: string
+}
+
+export type SiNo = 'si' | 'no'
+export type ResultadoIdea = 'pasatiempo' | 'chamba_que_cansa' | 'sueno_por_aprender' | 'punto_cero' | 'posible_punto_cero' | 'sin_resultado'
+export type EstadoAvance = 'sin_iniciar' | 'en_progreso' | 'terminado'
+export type Etapa = 'C' | 'E' | 'R' | 'O' | 'GO'
+
+export interface PasoMetodo extends Base {
+  numero: number
+  etapa: Etapa
+  titulo: string
+  pregunta: string | null
+  idea_clave: string | null
+}
+
+export interface ChecklistItem extends Base {
+  paso_id: string
+  texto: string
+  orden: number | null
+}
+
+export interface AvancePaso extends Base {
+  usuario_id: string
+  proyecto_id: string | null
+  paso_id: string
+  estado: EstadoAvance
+  terminado_at: string | null
+}
+
+export interface AvanceChecklist extends Base {
+  avance_paso_id: string
+  checklist_item_id: string
+  marcado: boolean
+}
+
+export interface Perfil extends Base {
+  usuario_id: string
+  habilidades_tecnicas: string | null
+  habilidades_personales: string | null
+  para_que_me_buscan: string | null
+  pasion: string | null
+  fortalezas: string | null
+  debilidades: string | null
+  oportunidades: string | null
+  amenazas: string | null
+  horas_semana: number | null
+  dinero_arriesgable: number | null
+  gasto_minimo_mensual: number | null
+  meses_pista: number | null
+  conclusion: string | null
+}
+
+export interface Idea extends Base {
+  usuario_id: string
+  idea: string
+  lo_se_hacer: SiNo | null
+  me_gusta: SiNo | null
+  alguien_lo_paga: SiNo | 'no_se' | null
+  comentario: string | null
+  resultado: ResultadoIdea | null
+}
+
+export interface Proyecto extends Base {
+  usuario_id: string
+  idea_id: string | null
+  nombre: string
+  descripcion: string | null
+  dolores_afirmaciones: string | null
+  meta_confirman: number | null
+  meta_entrevistas: number | null
+  guion_entrevista: string | null
+  decision_validacion: 'seguir' | 'ajustar_dolor' | 'regresar_paso_2' | null
+  accion_eliminar: string | null
+  accion_reducir: string | null
+  accion_incrementar: string | null
+  accion_crear: string | null
+  amenazas_competencia: string | null
+  oportunidades_competencia: string | null
+}
+
+export interface UsuarioObjetivo extends Base {
+  proyecto_id: string
+  grupo: string
+  quien_usa: string | null
+  quien_paga: string | null
+  puedo_llegar: boolean | null
+  tienen_con_que_pagar: boolean | null
+  habilidades_sirven: boolean | null
+  elegido: boolean | null
+  por_que_elegido: string | null
+  persona_nombre: string | null
+  persona_edad: number | null
+  persona_lugar: string | null
+  persona_situacion: string | null
+  piensa_siente: string | null
+  ve_oye: string | null
+  dice_hace: string | null
+  le_frustra: string | null
+  quiere_lograr: string | null
+  donde_encontrarlo: string | null
+  suposiciones: string | null
+}
+
+export interface Dolor extends Base {
+  proyecto_id: string
+  usuario_objetivo_id: string
+  dolor: string
+  consecuencia: string | null
+  lo_que_ya_intento: string | null
+  cuanto_le_cuesta: string | null
+  frecuencia: number | null
+  intensidad: number | null
+  puntos: number | null
+  para_validar: boolean | null
+}
+
+export interface Entrevista extends Base {
+  proyecto_id: string
+  usuario_objetivo_id: string
+  fecha: string | null
+  entrevistado: string | null
+  es_conocido: boolean | null
+  ultima_vez: string | null
+  cuanto_le_costo: string | null
+  ha_pagado: boolean | null
+  que_ha_probado: string | null
+  frase_textual: string | null
+  sorpresa: string | null
+  recomienda_a: string | null
+}
+
+export interface EntrevistaDolor extends Base {
+  entrevista_id: string
+  dolor_id: string
+  confirmo: boolean
+}
+
+export interface Competidor extends Base {
+  proyecto_id: string
+  nombre: string
+  tipo: 'directa' | 'indirecta' | 'alternativa'
+  que_ofrece: string | null
+  precio: string | null
+  como_vende: string | null
+  que_hace_bien: string | null
+  que_le_falta: string | null
+  que_dicen_clientes: string | null
+  le_compre: boolean | null
+}
+
+export interface Criterio extends Base {
+  proyecto_id: string
+  criterio: string
+  mi_oferta: string | null
+}
+
+export interface Calificacion extends Base {
+  criterio_id: string
+  competidor_id: string
+  calificacion: 'bien' | 'regular' | 'mal' | null
+}
+
+export interface ResultadoValidacion {
+  dolor_id: string
+  proyecto_id: string
+  dolor: string
+  puntos: number | null
+  preguntados: number
+  confirmados: number
+  meta_confirman: number | null
+  meta_entrevistas: number | null
+  cumple_meta: boolean | null
+}
+
+export interface ResumenEntrevistas {
+  proyecto_id: string
+  entrevistas: number
+  con_no_conocidos: number
+  ya_pagaron: number
+}

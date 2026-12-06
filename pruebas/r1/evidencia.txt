@@ -1,0 +1,23 @@
+Evidencia R1 · 2026-12-05T22:28:57Z · PostgreSQL 16 local · base r1_1796509737 · commit base 09167fc
+NOTICE:  OK alta automática de usuario y perfil
+NOTICE:  OK meses de pista = 2.5
+NOTICE:  OK QPS-5 gasto 0 → pista vacía (y no se puede escribir a mano)
+NOTICE:  OK resultado de Tres Sí (5 casos)
+NOTICE:  OK QPS-4 puntos = 16 (calculado, ignora el valor enviado)
+NOTICE:  OK QPS-4 recálculo al cambiar frecuencia
+NOTICE:  OK QPS-4 intensidad 6 rechazada
+NOTICE:  OK QPS-8 mismo dolor dos veces rechazado
+NOTICE:  OK QPS-6 paso terminado sin checklist, fecha registrada
+NOTICE:  OK paso 3 sin proyecto rechazado (D-018)
+NOTICE:  OK casilla de otro paso rechazada
+NOTICE:  OK QPS-2/3/9 borrar no elimina (se archiva con activo=false)
+NOTICE:  OK QPS-9 archivar proyecto
+NOTICE:  OK QPS-10 idea archivada, proyecto intacto
+NOTICE:  OK QPS-12 alumno no edita contenido
+NOTICE:  OK QPS-1 Beto no ve nada de Ana
+NOTICE:  OK QPS-1 Beto no puede crear a nombre de Ana
+NOTICE:  OK QPS-7 usuario objetivo de otro proyecto rechazado (aun sin RLS)
+NOTICE:  OK QPS-7 entrevista confirma dolor de otro proyecto: rechazado
+NOTICE:  OK Admin Uniline edita contenido (con auditoría)
+          resultado           
+ TODAS LAS PRUEBAS R1 PASARON

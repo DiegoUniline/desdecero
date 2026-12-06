@@ -1,0 +1,27 @@
+OT-04…OT-12 · Cuaderno R1 web (pasos 1–5) · 2026-12-06 · solo escritorio 1280 px (D-041)
+
+Revisión limpia: npm run verificar → lint OK · colores solo de tokens · 35/35 unitarias · build sin aviso de tamaño (librerías en paquetes aparte; páginas bajo demanda).
+
+E2E contra Supabase «Desdecero» real (e2e-cuaderno.cjs), alumno de prueba confirmado creado por SQL y borrado al final:
+OK entrar → Mis proyectos «Hola, Ana Prueba»
+OK paso 1: perfil se guarda solo y la casilla de la lista se marca
+OK Tres Sí: sí/sí/sí → «Punto Cero» (calculado en BD)
+OK crear proyecto desde la idea → paso 2 del proyecto
+OK paso 2: grupo elegido abre su mapa de empatía
+OK paso 3: 4 × 4 = 16 puntos (BD) → «Vale validar»
+OK paso 3: intensidad 9 → «Usa un valor del 1 al 5.» y no se guarda
+OK paso 4: 1 entrevista, 1 confirmó, meta 3 → «Aún no cumple» (vista resultado_validacion)
+OK paso 4: bajar la meta a 1 → «Cumple la meta»
+OK paso 5: competidor con ficha, criterio, calificación «Mal» y acción Crear
+OK paso 5: «Marcar paso como terminado» → Terminado
+OK al recargar, todo sigue ahí (calificación y puntos)
+OK Mis proyectos: avance «1 de 12 pasos · siguiente: 2 · Posibles usuarios»
+OK paso 7 → «llega en la siguiente parte», sin pantalla rota
+OK proyecto ajeno o inexistente → aviso, sin datos
+1280px: scroll horizontal 0
+errores de página/consola: 0
+BD tras la prueba: paso 5 «terminado» con terminado_at registrado; pasos 1–4 «en progreso» (se crean al primer dato); calificación «mal» guardada una sola vez (índice único criterio+competidor).
+Hallazgos corregidos durante la prueba: (1) la casilla de la lista tardaba en marcarse hasta responder la BD → ahora cambia al instante y vuelve si falla; (2) la prueba no era repetible porque reutilizaba datos → limpiar-alumno-prueba.sql antes de cada corrida.
+Limpieza: auth.users 0, usuarios 0, proyectos 0, ideas 0.
+Capturas (1280 px): 01-mis-proyectos-vacio, 02-paso1, 03-tres-si, 04-paso2, 05-paso3, 06-paso4, 07-paso5, 08-mis-proyectos.
+No probado aquí: celular (OT-M), enlaces de correo (dependen de las URLs de Auth que configura el dueño).

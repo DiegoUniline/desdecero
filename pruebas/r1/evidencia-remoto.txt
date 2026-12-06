@@ -1,0 +1,31 @@
+Supabase «Desdecero» (aukpdnphbujecxvenvky, Postgres 17) · 2026-12-05 · OT-02
+Migraciones aplicadas: 001_r1_cuaderno_ce, 002_r1_reglas_rls, 003_r1_contenido_libro, 004_r1_endurecer_funciones
+Pruebas (pruebas/r1/11_pruebas_r1_remoto.sql, misma lógica que 10_pruebas_r1.sql; avisos → pruebas.log):
+ OK alta automática de usuario y perfil
+ OK meses de pista = 2.5
+ OK QPS-5 gasto 0 → pista vacía (y no se puede escribir a mano)
+ OK resultado de Tres Sí (5 casos)
+ OK QPS-4 puntos = 16 (calculado, ignora el valor enviado)
+ OK QPS-4 recálculo al cambiar frecuencia
+ OK QPS-4 intensidad 6 rechazada
+ OK QPS-8 mismo dolor dos veces rechazado
+ OK QPS-6 paso terminado sin checklist, fecha registrada
+ OK paso 3 sin proyecto rechazado (D-018)
+ OK casilla de otro paso rechazada
+ OK QPS-2/3/9 borrar no elimina (se archiva con activo=false)
+ OK QPS-9 archivar proyecto
+ OK QPS-10 idea archivada, proyecto intacto
+ OK QPS-12 alumno no edita contenido
+ OK QPS-1 Beto no ve nada de Ana
+ OK QPS-1 Beto no puede crear a nombre de Ana
+ OK QPS-7 usuario objetivo de otro proyecto rechazado (aun sin RLS)
+ OK QPS-7 entrevista confirma dolor de otro proyecto: rechazado
+ OK Admin Uniline edita contenido (con auditoría)
+TODAS LAS PRUEBAS R1 PASARON (20/20)
+Limpieza: alumnos de prueba borrados → auth.users 0, usuarios 0, perfiles 0, proyectos 0, ideas 0, dolores 0. Contenido: 12 pasos, 21 casillas.
+Estructura: 16 tablas, 0 sin RLS, 47 políticas.
+Revisión de seguridad Supabase:
+ antes de 004: 8 avisos (funciones de trigger llamables por /rpc por anon y authenticated)
+ después de 004: 2 avisos aceptados (es_mi_proyecto / es_mi_avance, las usan las políticas RLS; solo responden sobre ids propios)
+ comprobado tras 004 (alumno de prueba Carla, luego borrado): alta=Carla, pista=2.5, Tres Sí=punto_cero, puntos=16, auditoría ok, anon/authenticated sin EXECUTE en funciones de trigger
+Revisión de rendimiento: 2 índices duplicados (ix_ideas_usuario = ix_ideas_usuario_id; ix_avance_pasos_proyecto = ix_avance_pasos_proyecto_id) → propuesta 005 (requiere CONFIRMO); índices sin uso = normal en BD vacía.

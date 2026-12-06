@@ -1,0 +1,54 @@
+{
+  "entidad": "paso_metodo",
+  "tabla": "pasos_metodo",
+  "descripcion": "Guardada desde «Desde Cero» el 2026-12-05",
+  "origen": {
+    "proyecto": "Desde Cero",
+    "fecha": "2026-12-05"
+  },
+  "campos": [
+    {
+      "nombre": "numero",
+      "tipo": "entero",
+      "obligatorio": true,
+      "unico": true,
+      "por_que": "1 a 12",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "etapa",
+      "tipo": "lista",
+      "obligatorio": true,
+      "valores": [
+        "C",
+        "E",
+        "R",
+        "O",
+        "GO"
+      ],
+      "por_que": "Etapa del libro",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "titulo",
+      "tipo": "texto",
+      "obligatorio": true,
+      "por_que": "Título del paso",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "pregunta",
+      "tipo": "texto",
+      "obligatorio": false,
+      "por_que": "La pregunta del paso",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "idea_clave",
+      "tipo": "texto_largo",
+      "obligatorio": false,
+      "por_que": "La idea clave",
+      "fuente": "dueño"
+    }
+  ]
+}

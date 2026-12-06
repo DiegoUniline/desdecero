@@ -1,0 +1,99 @@
+{
+  "entidad": "dolor",
+  "tabla": "dolores",
+  "descripcion": "Guardada desde «Desde Cero» el 2026-12-05",
+  "origen": {
+    "proyecto": "Desde Cero",
+    "fecha": "2026-12-05"
+  },
+  "campos": [
+    {
+      "nombre": "proyecto",
+      "tipo": "referencia",
+      "obligatorio": true,
+      "por_que": "Dolor del proyecto",
+      "fuente": "dueño",
+      "decision": {
+        "entidad": "proyecto",
+        "pregunta": "¿«proyecto» es tabla o lista fija?",
+        "recomendacion": {
+          "si_multiempresa": "tabla",
+          "si_no": "lista"
+        },
+        "regla": "CR-03 / CR-04"
+      }
+    },
+    {
+      "nombre": "usuario_objetivo",
+      "tipo": "referencia",
+      "obligatorio": true,
+      "por_que": "Grupo al que pertenece el dolor (D-019)",
+      "fuente": "dueño",
+      "decision": {
+        "entidad": "usuario_objetivo",
+        "pregunta": "¿«usuario_objetivo» es tabla o lista fija?",
+        "recomendacion": {
+          "si_multiempresa": "tabla",
+          "si_no": "lista"
+        },
+        "regla": "CR-03 / CR-04"
+      }
+    },
+    {
+      "nombre": "dolor",
+      "tipo": "texto_largo",
+      "obligatorio": true,
+      "por_que": "En palabras del usuario",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "consecuencia",
+      "tipo": "texto",
+      "obligatorio": false,
+      "por_que": "Consecuencia concreta",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "lo_que_ya_intento",
+      "tipo": "texto",
+      "obligatorio": false,
+      "por_que": "Qué hace hoy para resolverlo",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "cuanto_le_cuesta",
+      "tipo": "texto",
+      "obligatorio": false,
+      "por_que": "Dinero, tiempo o tranquilidad (Anexo A)",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "frecuencia",
+      "tipo": "entero",
+      "obligatorio": false,
+      "por_que": "1 a 5: cada cuánto pasa (CHECK 1-5)",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "intensidad",
+      "tipo": "entero",
+      "obligatorio": false,
+      "por_que": "1 a 5: cuánto le cuesta cuando pasa (CHECK 1-5)",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "puntos",
+      "tipo": "entero",
+      "obligatorio": false,
+      "por_que": "CALCULADO en BD: frecuencia x intensidad (1-25); ≥16 se paga, <9 molestia",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "para_validar",
+      "tipo": "si_no",
+      "obligatorio": false,
+      "por_que": "Top 3 elegidos para el paso 4",
+      "fuente": "dueño"
+    }
+  ]
+}

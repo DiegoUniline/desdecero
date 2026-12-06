@@ -1,0 +1,41 @@
+{
+  "entidad": "criterio_comparacion",
+  "tabla": "criterios_comparacion",
+  "descripcion": "Guardada desde «Desde Cero» el 2026-12-05",
+  "origen": {
+    "proyecto": "Desde Cero",
+    "fecha": "2026-12-05"
+  },
+  "campos": [
+    {
+      "nombre": "proyecto",
+      "tipo": "referencia",
+      "obligatorio": true,
+      "por_que": "Criterio del proyecto",
+      "fuente": "dueño",
+      "decision": {
+        "entidad": "proyecto",
+        "pregunta": "¿«proyecto» es tabla o lista fija?",
+        "recomendacion": {
+          "si_multiempresa": "tabla",
+          "si_no": "lista"
+        },
+        "regla": "CR-03 / CR-04"
+      }
+    },
+    {
+      "nombre": "criterio",
+      "tipo": "texto",
+      "obligatorio": true,
+      "por_que": "Lo que le importa al usuario",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "mi_oferta",
+      "tipo": "texto",
+      "obligatorio": false,
+      "por_que": "Tú: lo que pretendes ofrecer",
+      "fuente": "dueño"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+/* Sistema de diseño B · Limpia (D-036). ÚNICO archivo con valores de color. */
+:root {
+  --color-fondo: #ffffff;
+  --color-tarjeta: #ffffff;
+  --color-muted: #f7f7f8;
+  --color-borde: #ececf1;
+  --color-texto: #0d0d0d;
+  --color-texto-suave: #6e6e80;
+  --color-sobre-primario: #ffffff;
+  --color-acento: #0e7c66;
+  --color-exito: #1e6b47;
+  --color-exito-suave: #e8f3ec;
+  --color-aviso: #8a5300;
+  --color-aviso-suave: #fbf0dc;
+  --color-peligro: #a3261c;
+  --color-peligro-suave: #fbe9e7;
+  --color-info: #0b6655;
+  --color-info-suave: #eaf5f2;
+  --color-foco: #0e7c66;
+  --sombra-toast: 0 6px 24px rgb(13 13 13 / 0.16);
+
+  --letra: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --t-12: 0.75rem;
+  --t-14: 0.875rem;
+  --t-16: 1rem;
+  --t-20: 1.25rem;
+  --t-26: 1.625rem;
+  --t-32: 2rem;
+
+  --e-1: 4px;
+  --e-2: 8px;
+  --e-3: 12px;
+  --e-4: 16px;
+  --e-5: 20px;
+  --e-6: 24px;
+  --e-8: 32px;
+
+  --radio: 10px;
+  --radio-tarjeta: 12px;
+  --radio-pildora: 999px;
+  --toque-min: 44px;
+}

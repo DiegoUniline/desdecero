@@ -1,0 +1,29 @@
+OT-03 · Acceso · 2026-12-05
+Unitarias: npm run verificar → lint 0 avisos · colores OK · 23/23 pruebas · build OK (sin avisos de tamaño)
+Punta a punta contra Supabase «Desdecero» real (build de producción, Playwright), alumno de prueba prueba.e2e.<ts>@ejemplo.com:
+OK sin sesión, ruta interna → Entrar
+OK validación: campos vacíos muestran qué falta
+OK crear cuenta → «Revisa tu correo»
+OK entrar sin confirmar → «Confirma tu correo» + reenviar
+OK contraseña incorrecta → mensaje sin decir cuál dato
+OK entrar → «Hola, Prueba E2E» (nombre desde la tabla usuarios)
+OK la sesión se conserva al recargar
+OK con sesión, Entrar regresa al inicio
+OK salir → Entrar
+OK tras salir, el inicio vuelve a pedir Entrar
+OK correo ya registrado → mensaje + enlace a Entrar
+OK nueva contraseña sin enlace válido → pide uno nuevo
+OK sin conexión → «No hay conexión…», sin pantalla en blanco
+OK entrar en computadora (1280 px)
+375px: scroll horizontal 0, controles <44px 0
+1280px: scroll horizontal 0, controles <44px 0
+errores de página: 0
+OK olvidé mi contraseña → confirma que se envió el enlace (recovery enviado por Supabase)
+BD tras crear cuenta: usuarios.nombre = «Prueba E2E» (de raw_user_meta_data), 1 perfil, email_confirmed_at vacío hasta confirmar.
+Nota: el clic en el enlace de confirmación se simuló marcando email_confirmed_at en BD (el correo no llega a un buzón de prueba).
+Limpieza: alumno de prueba borrado → auth.users 0, usuarios 0, perfiles 0.
+Correcciones tras revisar capturas: errores del formulario se quitan al corregir el campo (prueba CrearCuenta.test.tsx); botón «Reenviar correo» debajo del aviso.
+Capturas: entrar-375/1280, crear-cuenta-375, revisa-correo-375, sin-confirmar-375 (respuesta simulada para la captura), inicio-375/1280, olvide-375.
+PENDIENTE DEL DUEÑO (no lo puede hacer esta sesión: la llave de administración de Supabase no tiene acceso a este proyecto):
+ Supabase → Authentication → URL Configuration: Site URL y Redirect URLs (http://localhost:5173/** y, en OT-13, el dominio de Cloudflare).
+ Sin esto, los enlaces de los correos regresan a la dirección por defecto de Supabase.

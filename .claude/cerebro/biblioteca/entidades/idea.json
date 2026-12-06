@@ -1,0 +1,90 @@
+{
+  "entidad": "idea",
+  "tabla": "ideas",
+  "descripcion": "Guardada desde «Desde Cero» el 2026-12-05",
+  "origen": {
+    "proyecto": "Desde Cero",
+    "fecha": "2026-12-05"
+  },
+  "campos": [
+    {
+      "nombre": "usuario",
+      "tipo": "referencia",
+      "obligatorio": true,
+      "por_que": "Las ideas son del alumno (D-018)",
+      "fuente": "dueño",
+      "decision": {
+        "entidad": "usuario",
+        "pregunta": "¿«usuario» es tabla o lista fija?",
+        "recomendacion": {
+          "si_multiempresa": "tabla",
+          "si_no": "lista"
+        },
+        "regla": "CR-03 / CR-04"
+      }
+    },
+    {
+      "nombre": "idea",
+      "tipo": "texto",
+      "obligatorio": true,
+      "por_que": "La idea de negocio",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "lo_se_hacer",
+      "tipo": "lista",
+      "obligatorio": false,
+      "valores": [
+        "si",
+        "no"
+      ],
+      "por_que": "Tres Sí: talento",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "me_gusta",
+      "tipo": "lista",
+      "obligatorio": false,
+      "valores": [
+        "si",
+        "no"
+      ],
+      "por_que": "Tres Sí: pasión",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "alguien_lo_paga",
+      "tipo": "lista",
+      "obligatorio": false,
+      "valores": [
+        "si",
+        "no",
+        "no_se"
+      ],
+      "por_que": "Tres Sí: mercado; el paso 4 lo confirma",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "comentario",
+      "tipo": "texto_largo",
+      "obligatorio": false,
+      "por_que": "Explicación de cada respuesta (ej. No: nadie las compró)",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "resultado",
+      "tipo": "lista",
+      "obligatorio": false,
+      "valores": [
+        "pasatiempo",
+        "chamba_que_cansa",
+        "sueno_por_aprender",
+        "punto_cero",
+        "posible_punto_cero",
+        "sin_resultado"
+      ],
+      "por_que": "CALCULADO en BD desde las tres respuestas (libro p.12); no editable",
+      "fuente": "dueño"
+    }
+  ]
+}

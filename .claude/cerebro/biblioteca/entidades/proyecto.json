@@ -1,0 +1,139 @@
+{
+  "entidad": "proyecto",
+  "tabla": "proyectos",
+  "descripcion": "Guardada desde «Desde Cero» el 2026-12-05",
+  "origen": {
+    "proyecto": "Desde Cero",
+    "fecha": "2026-12-05"
+  },
+  "campos": [
+    {
+      "nombre": "usuario",
+      "tipo": "referencia",
+      "obligatorio": true,
+      "por_que": "El proyecto es del alumno",
+      "fuente": "dueño",
+      "decision": {
+        "entidad": "usuario",
+        "pregunta": "¿«usuario» es tabla o lista fija?",
+        "recomendacion": {
+          "si_multiempresa": "tabla",
+          "si_no": "lista"
+        },
+        "regla": "CR-03 / CR-04"
+      }
+    },
+    {
+      "nombre": "idea",
+      "tipo": "referencia",
+      "obligatorio": false,
+      "por_que": "Idea de la que nació (D-018)",
+      "fuente": "dueño",
+      "decision": {
+        "entidad": "idea",
+        "pregunta": "¿«idea» es tabla o lista fija?",
+        "recomendacion": {
+          "si_multiempresa": "tabla",
+          "si_no": "lista"
+        },
+        "regla": "CR-03 / CR-04"
+      }
+    },
+    {
+      "nombre": "nombre",
+      "tipo": "texto",
+      "obligatorio": true,
+      "por_que": "Nombre del proyecto",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "descripcion",
+      "tipo": "texto_largo",
+      "obligatorio": false,
+      "por_que": "De qué trata",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "dolores_afirmaciones",
+      "tipo": "texto_largo",
+      "obligatorio": false,
+      "por_que": "Paso 4: 3 dolores como afirmaciones comprobables",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "meta_confirman",
+      "tipo": "entero",
+      "obligatorio": false,
+      "por_que": "Paso 4: meta, cuántos deben confirmar el dolor (editable libre, D-020)",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "meta_entrevistas",
+      "tipo": "entero",
+      "obligatorio": false,
+      "por_que": "Paso 4: de cuántos entrevistados",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "guion_entrevista",
+      "tipo": "texto_largo",
+      "obligatorio": false,
+      "por_que": "Paso 4: guion de entrevista",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "decision_validacion",
+      "tipo": "lista",
+      "obligatorio": false,
+      "valores": [
+        "seguir",
+        "ajustar_dolor",
+        "regresar_paso_2"
+      ],
+      "por_que": "Paso 4: decisión",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "accion_eliminar",
+      "tipo": "texto_largo",
+      "obligatorio": false,
+      "por_que": "Paso 5 matriz 4 acciones: eliminar",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "accion_reducir",
+      "tipo": "texto_largo",
+      "obligatorio": false,
+      "por_que": "Paso 5 matriz 4 acciones: reducir",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "accion_incrementar",
+      "tipo": "texto_largo",
+      "obligatorio": false,
+      "por_que": "Paso 5 matriz 4 acciones: incrementar",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "accion_crear",
+      "tipo": "texto_largo",
+      "obligatorio": false,
+      "por_que": "Paso 5 matriz 4 acciones: crear",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "amenazas_competencia",
+      "tipo": "texto_largo",
+      "obligatorio": false,
+      "por_que": "Paso 5: tres amenazas",
+      "fuente": "dueño"
+    },
+    {
+      "nombre": "oportunidades_competencia",
+      "tipo": "texto_largo",
+      "obligatorio": false,
+      "por_que": "Paso 5: tres oportunidades",
+      "fuente": "dueño"
+    }
+  ]
+}
