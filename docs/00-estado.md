@@ -8,9 +8,11 @@
 - **Rebanada en curso:** R1 (cuaderno_ce)
 - **Módulo en curso:** cuaderno_ce (pasos 1–5)
 - **Última pregunta:** — (ninguna abierta)
-- **Siguiente paso exacto:** OT-03 ✅ (acceso). Dueño: configurar en Supabase Authentication → URL Configuration (Site URL y Redirect URLs). Sigue OT-04 (menú pizarrón/barra inferior + mapa de 12 pasos) — mostrar orden y esperar OK. Pendientes menores: 005 índices duplicados (CONFIRMO); servicio de correo propio antes de lanzar (D-040).
+- **Siguiente paso exacto:** OT-04 (esqueleto web, D-041) — mostrar orden y esperar OK. Dueño: URLs de Auth en Supabase. Pendientes: índices duplicados (CONFIRMO), correo propio antes de lanzar.
 
 ## Decisiones recientes (últimas 10)
+- D-041 R1 solo web; celular después (OT-M)
+- D-040 Confirmar correo antes de entrar
 - D-039 Migraciones R1 aplicadas en Supabase Desdecero, 20/20 OK remoto
 - D-038 Supabase «Desdecero» + despliegue en Cloudflare
 - D-037 Plan de construcción R1 aprobado

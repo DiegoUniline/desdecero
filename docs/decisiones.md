@@ -186,3 +186,8 @@
 ### D-040 · acceso · 2026-12-05
 **Decisión:** El alumno confirma su correo (enlace) antes de entrar. Antes de abrir a alumnos reales se conecta un servicio de correo propio (SMTP, p. ej. Resend) porque el correo incluido de Supabase envía muy pocos mensajes por hora.
 **Origen:** P-039.
+
+### D-041 · alcance · 2026-12-06
+**Decisión:** R1 se construye primero solo para computadora (web de escritorio). La adaptación a celular (barra inferior, filas como tarjetas, formularios a pantalla completa) se hace después en una orden aparte (OT-M).
+**Origen:** el dueño: «Ahorita haz todo solo web, no móvil, todo web; después haremos lo móvil».
+**Afecta:** plan-construccion.md (OT-04 sin barra inferior; QA de celular pasa a OT-M).
