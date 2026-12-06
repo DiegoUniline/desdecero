@@ -1,15 +1,17 @@
 import { useCuaderno } from '../cuaderno/contexto'
 import { useFilas } from '../datos/useFilas'
-import type { Perfil } from '../datos/tipos'
+import type { FraseFoda, Perfil, RespuestaPersona } from '../datos/tipos'
 import { dinero } from '../lib/formato'
 import { ControlGuardado, Tarjeta } from '../ui'
 import { PlantillaPaso } from './PlantillaPaso'
+import { Foda } from './Foda'
 import { Habilidades } from './Habilidades'
+import { TresPersonas } from './TresPersonas'
 import { useHabilidades } from './habilidades'
 import { herramienta, paginasDePasos } from './libro'
 import { usePaso } from './usePaso'
 
-type CampoTexto = keyof Pick<Perfil, 'para_que_me_buscan' | 'pasion' | 'fortalezas' | 'debilidades' | 'oportunidades' | 'amenazas' | 'conclusion'>
+type CampoTexto = keyof Pick<Perfil, 'pasion' | 'conclusion'>
 
 /** Paso 1 · Tú, el emprendedor (perfil del alumno, D-018). */
 export function Paso1() {
@@ -18,6 +20,8 @@ export function Paso1() {
   const perfiles = useFilas<Perfil>('perfiles_emprendedor', { usuario_id: usuarioId })
   const perfil = perfiles.filas[0]
   const habilidades = useHabilidades()
+  const frases = useFilas<FraseFoda>('foda_personal', { usuario_id: usuarioId })
+  const respuestas = useFilas<RespuestaPersona>('respuestas_personas', { usuario_id: usuarioId })
   const g = paso.guia
 
   if (!perfil) return <PlantillaPaso paso={paso}>{perfiles.cargando ? <p className="cargando">Cargando…</p> : null}</PlantillaPaso>
@@ -40,22 +44,20 @@ export function Paso1() {
         mesesPista={perfil.meses_pista !== null ? Number(perfil.meses_pista) : null}
       />
 
-      <Tarjeta titulo={<>Lo que dicen de ti y tu pasión <span className="tarjeta__pag">{paginasDePasos(g, [2, 3])}</span></>}>
-        <div className="rejilla-2">
-          {area('para_que_me_buscan', '¿Para qué me buscarías si tuvieras un problema?', 'Pregunta a alguien que trabajó contigo, a un familiar y a un amigo.')}
-          {area('pasion', 'Tu pasión con evidencia', 'Escribe en qué gastas tu tiempo libre, de qué podrías hablar una hora sin cansarte y qué harías aunque no te pagaran.')}
-        </div>
+      <TresPersonas
+        respuestas={respuestas}
+        frases={frases}
+        usuarioId={usuarioId}
+        alEditar={paso.alEditar}
+        textoAnterior={perfil.para_que_me_buscan}
+        pagina={paginasDePasos(g, [2])}
+      />
+
+      <Tarjeta titulo={<>Tu pasión con evidencia <span className="tarjeta__pag">{paginasDePasos(g, [3])}</span></>}>
+        {area('pasion', 'Tres evidencias de tu pasión', 'Escribe en qué gastas tu tiempo libre, de qué podrías hablar una hora sin cansarte y qué harías aunque no te pagaran.')}
       </Tarjeta>
 
-      <Tarjeta titulo={herramienta(g) || 'FODA personal'}>
-        <p className="seccion__desc">Al menos tres frases concretas en cada cuadrante.</p>
-        <div className="rejilla-2">
-          {area('fortalezas', 'Fortalezas', 'Habilidades, experiencia, reputación, contactos.')}
-          {area('oportunidades', 'Oportunidades', 'Cambios en tu entorno que te favorecen.')}
-          {area('debilidades', 'Debilidades', 'Lo que no sabes hacer o haces mal.')}
-          {area('amenazas', 'Amenazas', 'Lo que puede frenarte y no controlas.')}
-        </div>
-      </Tarjeta>
+      <Foda frases={frases} usuarioId={usuarioId} alEditar={paso.alEditar} top={habilidades.top} titulo={herramienta(g) || 'La herramienta: el FODA personal'} />
 
       <Tarjeta titulo={<>Tus recursos y tu pista de aterrizaje <span className="tarjeta__pag">{paginasDePasos(g, [5, 6])}</span></>}>
         <div className="rejilla-4">

@@ -107,3 +107,23 @@
 .resumen dd { margin: var(--e-1) 0 0; font-size: var(--t-26); font-weight: 700; font-variant-numeric: tabular-nums; }
 .resumen__top { margin: var(--e-4) 0 0; font-size: var(--t-14); }
 .top-habilidades { font-size: var(--t-14); }
+
+/* FODA personal por frases (OT-16): la tabla del libro p. 25 con sus dos ejes */
+.foda { display: grid; grid-template-columns: max-content repeat(2, minmax(0, 1fr)); gap: var(--e-3); align-items: start; }
+.foda__eje { font-size: var(--t-12); font-weight: 600; color: var(--color-texto-suave); text-transform: uppercase; letter-spacing: 0.04em; }
+.foda__eje--fila { writing-mode: vertical-rl; transform: rotate(180deg); align-self: center; justify-self: center; }
+.foda__cuadrante { display: flex; flex-direction: column; gap: var(--e-2); min-height: 100%; padding: var(--e-4); border: 1px solid var(--color-borde); border-radius: var(--radio-tarjeta); background: var(--color-tarjeta); }
+.foda__cuadrante--fortaleza, .foda__cuadrante--oportunidad { border-top: 3px solid var(--color-exito); }
+.foda__cuadrante--debilidad, .foda__cuadrante--amenaza { border-top: 3px solid var(--color-aviso); }
+.foda__cabeza { display: flex; align-items: center; justify-content: space-between; gap: var(--e-2); }
+.foda__cabeza h4 { margin: 0; font-size: var(--t-16); }
+.foda__sugerencias { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e-2); }
+.foda__sugerencia { display: inline-flex; align-items: center; gap: var(--e-1); padding: var(--e-1) var(--e-2); border: 1px dashed var(--color-borde); border-radius: var(--radio-pildora); background: none; font-size: var(--t-12); color: var(--color-texto); cursor: pointer; }
+.foda__sugerencia:hover { border-style: solid; border-color: var(--color-acento); }
+.foda__aviso { margin-top: var(--e-3); }
+.foda__reglas { margin-top: var(--e-4); padding: var(--e-3) var(--e-4); border-radius: var(--radio); background: var(--color-muted); font-size: var(--t-14); }
+.foda__reglas ul { margin: var(--e-2) 0 0; padding-left: var(--e-5); display: flex; flex-direction: column; gap: var(--e-1); }
+.persona { display: flex; flex-direction: column; gap: var(--e-2); padding: var(--e-4); border: 1px solid var(--color-borde); border-radius: var(--radio-tarjeta); }
+.persona .boton { align-self: flex-start; }
+.personas__anterior { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e-2); margin-bottom: var(--e-4); padding: var(--e-3) var(--e-4); border: 1px dashed var(--color-borde); border-radius: var(--radio); }
+.personas__anterior p { flex-basis: 100%; margin: 0; font-size: var(--t-14); }

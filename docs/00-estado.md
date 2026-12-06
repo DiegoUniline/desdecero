@@ -7,10 +7,11 @@
 - **Paso:** Vuelta 3 · R1 · Construcción (desarrollador)
 - **Rebanada en curso:** R1 (cuaderno_ce)
 - **Módulo en curso:** cuaderno_ce (pasos 1–5)
-- **Última pregunta:** Paso 3 con detalles plegables (respondida: «Plegables») · P-041 (estilo visual) abierta
-- **Siguiente paso exacto:** OT-14 y OT-15 terminadas y en Supabase (D-046, D-047). Pendientes: revisión independiente de INC-001 e INC-002; propuesta de FODA / «tres personas» / evidencias de pasión por filas; P-041 estilo visual; dueño: activar protección de contraseñas filtradas y SMTP antes de lanzar; OT-M celular.
+- **Última pregunta:** CONFIRMO aplicar migraciones FODA (012–013) · P-041 (estilo visual) abierta
+- **Siguiente paso exacto:** OT-16 en curso. El código está listo (47 unitarias) y 012–013 pasan 15/15 en local. Falta el CONFIRMO para aplicarlas en Supabase; luego prueba en navegador, capturas y push. Otros pendientes: revisión independiente de INC-001/INC-002, P-041, protección de contraseñas y SMTP (dueño), OT-M.
 
 ## Decisiones recientes (últimas 10)
+- D-048 FODA y tres personas por filas (espera CONFIRMO 012–013)
 - D-047 Texto en tablas crece hacia abajo; Paso 3 con detalles plegables
 - D-046 Guía del libro aplicada en Supabase (102/102 literales, permisos 6/6)
 - D-045 Habilidades aplicadas en Supabase (10/10 local, 7/7 remoto)

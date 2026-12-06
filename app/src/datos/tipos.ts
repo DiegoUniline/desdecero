@@ -42,6 +42,26 @@ export interface Habilidad extends Base {
   me_lo_dijeron_otros: boolean | null
 }
 
+export type CuadranteFoda = 'fortaleza' | 'debilidad' | 'oportunidad' | 'amenaza'
+
+/** Frase del FODA personal (OT-16, libro p. 25; p. 30: al menos tres por cuadrante). */
+export interface FraseFoda extends Base {
+  usuario_id: string
+  cuadrante: CuadranteFoda
+  frase: string
+  me_lo_dijeron_otros: boolean | null
+}
+
+export type RelacionPersona = 'trabajo_conmigo' | 'familiar' | 'amigo'
+
+/** Respuesta de una de las tres personas a «¿Para qué me buscarías si tuvieras un problema?» (OT-16, libro p. 25). */
+export interface RespuestaPersona extends Base {
+  usuario_id: string
+  relacion: RelacionPersona
+  nombre: string | null
+  respuesta: string
+}
+
 export interface ChecklistItem extends Base {
   paso_id: string
   texto: string

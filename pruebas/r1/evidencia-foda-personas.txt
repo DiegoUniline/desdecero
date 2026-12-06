@@ -1,0 +1,17 @@
+Pruebas 012–013 FODA y tres personas · BD local PG16 nueva (001–011 + 10_pruebas_r1 + 49_prep) · 2026-12-06
+OK FODA escrito pasó a frases, sin borrar el texto; «para qué me buscan» no se asigna a nadie
+OK respuesta de una persona y fortaleza «me lo dijeron otros»
+OK una respuesta activa por persona (trabajó contigo / familiar / amigo)
+OK relación fuera del libro rechazada
+OK respuesta vacía rechazada
+OK misma frase en el cuadrante no se duplica
+OK frase vacía rechazada
+OK cuadrante fuera del FODA rechazado
+OK Ana no puede escribir en el FODA de Beto (RLS)
+OK Ana no puede escribir respuestas de Beto (RLS)
+OK no se puede borrar (sin política DELETE)
+OK archivar una respuesta permite volver a capturarla
+OK auditoría: created_by del alumno
+OK Beto no ve ni cambia el FODA ni las respuestas de Ana
+OK sin sesión no se puede leer
+Local: 15/15. Remoto: pendiente de CONFIRMO.

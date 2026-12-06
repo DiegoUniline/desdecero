@@ -24,7 +24,7 @@
       {
         "id": "cuaderno_ce",
         "nombre": "Cuaderno · Conócete y Escucha (pasos 1–5)",
-        "estado": "cerrado",
+        "estado": "reabierto",
         "depende_de": []
       },
       {
@@ -1381,6 +1381,101 @@
         }
       ],
       "unicos": []
+    },
+    "foda_personal": {
+      "entidad": "foda_personal",
+      "modulo": "cuaderno_ce",
+      "estado": "aprobada",
+      "origen": "dueño",
+      "campos": [
+        {
+          "nombre": "usuario_id",
+          "tipo": "referencia",
+          "obligatorio": true,
+          "por_que": "Dueño de la frase; del alumno como su perfil (D-018)",
+          "fuente": "dueño",
+          "estado": "aprobado",
+          "ref": "usuarios"
+        },
+        {
+          "nombre": "cuadrante",
+          "tipo": "lista",
+          "obligatorio": true,
+          "por_que": "Libro p. 25: cuatro cuadrantes del FODA personal",
+          "fuente": "dueño",
+          "estado": "aprobado",
+          "valores": [
+            "fortaleza",
+            "debilidad",
+            "oportunidad",
+            "amenaza"
+          ]
+        },
+        {
+          "nombre": "frase",
+          "tipo": "texto",
+          "obligatorio": true,
+          "por_que": "Libro p. 26: frase concreta; p. 30 al menos tres por cuadrante",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        },
+        {
+          "nombre": "me_lo_dijeron_otros",
+          "tipo": "si_no",
+          "obligatorio": false,
+          "por_que": "Libro p. 30: al menos una fortaleza vino de lo que te dijeron otros",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        }
+      ],
+      "unicos": []
+    },
+    "respuestas_personas": {
+      "entidad": "respuestas_personas",
+      "modulo": "cuaderno_ce",
+      "estado": "aprobada",
+      "origen": "dueño",
+      "campos": [
+        {
+          "nombre": "usuario_id",
+          "tipo": "referencia",
+          "obligatorio": true,
+          "por_que": "Dueño de la respuesta; del alumno como su perfil (D-018)",
+          "fuente": "dueño",
+          "estado": "aprobado",
+          "ref": "usuarios"
+        },
+        {
+          "nombre": "relacion",
+          "tipo": "lista",
+          "obligatorio": true,
+          "por_que": "Libro p. 25: alguien que trabajó contigo, un familiar y un amigo",
+          "fuente": "dueño",
+          "estado": "aprobado",
+          "valores": [
+            "trabajo_conmigo",
+            "familiar",
+            "amigo"
+          ]
+        },
+        {
+          "nombre": "nombre",
+          "tipo": "texto",
+          "obligatorio": false,
+          "por_que": "Quién respondió, para ubicarlo (opcional)",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        },
+        {
+          "nombre": "respuesta",
+          "tipo": "texto_largo",
+          "obligatorio": true,
+          "por_que": "Libro p. 25 y p. 30: su respuesta a ¿para qué me buscarías?",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        }
+      ],
+      "unicos": []
     }
   },
   "pendientes": [],
@@ -2632,6 +2727,90 @@
       "modulo": "cuaderno_ce",
       "texto": "Módulo cuaderno_ce cerrado: perfiles_emprendedor, usuarios, ideas, proyectos, usuarios_objetivo, dolores, entrevistas, entrevista_dolores, competidores, criterios_comparacion, calificaciones_competencia, pasos_metodo, ejemplos_paso, checklist_items, avance_pasos, avance_checklist, habilidades, guia_pasos",
       "origen": "dueño"
+    },
+    {
+      "id": "D-179",
+      "fecha": "2026-12-06",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla nueva foda_personal (foda_personal) — Libro p. 25: FODA personal en frases; p. 30 al menos tres por cuadrante (OT-16)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-180",
+      "fecha": "2026-12-06",
+      "modulo": "cuaderno_ce",
+      "texto": "foda_personal: agregar usuario_id (referencia) — Dueño de la frase; del alumno como su perfil (D-018)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-181",
+      "fecha": "2026-12-06",
+      "modulo": "cuaderno_ce",
+      "texto": "foda_personal: agregar cuadrante (lista) — Libro p. 25: cuatro cuadrantes del FODA personal",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-182",
+      "fecha": "2026-12-06",
+      "modulo": "cuaderno_ce",
+      "texto": "foda_personal: agregar frase (texto) — Libro p. 26: frase concreta; p. 30 al menos tres por cuadrante",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-183",
+      "fecha": "2026-12-06",
+      "modulo": "cuaderno_ce",
+      "texto": "foda_personal: agregar me_lo_dijeron_otros (si_no) — Libro p. 30: al menos una fortaleza vino de lo que te dijeron otros",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-184",
+      "fecha": "2026-12-06",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla nueva respuestas_personas (respuestas_personas) — Libro p. 25: pregúntale a tres personas ¿para qué me buscarías? (OT-16)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-185",
+      "fecha": "2026-12-06",
+      "modulo": "cuaderno_ce",
+      "texto": "respuestas_personas: agregar usuario_id (referencia) — Dueño de la respuesta; del alumno como su perfil (D-018)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-186",
+      "fecha": "2026-12-06",
+      "modulo": "cuaderno_ce",
+      "texto": "respuestas_personas: agregar relacion (lista) — Libro p. 25: alguien que trabajó contigo, un familiar y un amigo",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-187",
+      "fecha": "2026-12-06",
+      "modulo": "cuaderno_ce",
+      "texto": "respuestas_personas: agregar nombre (texto) — Quién respondió, para ubicarlo (opcional)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-188",
+      "fecha": "2026-12-06",
+      "modulo": "cuaderno_ce",
+      "texto": "respuestas_personas: agregar respuesta (texto_largo) — Libro p. 25 y p. 30: su respuesta a ¿para qué me buscarías?",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-189",
+      "fecha": "2026-12-06",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla foda_personal aprobada (4 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-190",
+      "fecha": "2026-12-06",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla respuestas_personas aprobada (4 campos)",
+      "origen": "dueño"
     }
   ],
   "recetas_aplicadas": [],
@@ -2785,7 +2964,17 @@
     "guia_pasos.seccion",
     "guia_pasos.orden",
     "guia_pasos.texto",
-    "guia_pasos.pagina"
+    "guia_pasos.pagina",
+    "foda_personal",
+    "foda_personal.usuario_id",
+    "foda_personal.cuadrante",
+    "foda_personal.frase",
+    "foda_personal.me_lo_dijeron_otros",
+    "respuestas_personas",
+    "respuestas_personas.usuario_id",
+    "respuestas_personas.relacion",
+    "respuestas_personas.nombre",
+    "respuestas_personas.respuesta"
   ],
   "migraciones": [
     {
@@ -2808,13 +2997,20 @@
       "archivo": "migraciones/003_009_r1_guia_libro.sql",
       "fecha": "2026-12-06",
       "elementos": 8
+    },
+    {
+      "numero": "004",
+      "nombre": "r1_foda_personas",
+      "archivo": "migraciones/004_r1_foda_personas.sql",
+      "fecha": "2026-12-06",
+      "elementos": 10
     }
   ],
   "contadores": {
-    "decision": 178,
+    "decision": 190,
     "pendiente": 0,
     "regla": 0,
-    "historial": 193
+    "historial": 206
   },
   "historial": [
     {
@@ -5372,6 +5568,172 @@
       "comando": "migracion",
       "args": {
         "nombre": "009_r1_guia_libro"
+      }
+    },
+    {
+      "n": 194,
+      "fecha": "2026-12-06",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "foda_personal",
+        "entidad": "foda_personal",
+        "modulo": "cuaderno_ce",
+        "por_que": "Libro p. 25: FODA personal en frases; p. 30 al menos tres por cuadrante (OT-16)"
+      }
+    },
+    {
+      "n": 195,
+      "fecha": "2026-12-06",
+      "comando": "agregar",
+      "args": {
+        "tabla": "foda_personal",
+        "campo": "usuario_id",
+        "tipo": "referencia",
+        "obligatorio": true,
+        "por_que": "Dueño de la frase; del alumno como su perfil (D-018)",
+        "ref": "usuarios",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 196,
+      "fecha": "2026-12-06",
+      "comando": "agregar",
+      "args": {
+        "tabla": "foda_personal",
+        "campo": "cuadrante",
+        "tipo": "lista",
+        "obligatorio": true,
+        "por_que": "Libro p. 25: cuatro cuadrantes del FODA personal",
+        "ref": null,
+        "de": null,
+        "valores": "fortaleza,debilidad,oportunidad,amenaza"
+      }
+    },
+    {
+      "n": 197,
+      "fecha": "2026-12-06",
+      "comando": "agregar",
+      "args": {
+        "tabla": "foda_personal",
+        "campo": "frase",
+        "tipo": "texto",
+        "obligatorio": true,
+        "por_que": "Libro p. 26: frase concreta; p. 30 al menos tres por cuadrante",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 198,
+      "fecha": "2026-12-06",
+      "comando": "agregar",
+      "args": {
+        "tabla": "foda_personal",
+        "campo": "me_lo_dijeron_otros",
+        "tipo": "si_no",
+        "obligatorio": false,
+        "por_que": "Libro p. 30: al menos una fortaleza vino de lo que te dijeron otros",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 199,
+      "fecha": "2026-12-06",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "respuestas_personas",
+        "entidad": "respuestas_personas",
+        "modulo": "cuaderno_ce",
+        "por_que": "Libro p. 25: pregúntale a tres personas ¿para qué me buscarías? (OT-16)"
+      }
+    },
+    {
+      "n": 200,
+      "fecha": "2026-12-06",
+      "comando": "agregar",
+      "args": {
+        "tabla": "respuestas_personas",
+        "campo": "usuario_id",
+        "tipo": "referencia",
+        "obligatorio": true,
+        "por_que": "Dueño de la respuesta; del alumno como su perfil (D-018)",
+        "ref": "usuarios",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 201,
+      "fecha": "2026-12-06",
+      "comando": "agregar",
+      "args": {
+        "tabla": "respuestas_personas",
+        "campo": "relacion",
+        "tipo": "lista",
+        "obligatorio": true,
+        "por_que": "Libro p. 25: alguien que trabajó contigo, un familiar y un amigo",
+        "ref": null,
+        "de": null,
+        "valores": "trabajo_conmigo,familiar,amigo"
+      }
+    },
+    {
+      "n": 202,
+      "fecha": "2026-12-06",
+      "comando": "agregar",
+      "args": {
+        "tabla": "respuestas_personas",
+        "campo": "nombre",
+        "tipo": "texto",
+        "obligatorio": false,
+        "por_que": "Quién respondió, para ubicarlo (opcional)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 203,
+      "fecha": "2026-12-06",
+      "comando": "agregar",
+      "args": {
+        "tabla": "respuestas_personas",
+        "campo": "respuesta",
+        "tipo": "texto_largo",
+        "obligatorio": true,
+        "por_que": "Libro p. 25 y p. 30: su respuesta a ¿para qué me buscarías?",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 204,
+      "fecha": "2026-12-06",
+      "comando": "aprobar",
+      "args": {
+        "tabla": "foda_personal"
+      }
+    },
+    {
+      "n": 205,
+      "fecha": "2026-12-06",
+      "comando": "aprobar",
+      "args": {
+        "tabla": "respuestas_personas"
+      }
+    },
+    {
+      "n": 206,
+      "fecha": "2026-12-06",
+      "comando": "migracion",
+      "args": {
+        "nombre": "r1_foda_personas"
       }
     }
   ]

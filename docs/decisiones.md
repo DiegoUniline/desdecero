@@ -236,3 +236,17 @@ OT-14 terminada: 22/22 comprobaciones en navegador.
 **Origen:** reporte del dueño con captura del Paso 3; eligió «Plegables» (sobre «siempre visibles» y «solo crecer en tabla»).
 **Afecta:** ControlGuardado, Tres Sí, Pasos 2, 3 y 5 (OT-15); INC-002.
 
+### D-048 · cuaderno_ce · 2026-12-06
+**Decisión:** El FODA personal y «Pregúntale a tres personas» del Paso 1 pasan a filas.
+- **Tablas** (cerebro D-189/D-190):
+  - `foda_personal`: cuadrante, frase, me lo dijeron otros;
+  - `respuestas_personas`: una por persona que nombra el libro (trabajó contigo / familiar / amigo).
+- **Pantalla:** «Pasar a fortalezas» conecta ambas (p. 30: al menos una fortaleza vino de lo que te dijeron otros). Las 3 habilidades más fuertes se sugieren como fortalezas.
+- **Lo ya escrito:**
+  - el FODA pasa a frases;
+  - el «para qué me buscan» anterior no se asigna a nadie: el alumno elige de quién es;
+  - las columnas viejas quedan como respaldo.
+
+**Origen:** «OK OT-16».
+**Afecta:** Paso 1, migraciones 012–013 (pendientes de CONFIRMO).
+
