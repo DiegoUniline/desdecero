@@ -24,7 +24,7 @@
       {
         "id": "cuaderno_ce",
         "nombre": "Cuaderno · Conócete y Escucha (pasos 1–5)",
-        "estado": "cerrado",
+        "estado": "reabierto",
         "depende_de": []
       },
       {
@@ -1255,6 +1255,60 @@
         }
       ],
       "unicos": []
+    },
+    "habilidades": {
+      "entidad": "habilidad",
+      "modulo": "cuaderno_ce",
+      "estado": "propuesta",
+      "origen": "dueño",
+      "campos": [
+        {
+          "nombre": "usuario_id",
+          "tipo": "referencia",
+          "obligatorio": true,
+          "por_que": "Dueño de la habilidad; del alumno como su perfil (D-018)",
+          "fuente": "dueño",
+          "estado": "propuesto",
+          "ref": "usuarios"
+        },
+        {
+          "nombre": "tipo",
+          "tipo": "lista",
+          "obligatorio": true,
+          "por_que": "Libro p. 24–25: dos columnas, técnicas y personales",
+          "fuente": "dueño",
+          "estado": "propuesto",
+          "valores": [
+            "tecnica",
+            "personal"
+          ]
+        },
+        {
+          "nombre": "habilidad",
+          "tipo": "texto",
+          "obligatorio": true,
+          "por_que": "La habilidad, escrita sin filtrar (libro p. 24)",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "nivel",
+          "tipo": "entero",
+          "obligatorio": false,
+          "por_que": "1 a 5, qué tan bueno soy (P-040, escala del libro p. 41); agregado de la app, no del libro",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "me_lo_dijeron_otros",
+          "tipo": "si_no",
+          "obligatorio": false,
+          "por_que": "💡 PROPUESTO: libro p. 30, al menos una fortaleza vino de lo que te dijeron otros",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        }
+      ],
+      "unicos": []
     }
   },
   "pendientes": [],
@@ -2373,6 +2427,48 @@
       "modulo": "cuaderno_ce",
       "texto": "Módulo cuaderno_ce cerrado: perfiles_emprendedor, usuarios, ideas, proyectos, usuarios_objetivo, dolores, entrevistas, entrevista_dolores, competidores, criterios_comparacion, calificaciones_competencia, pasos_metodo, ejemplos_paso, checklist_items, avance_pasos, avance_checklist",
       "origen": "dueño"
+    },
+    {
+      "id": "D-160",
+      "fecha": "2026-12-06",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla nueva habilidades (habilidad) — Paso 1: lista de habilidades, escribir + Enter y calificar (P-040)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-161",
+      "fecha": "2026-12-06",
+      "modulo": "cuaderno_ce",
+      "texto": "habilidades: agregar usuario_id (referencia) — Dueño de la habilidad; del alumno como su perfil (D-018)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-162",
+      "fecha": "2026-12-06",
+      "modulo": "cuaderno_ce",
+      "texto": "habilidades: agregar tipo (lista) — Libro p. 24–25: dos columnas, técnicas y personales",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-163",
+      "fecha": "2026-12-06",
+      "modulo": "cuaderno_ce",
+      "texto": "habilidades: agregar habilidad (texto) — La habilidad, escrita sin filtrar (libro p. 24)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-164",
+      "fecha": "2026-12-06",
+      "modulo": "cuaderno_ce",
+      "texto": "habilidades: agregar nivel (entero) — 1 a 5, qué tan bueno soy (P-040, escala del libro p. 41); agregado de la app, no del libro",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-165",
+      "fecha": "2026-12-06",
+      "modulo": "cuaderno_ce",
+      "texto": "habilidades: agregar me_lo_dijeron_otros (si_no) — 💡 PROPUESTO: libro p. 30, al menos una fortaleza vino de lo que te dijeron otros",
+      "origen": "dueño"
     }
   ],
   "recetas_aplicadas": [],
@@ -2524,10 +2620,10 @@
     }
   ],
   "contadores": {
-    "decision": 159,
+    "decision": 165,
     "pendiente": 0,
     "regla": 0,
-    "historial": 172
+    "historial": 178
   },
   "historial": [
     {
@@ -4827,6 +4923,92 @@
       "comando": "migracion",
       "args": {
         "nombre": "r1_cuaderno_ce"
+      }
+    },
+    {
+      "n": 173,
+      "fecha": "2026-12-06",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "habilidades",
+        "entidad": "habilidad",
+        "modulo": "cuaderno_ce",
+        "por_que": "Paso 1: lista de habilidades, escribir + Enter y calificar (P-040)"
+      }
+    },
+    {
+      "n": 174,
+      "fecha": "2026-12-06",
+      "comando": "agregar",
+      "args": {
+        "tabla": "habilidades",
+        "campo": "usuario_id",
+        "tipo": "referencia",
+        "obligatorio": true,
+        "por_que": "Dueño de la habilidad; del alumno como su perfil (D-018)",
+        "ref": "usuarios",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 175,
+      "fecha": "2026-12-06",
+      "comando": "agregar",
+      "args": {
+        "tabla": "habilidades",
+        "campo": "tipo",
+        "tipo": "lista",
+        "obligatorio": true,
+        "por_que": "Libro p. 24–25: dos columnas, técnicas y personales",
+        "ref": null,
+        "de": null,
+        "valores": "tecnica,personal"
+      }
+    },
+    {
+      "n": 176,
+      "fecha": "2026-12-06",
+      "comando": "agregar",
+      "args": {
+        "tabla": "habilidades",
+        "campo": "habilidad",
+        "tipo": "texto",
+        "obligatorio": true,
+        "por_que": "La habilidad, escrita sin filtrar (libro p. 24)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 177,
+      "fecha": "2026-12-06",
+      "comando": "agregar",
+      "args": {
+        "tabla": "habilidades",
+        "campo": "nivel",
+        "tipo": "entero",
+        "obligatorio": false,
+        "por_que": "1 a 5, qué tan bueno soy (P-040, escala del libro p. 41); agregado de la app, no del libro",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 178,
+      "fecha": "2026-12-06",
+      "comando": "agregar",
+      "args": {
+        "tabla": "habilidades",
+        "campo": "me_lo_dijeron_otros",
+        "tipo": "si_no",
+        "obligatorio": false,
+        "por_que": "💡 PROPUESTO: libro p. 30, al menos una fortaleza vino de lo que te dijeron otros",
+        "ref": null,
+        "de": null,
+        "valores": null
       }
     }
   ]

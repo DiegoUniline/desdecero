@@ -200,3 +200,8 @@
 **Decisión:** Dentro de la app va solo lo necesario para trabajar cada paso, literal del libro y con su página: la pregunta del paso, «Cómo se hace», la herramienta, «Tu ejercicio» y «Sabes que terminaste cuando…». Los casos (Carlos, Fernanda), errores comunes, tips y el texto para IA solo se citan con su página («ver p. 26»): el libro sigue siendo necesario. Se corrigen los textos no literales (pregunta del paso, «idea clave») y la lectura de puntos de dolor según p. 41 (16 o más / menos de 9).
 **Origen:** el dueño eligió «A (solo instrucciones y páginas, el libro sigue siendo necesario)».
 **Afecta:** pasos_metodo (contenido), pantallas de los pasos 1–5, lecturaDolor.
+
+### D-044 · cuaderno_ce · 2026-12-06
+**Decisión:** Las habilidades del Paso 1 pasan a ser una lista (técnicas y personales): se escribe, Enter, se agrega y se califica de 1 a 5 (misma escala que el libro usa en p. 41 y p. 57). La calificación es un agregado de la app, no del libro, y se rotula así. Tabla nueva `habilidades` (cerebro D-160…D-165), propuesta: espera aprobación del dueño y CONFIRMO para la migración. Lo ya escrito en los textos actuales se pasa a la lista sin borrar las columnas.
+**Origen:** P-040.
+**Afecta:** R1 (módulo cuaderno_ce reabierto), Paso 1, perfiles_emprendedor (habilidades_tecnicas/personales quedan como respaldo).
