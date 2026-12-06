@@ -7,10 +7,11 @@
 - **Paso:** Vuelta 3 · R1 · Construcción (desarrollador)
 - **Rebanada en curso:** R1 (cuaderno_ce)
 - **Módulo en curso:** cuaderno_ce (pasos 1–5)
-- **Última pregunta:** — (ninguna abierta)
+- **Última pregunta:** P-040 (calificar habilidades: 1–5 o 0–100) · P-041 (estilo visual, espera si quiere muestra)
 - **Siguiente paso exacto:** OT-13 en manos del dueño: crear el Worker en Cloudflare con build `cd app && npm ci && npm run build` y deploy `npx wrangler deploy`, rama `claude/wonderful-hamilton-vdkez1`; luego poner la URL del sitio en Supabase (Site URL y Redirect URLs). Índices duplicados ✅ (006). Pendientes: correo propio antes de lanzar, OT-M celular.
 
 ## Decisiones recientes (últimas 10)
+- D-043 En la app solo instrucciones literales con página; el libro sigue siendo necesario
 - D-042 OT-04…OT-12 de corrido
 - D-041 R1 solo web; celular después (OT-M)
 - D-040 Confirmar correo antes de entrar

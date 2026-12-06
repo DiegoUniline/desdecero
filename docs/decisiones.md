@@ -195,3 +195,8 @@
 ### D-042 · proceso · 2026-12-06
 **Decisión:** Las órdenes OT-04 a OT-12 de R1 se construyen de corrido (solo web, D-041), sin OK por orden; al final se muestran con capturas y pruebas. Se detiene solo ante decisiones de negocio o acciones que requieren CONFIRMO.
 **Origen:** el dueño eligió «De corrido» (pregunta de avance, 2026-12-06).
+
+### D-043 · contenido · 2026-12-06
+**Decisión:** Dentro de la app va solo lo necesario para trabajar cada paso, literal del libro y con su página: la pregunta del paso, «Cómo se hace», la herramienta, «Tu ejercicio» y «Sabes que terminaste cuando…». Los casos (Carlos, Fernanda), errores comunes, tips y el texto para IA solo se citan con su página («ver p. 26»): el libro sigue siendo necesario. Se corrigen los textos no literales (pregunta del paso, «idea clave») y la lectura de puntos de dolor según p. 41 (16 o más / menos de 9).
+**Origen:** el dueño eligió «A (solo instrucciones y páginas, el libro sigue siendo necesario)».
+**Afecta:** pasos_metodo (contenido), pantallas de los pasos 1–5, lecturaDolor.

@@ -232,3 +232,11 @@ El dueño: «el mock sigue feo, no es literal blanco y negro; quiero colores lim
 
 ### P-039 · acceso · 2026-12-05 · ✅ RESPONDIDA: «Sí, confirmar correo» → D-040
 ¿El alumno debe confirmar su correo (clic en un enlace) antes de entrar? Opciones: A) Sí (recomendado: evita cuentas con correos falsos o ajenos) · B) No, entra directo. Nota: el correo gratuito de Supabase envía muy pocos mensajes por hora; para operar con alumnos reales se necesita un servicio de correo propio (p. ej. Resend) — se configura antes de lanzar.
+
+### P-040 · cuaderno_ce · 2026-12-06 · ❓ ABIERTA
+El dueño: «Habilidades técnicas… mejor escribir una, dar Enter y se agregue, y luego calificarlas; que sea fácil e intuitivo y que casi todo salga con números (estás muy hábil en esto, tienes 100)». Hoy las habilidades son un texto libre en el perfil. Cambiarlo es una tabla nueva (lista de habilidades por alumno) → cambia R1 aprobado: pasa por arquitecto + cerebro + migración con CONFIRMO.
+Nota: el libro no califica habilidades (p. 24–25); solo usa escalas 1–5 en dolores (p. 41) y bien/regular/mal o 1–5 en competencia (p. 57). Una calificación de habilidades sería 💡 PROPUESTO de la app, no del libro.
+**Pregunta:** ¿Cómo se califica cada habilidad? A) 1 a 5, la misma escala que usa el libro (recomendado) · B) un puntaje 0–100 (la fórmula la tendría que definir el dueño; el libro no la da).
+
+### P-041 · diseño · 2026-12-06 · ❓ ABIERTA
+El dueño compartió la portada de «Generación de modelos de negocio» (estilo dibujo a mano) como referencia. Recomendación: no copiar esa identidad (es de otro libro, se lee mal en pantalla); usar la del propio libro Desde Cero (crema, verde petróleo, naranja, Montserrat + Lora) y un «lienzo» resumen del proyecto. Ojo: en P-038 el dueño pidió «no libro literal» y descartó la variante cálida. Pendiente: muestra lado a lado si el dueño la pide.
