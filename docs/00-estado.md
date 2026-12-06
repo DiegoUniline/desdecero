@@ -8,7 +8,7 @@
 - **Rebanada en curso:** R1 (cuaderno_ce)
 - **Módulo en curso:** cuaderno_ce (pasos 1–5)
 - **Última pregunta:** — (ninguna abierta)
-- **Siguiente paso exacto:** OT-04…OT-12 ✅ (cuaderno web pasos 1–5). Sigue OT-13: el dueño despliega en Cloudflare Pages y pone en Supabase la URL del sitio (Site URL y Redirect URLs). Pendientes: índices duplicados (CONFIRMO), correo propio antes de lanzar, OT-M celular.
+- **Siguiente paso exacto:** OT-13 en manos del dueño: crear el Worker en Cloudflare con build `cd app && npm ci && npm run build` y deploy `npx wrangler deploy`, rama `claude/wonderful-hamilton-vdkez1`; luego poner la URL del sitio en Supabase (Site URL y Redirect URLs). Índices duplicados ✅ (006). Pendientes: correo propio antes de lanzar, OT-M celular.
 
 ## Decisiones recientes (últimas 10)
 - D-042 OT-04…OT-12 de corrido

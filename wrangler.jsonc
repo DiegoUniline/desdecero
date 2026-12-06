@@ -1,0 +1,10 @@
+// Cloudflare Workers (OT-13): publica la app ya compilada de app/dist.
+// «single-page-application»: cualquier ruta (/proyecto/…/paso/3) abre index.html y React decide la pantalla.
+{
+  "name": "desdecero",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./app/dist",
+    "not_found_handling": "single-page-application"
+  }
+}

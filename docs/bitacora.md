@@ -50,3 +50,4 @@
 - 2026-12-06 · desarrollador · D-041: R1 solo web por ahora, celular después (OT-M)
 - 2026-12-06 · desarrollador · D-042: OT-04…OT-12 de corrido (elección del dueño)
 - 2026-12-06 · desarrollador · OT-04…OT-12 terminadas (web): marco, pasos 1–5, Tres Sí, Mis proyectos, listas y terminar/reabrir · 15/15 e2e contra Supabase real + 35 unitarias · alumno de prueba borrado · sigue OT-13 Cloudflare (dueño)
+- 2026-12-06 · desarrollador · CONFIRMO quitar indices duplicados · migración 006 aplicada en Supabase (ix_ideas_usuario, ix_avance_pasos_proyecto) · OT-13 preparada: wrangler.jsonc (Workers, modo SPA) + app/.env.production con datos públicos; revisión de wrangler OK
