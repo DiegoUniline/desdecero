@@ -54,3 +54,5 @@
 - 2026-12-06 · arquitecto · Cloudflare publicado por el dueño (desdecero.diego-leon.workers.dev), entró con su usuario · revisión libro vs app (pasos 1–5): textos no literales y umbral de dolor mal (p. 41) · D-043 (opción A) · P-040 habilidades como lista calificada · P-041 estilo visual
 - 2026-12-06 · desarrollador · CONFIRMO habilidades: 007+008 aplicadas, 7/7 remoto · corrección: pregunta e idea clave SÍ eran literales (p. «En pocas palabras») · OT-14 propuesta + tabla guia_pasos en cerebro (propuesta)
 - 2026-12-06 · desarrollador · OK OT-14 · guia_pasos aprobada (cerebro) · 92 renglones extraídos del PDF, 102/102 literales · INC-001 (dolor 16/9, RED→GREEN) · pantallas: guía por paso, habilidades por filas, top 3, uno o dos grupos · espera CONFIRMO 009–011
+- 2026-12-06 · desarrollador · CONFIRMO guía: 009–011 en Supabase · huella remota = verificada · 102/102 literales · permisos 6/6 · D-046 · OT-14 terminada (22/22 e2e)
+- 2026-12-06 · desarrollador · reporte del dueño: texto cortado en tablas · análisis (5 tablas, 4 afectadas) · eligió «Plegables» para Paso 3 · OT-15 terminada · INC-002 (caja no se medía al angostarse la columna) RED→GREEN · D-047

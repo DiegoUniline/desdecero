@@ -1,3 +1,5 @@
+import { useState } from 'react'
+import { ChevronDown, ChevronRight } from 'lucide-react'
 import { useFilas } from '../datos/useFilas'
 import type { Dolor, Proyecto, UsuarioObjetivo } from '../datos/tipos'
 import { lecturaDolor } from '../lib/progreso'
@@ -44,36 +46,19 @@ export function Paso3({ proyecto }: { proyecto: Proyecto }) {
             <table className="tabla-ed">
               <thead>
                 <tr>
-                  <th style={{ width: '20%' }}>Dolor</th>
-                  <th>¿Qué le pasa por eso?</th>
-                  <th>¿Qué ya intentó?</th>
-                  <th>¿Cuánto le cuesta?</th>
-                  <th title="1 = casi nunca · 5 = todos los días">Frecuencia (1–5)</th>
-                  <th title="1 = molestia · 5 = le quita el sueño">Intensidad (1–5)</th>
+                  <th className="acciones"><span className="sr-only">Detalles</span></th>
+                  <th style={{ width: '36%' }}>Dolor</th>
+                  <th style={{ width: '13%', whiteSpace: 'nowrap' }} title="1 = casi nunca · 5 = todos los días">Frecuencia (1–5)</th>
+                  <th style={{ width: '13%', whiteSpace: 'nowrap' }} title="1 = molestia · 5 = le quita el sueño">Intensidad (1–5)</th>
                   <th>Puntos</th>
                   <th>¿Validar?</th>
                   <th className="acciones"><span className="sr-only">Acciones</span></th>
                 </tr>
               </thead>
               <tbody>
-                {suyos.map((d) => {
-                  const lectura = lecturaDolor(d.puntos)
-                  return (
-                    <tr key={d.id}>
-                      <td><ControlGuardado tipo="texto" etiqueta="Dolor" etiquetaOculta obligatorio valor={d.dolor} alGuardar={guardar(d, 'dolor')} /></td>
-                      <td><ControlGuardado tipo="texto" etiqueta="¿Qué le pasa por eso?" etiquetaOculta valor={d.consecuencia} alGuardar={guardar(d, 'consecuencia')} /></td>
-                      <td><ControlGuardado tipo="texto" etiqueta="¿Qué ya intentó?" etiquetaOculta valor={d.lo_que_ya_intento} alGuardar={guardar(d, 'lo_que_ya_intento')} /></td>
-                      <td><ControlGuardado tipo="texto" etiqueta="¿Cuánto le cuesta?" etiquetaOculta valor={d.cuanto_le_cuesta} alGuardar={guardar(d, 'cuanto_le_cuesta')} /></td>
-                      <td><ControlGuardado tipo="entero" etiqueta="Frecuencia" etiquetaOculta min={1} max={5} valor={d.frecuencia} alGuardar={guardar(d, 'frecuencia')} /></td>
-                      <td><ControlGuardado tipo="entero" etiqueta="Intensidad" etiquetaOculta min={1} max={5} valor={d.intensidad} alGuardar={guardar(d, 'intensidad')} /></td>
-                      <td>
-                        <span className="puntos">{d.puntos ?? '—'}</span> {lectura && <Chip tono={lectura.tono}>{lectura.texto}</Chip>}
-                      </td>
-                      <td><ControlGuardado tipo="opciones" etiqueta="¿Validar?" etiquetaOculta opciones={SI_NO} valor={aSiNo(d.para_validar)} alGuardar={(v) => guardar(d, 'para_validar')(deSiNo(v))} /></td>
-                      <td className="acciones"><BotonArchivar que={`el dolor «${d.dolor}»`} alArchivar={() => dolores.archivar(d.id)} /></td>
-                    </tr>
-                  )
-                })}
+                {suyos.map((d) => (
+                  <FilaDolor key={d.id} d={d} guardar={guardar} alArchivar={() => dolores.archivar(d.id)} />
+                ))}
               </tbody>
             </table>
             <div className="tabla-ed__pie">
@@ -92,5 +77,54 @@ export function Paso3({ proyecto }: { proyecto: Proyecto }) {
         Califica cada dolor del 1 al 5 en frecuencia (¿cada cuánto pasa?) e intensidad (¿cuánto le cuesta cuando pasa?). Multiplica: el resultado va de 1 a 25. Una puntuación de 16 o más suele indicar un dolor por el que la gente paga. Debajo de 9, casi siempre es una molestia que se tolera. <span className="guia__pag">p. 41</span>
       </p>
     </PlantillaPaso>
+  )
+}
+
+const DETALLES = [
+  ['consecuencia', '¿Qué le pasa por eso?', 'En sus palabras y con una consecuencia concreta (p. 41).'],
+  ['lo_que_ya_intento', '¿Qué ya intentó?', 'Si lo han intentado varias veces sin éxito, ahí hay oportunidad (p. 41).'],
+  ['cuanto_le_cuesta', '¿Cuánto le cuesta?', '¿Cuánto le cuesta cuando pasa? (p. 41)'],
+] as const
+
+/** Un dolor: renglón con lo que se compara (dolor y números) y, al abrirlo, sus tres detalles a lo ancho (OT-15). */
+function FilaDolor({ d, guardar, alArchivar }: { d: Dolor; guardar: (d: Dolor, campo: keyof Dolor) => (v: unknown) => Promise<void>; alArchivar: () => Promise<unknown> }) {
+  const llenos = DETALLES.filter(([c]) => (d[c] ?? '').toString().trim()).length
+  // Recién agregado (sin detalles) se abre para invitar a llenarlo; con detalles, cerrado para comparar.
+  const [abierto, setAbierto] = useState(llenos === 0)
+  const lectura = lecturaDolor(d.puntos)
+  const idDetalle = `detalle-${d.id}`
+  return (
+    <>
+      <tr className={abierto ? 'fila--abierta' : undefined}>
+        <td className="acciones">
+          <button type="button" className="icono-btn icono-btn--neutro" aria-expanded={abierto} aria-controls={idDetalle} aria-label={`${abierto ? 'Cerrar' : 'Abrir'} detalles de «${d.dolor}»`} onClick={() => setAbierto(!abierto)}>
+            {abierto ? <ChevronDown size={16} aria-hidden /> : <ChevronRight size={16} aria-hidden />}
+          </button>
+        </td>
+        <td>
+          <ControlGuardado tipo="area" crece etiqueta="Dolor" etiquetaOculta obligatorio valor={d.dolor} alGuardar={guardar(d, 'dolor')} />
+          {!abierto && <button type="button" className="detalle-conteo" onClick={() => setAbierto(true)}>Detalles: {llenos} de 3</button>}
+        </td>
+        <td><ControlGuardado tipo="entero" etiqueta="Frecuencia" etiquetaOculta min={1} max={5} valor={d.frecuencia} alGuardar={guardar(d, 'frecuencia')} /></td>
+        <td><ControlGuardado tipo="entero" etiqueta="Intensidad" etiquetaOculta min={1} max={5} valor={d.intensidad} alGuardar={guardar(d, 'intensidad')} /></td>
+        <td>
+          <span className="puntos">{d.puntos ?? '—'}</span> {lectura && <Chip tono={lectura.tono}>{lectura.texto}</Chip>}
+        </td>
+        <td><ControlGuardado tipo="opciones" etiqueta="¿Validar?" etiquetaOculta opciones={SI_NO} valor={aSiNo(d.para_validar)} alGuardar={(v) => guardar(d, 'para_validar')(deSiNo(v))} /></td>
+        <td className="acciones"><BotonArchivar que={`el dolor «${d.dolor}»`} alArchivar={alArchivar} /></td>
+      </tr>
+      {abierto && (
+        <tr className="fila-detalle" id={idDetalle}>
+          <td />
+          <td colSpan={6}>
+            <div className="rejilla-3">
+              {DETALLES.map(([campo, etiqueta, ayuda]) => (
+                <ControlGuardado key={campo} tipo="area" crece etiqueta={etiqueta} ayuda={ayuda} valor={d[campo]} alGuardar={guardar(d, campo)} />
+              ))}
+            </div>
+          </td>
+        </tr>
+      )}
+    </>
   )
 }

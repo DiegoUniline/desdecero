@@ -168,7 +168,7 @@ function TablaComparativa({ criterios, competidores, alEditar, alAgregarCriterio
           {criterios.filas.map((cr) => (
             <tr key={cr.id}>
               <td>
-                <ControlGuardado tipo="texto" etiqueta="Criterio" etiquetaOculta obligatorio valor={cr.criterio} alGuardar={async (v) => { await alEditar(); await criterios.actualizar(cr.id, { criterio: v as string }) }} />
+                <ControlGuardado tipo="area" crece etiqueta="Criterio" etiquetaOculta obligatorio valor={cr.criterio} alGuardar={async (v) => { await alEditar(); await criterios.actualizar(cr.id, { criterio: v as string }) }} />
               </td>
               {competidores.map((c) => (
                 <td key={c.id}>
@@ -176,7 +176,7 @@ function TablaComparativa({ criterios, competidores, alEditar, alAgregarCriterio
                 </td>
               ))}
               <td>
-                <ControlGuardado tipo="texto" etiqueta={`Mi oferta en ${cr.criterio}`} etiquetaOculta valor={cr.mi_oferta} alGuardar={async (v) => { await alEditar(); await criterios.actualizar(cr.id, { mi_oferta: v as string | null }) }} />
+                <ControlGuardado tipo="area" crece etiqueta={`Mi oferta en ${cr.criterio}`} etiquetaOculta valor={cr.mi_oferta} alGuardar={async (v) => { await alEditar(); await criterios.actualizar(cr.id, { mi_oferta: v as string | null }) }} />
               </td>
               <td className="acciones"><BotonArchivar que={`el criterio «${cr.criterio}»`} alArchivar={() => criterios.archivar(cr.id)} /></td>
             </tr>

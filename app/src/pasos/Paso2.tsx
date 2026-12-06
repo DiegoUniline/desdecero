@@ -48,9 +48,9 @@ export function Paso2({ proyecto }: { proyecto: Proyecto }) {
         <table className="tabla-ed">
           <thead>
             <tr>
-              <th style={{ width: '20%' }}>Grupo</th>
-              <th>¿Quién lo usa?</th>
-              <th>¿Quién paga?</th>
+              <th style={{ width: '18%' }}>Grupo</th>
+              <th style={{ width: '22%' }}>¿Quién lo usa?</th>
+              <th style={{ width: '22%' }}>¿Quién paga?</th>
               <th>¿Puedo llegar a ellos?</th>
               <th>¿Tienen con qué pagar?</th>
               <th>¿Mis habilidades les sirven?</th>
@@ -61,9 +61,9 @@ export function Paso2({ proyecto }: { proyecto: Proyecto }) {
           <tbody>
             {grupos.filas.map((g) => (
               <tr key={g.id}>
-                <td><ControlGuardado tipo="texto" etiqueta="Grupo" etiquetaOculta obligatorio valor={g.grupo} alGuardar={guardar(g, 'grupo')} /></td>
-                <td><ControlGuardado tipo="texto" etiqueta="¿Quién lo usa?" etiquetaOculta valor={g.quien_usa} alGuardar={guardar(g, 'quien_usa')} /></td>
-                <td><ControlGuardado tipo="texto" etiqueta="¿Quién paga?" etiquetaOculta valor={g.quien_paga} alGuardar={guardar(g, 'quien_paga')} /></td>
+                <td><ControlGuardado tipo="area" crece etiqueta="Grupo" etiquetaOculta obligatorio valor={g.grupo} alGuardar={guardar(g, 'grupo')} /></td>
+                <td><ControlGuardado tipo="area" crece etiqueta="¿Quién lo usa?" etiquetaOculta valor={g.quien_usa} alGuardar={guardar(g, 'quien_usa')} /></td>
+                <td><ControlGuardado tipo="area" crece etiqueta="¿Quién paga?" etiquetaOculta valor={g.quien_paga} alGuardar={guardar(g, 'quien_paga')} /></td>
                 <td><ControlGuardado tipo="opciones" etiqueta="¿Puedo llegar a ellos?" etiquetaOculta opciones={SI_NO} valor={aSiNo(g.puedo_llegar)} alGuardar={(v) => guardar(g, 'puedo_llegar')(deSiNo(v))} /></td>
                 <td><ControlGuardado tipo="opciones" etiqueta="¿Tienen con qué pagar?" etiquetaOculta opciones={SI_NO} valor={aSiNo(g.tienen_con_que_pagar)} alGuardar={(v) => guardar(g, 'tienen_con_que_pagar')(deSiNo(v))} /></td>
                 <td><ControlGuardado tipo="opciones" etiqueta="¿Mis habilidades les sirven?" etiquetaOculta opciones={SI_NO} valor={aSiNo(g.habilidades_sirven)} alGuardar={(v) => guardar(g, 'habilidades_sirven')(deSiNo(v))} /></td>

@@ -14,6 +14,20 @@
       ],
       "reproductionFile": "docs/incidentes/pruebas/INC-001-red.md",
       "reviewer": null
+    },
+    {
+      "id": "INC-002",
+      "classification": "DEFECTO_COMPROBADO",
+      "severity": "medium",
+      "status": "open",
+      "module": "cuaderno_ce",
+      "rootCause": "La caja de texto que crece solo se medía al cambiar el texto, no al cambiar el ancho de su columna; la prueba revisaba antes de que la columna se angostara",
+      "evidenceLevel": "REPRODUCIDO",
+      "regressionCaseIds": [
+        "texto-largo-tablas"
+      ],
+      "reproductionFile": "docs/incidentes/pruebas/INC-002-red.md",
+      "reviewer": null
     }
   ]
 }

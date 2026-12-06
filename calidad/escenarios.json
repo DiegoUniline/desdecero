@@ -202,6 +202,21 @@
         "9": null,
         "8": "Molestia que se tolera"
       }
+    },
+    {
+      "id": "texto-largo-tablas",
+      "description": "Tablas de Tres Sí, Paso 2, Paso 3 y Paso 5: ninguna caja de texto corta su contenido, también después de que la columna se angosta; el texto completo persiste al recargar.",
+      "applicable": true,
+      "adapter": "playwright:pruebas/r1/ot-14/e2e/e2e-ot14.cjs",
+      "input": {
+        "caracteres": 282,
+        "anchoPantalla": 1280
+      },
+      "expected": {
+        "cajasCortadas": 0,
+        "textoPersisteCompleto": true,
+        "scrollHorizontal": 0
+      }
     }
   ]
 }

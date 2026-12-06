@@ -6,4 +6,9 @@ OK Admin Uniline edita, pero no con página fuera del libro
 OK sin sesión no se lee la guía
 Literalidad (verificar_literal.py contra el PDF, texto exportado de la BD): 102/102 (92 renglones de guía + 5 preguntas + 5 ideas clave).
 La prueba de literalidad falla si se altera un texto o la página (comprobado: 91/93, exit 1).
-Remoto: pendiente de CONFIRMO.
+Remoto (Supabase Desdecero, tras «CONFIRMO aplicar migraciones guía», 2026-12-06):
+OK 009, 010 y 011 aplicadas · 92 renglones · páginas pasos 1–5 = 24–31, 33–39, 40–46, 47–54, 55–61
+OK huella md5 del contenido remoto = la del guia.json verificado (bd7cc81e22f1f338f879516402b67bc3, 92 renglones)
+OK literalidad del contenido remoto + preguntas e ideas clave remotas: 102/102
+OK alumno lee 92 · no inserta (42501) · actualiza 0 · borra 0 · cambia páginas 0 · anónimo sin permiso (42501)
+(alumno temporal dentro de una transacción con rollback: 0 usuarios de prueba quedan)

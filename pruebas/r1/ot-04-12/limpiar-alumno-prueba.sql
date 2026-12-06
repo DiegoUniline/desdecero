@@ -15,5 +15,6 @@ begin
   delete from public.avance_pasos where usuario_id = u;
   delete from public.proyectos where usuario_id = u;
   delete from public.ideas where usuario_id = u;
+  delete from public.habilidades where usuario_id = u;
   update public.perfiles_emprendedor set habilidades_tecnicas = null, horas_semana = null where usuario_id = u;
 end $$;

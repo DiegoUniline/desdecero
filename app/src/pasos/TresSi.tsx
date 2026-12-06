@@ -45,11 +45,11 @@ export function TresSi() {
         <table className="tabla-ed">
           <thead>
             <tr>
-              <th style={{ width: '26%' }}>Idea</th>
+              <th style={{ width: '24%' }}>Idea</th>
               <th>¿Lo sé hacer?</th>
               <th>¿Me gusta?</th>
               <th>¿Alguien lo paga?</th>
-              <th style={{ width: '22%' }}>Comentario</th>
+              <th style={{ width: '30%' }}>Comentario</th>
               <th>Lo que tengo es…</th>
               <th className="acciones"><span className="sr-only">Acciones</span></th>
             </tr>
@@ -61,11 +61,11 @@ export function TresSi() {
               const puedeCrear = idea.resultado === 'punto_cero' || idea.resultado === 'posible_punto_cero'
               return (
                 <tr key={idea.id}>
-                  <td><ControlGuardado tipo="texto" etiqueta="Idea" etiquetaOculta obligatorio valor={idea.idea} alGuardar={guardar(idea, 'idea')} /></td>
+                  <td><ControlGuardado tipo="area" crece etiqueta="Idea" etiquetaOculta obligatorio valor={idea.idea} alGuardar={guardar(idea, 'idea')} /></td>
                   <td><ControlGuardado tipo="opciones" etiqueta="¿Lo sé hacer?" etiquetaOculta opciones={SI_NO} valor={idea.lo_se_hacer} alGuardar={guardar(idea, 'lo_se_hacer')} /></td>
                   <td><ControlGuardado tipo="opciones" etiqueta="¿Me gusta?" etiquetaOculta opciones={SI_NO} valor={idea.me_gusta} alGuardar={guardar(idea, 'me_gusta')} /></td>
                   <td><ControlGuardado tipo="opciones" etiqueta="¿Alguien lo paga?" etiquetaOculta opciones={NO_SE} valor={idea.alguien_lo_paga} alGuardar={guardar(idea, 'alguien_lo_paga')} /></td>
-                  <td><ControlGuardado tipo="texto" etiqueta="Comentario" etiquetaOculta valor={idea.comentario} alGuardar={guardar(idea, 'comentario')} /></td>
+                  <td><ControlGuardado tipo="area" crece etiqueta="Comentario" etiquetaOculta valor={idea.comentario} alGuardar={guardar(idea, 'comentario')} /></td>
                   <td>{res ? <Chip tono={res.tono}>{res.texto}</Chip> : <span className="paso__nota">Contesta las 3</span>}</td>
                   <td className="acciones">
                     {yaEsProyecto ? (

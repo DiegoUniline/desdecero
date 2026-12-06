@@ -7,10 +7,12 @@
 - **Paso:** Vuelta 3 · R1 · Construcción (desarrollador)
 - **Rebanada en curso:** R1 (cuaderno_ce)
 - **Módulo en curso:** cuaderno_ce (pasos 1–5)
-- **Última pregunta:** CONFIRMO aplicar migraciones guía (009–011) · P-041 (estilo visual) abierta
-- **Siguiente paso exacto:** OT-14 en curso: código listo (38 unitarias OK) y migraciones 009–011 probadas en local (102/102 literales). Falta CONFIRMO para aplicarlas en Supabase, luego e2e, capturas y push. INC-001 (umbral dolor) corregido, falta revisión independiente.
+- **Última pregunta:** Paso 3 con detalles plegables (respondida: «Plegables») · P-041 (estilo visual) abierta
+- **Siguiente paso exacto:** OT-14 y OT-15 terminadas y en Supabase (D-046, D-047). Pendientes: revisión independiente de INC-001 e INC-002; propuesta de FODA / «tres personas» / evidencias de pasión por filas; P-041 estilo visual; dueño: activar protección de contraseñas filtradas y SMTP antes de lanzar; OT-M celular.
 
 ## Decisiones recientes (últimas 10)
+- D-047 Texto en tablas crece hacia abajo; Paso 3 con detalles plegables
+- D-046 Guía del libro aplicada en Supabase (102/102 literales, permisos 6/6)
 - D-045 Habilidades aplicadas en Supabase (10/10 local, 7/7 remoto)
 - D-044 Habilidades por filas, calificación 1–5
 - D-043 En la app solo instrucciones literales con página; el libro sigue siendo necesario

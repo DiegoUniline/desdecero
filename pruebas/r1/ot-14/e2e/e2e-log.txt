@@ -1,0 +1,24 @@
+OK entrar → «Hola, Ana Prueba»
+OK paso 1: «Qué hacer · libro p. 24–31» con el texto literal del libro (de guia_pasos)
+OK paso 1: 4 habilidades técnicas agregadas con Enter y calificadas 5/3/4/1
+OK paso 1: «ventas» repetida → «Ya la tienes en la lista.»
+OK paso 1: top 3 = Diseño de uñas (5) · Ventas (4) · Manejo de agenda (3)
+OK captura 01-paso1: 0 cajas que crecen, ninguna corta texto (la más larga: 0 caracteres, 0px de alto)
+OK Tres Sí: muestra tus 3 más fuertes para «¿Lo sé hacer?»
+OK Tres Sí (con la columna ya angostada): 2 cajas que crecen, ninguna corta texto (la más larga: 282 caracteres, 265px de alto)
+OK captura 02-tres-si: 2 cajas que crecen, ninguna corta texto (la más larga: 282 caracteres, 265px de alto)
+OK Tres Sí: sí/sí/sí → Punto Cero → proyecto creado
+OK paso 2: muestra tus 3 más fuertes para «¿Mis habilidades les sirven?»
+OK paso 2: tercer grupo elegido → aviso p. 34 y la casilla regresa; quedan 2 elegidos
+OK paso 2: 9 cajas que crecen, ninguna corta texto (la más larga: 136 caracteres, 147px de alto)
+OK captura 03-paso2: 9 cajas que crecen, ninguna corta texto (la más larga: 136 caracteres, 147px de alto)
+OK paso 3: 2×4 = 8 «Molestia que se tolera» · 3×4 = 12 sin etiqueta · 4×4 = 16 «Suele pagarse» (p. 41)
+OK paso 3 (detalles abiertos): 12 cajas que crecen, ninguna corta texto (la más larga: 282 caracteres, 242px de alto)
+OK captura 04-paso3-abierto: 12 cajas que crecen, ninguna corta texto (la más larga: 282 caracteres, 242px de alto)
+OK paso 3: al cerrar el dolor queda en un renglón con «Detalles: 3 de 3»
+OK captura 05-paso3-cerrado: 9 cajas que crecen, ninguna corta texto (la más larga: 20 caracteres, 36px de alto)
+OK paso 5: 2 cajas que crecen, ninguna corta texto (la más larga: 115 caracteres, 108px de alto)
+OK captura 06-paso5: 2 cajas que crecen, ninguna corta texto (la más larga: 115 caracteres, 108px de alto)
+OK al recargar, el texto largo sigue completo (282 caracteres)
+1280px: scroll horizontal 0
+errores de página/consola: 0

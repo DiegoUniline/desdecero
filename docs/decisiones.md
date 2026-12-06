@@ -210,3 +210,29 @@
 **Decisión:** Migraciones 007 (tabla habilidades) y 008 (reglas: nivel 1–5, sin duplicados, RLS sin borrar, paso del texto viejo a la lista) aplicadas en Supabase Desdecero. Pruebas: 10/10 local, 7/7 remoto (alumnos temporales borrados). Las 2 habilidades ya escritas por el dueño pasaron a la lista; las columnas de texto quedan como respaldo.
 **Origen:** «CONFIRMO aplicar migraciones habilidades».
 **Evidencia:** pruebas/r1/evidencia-habilidades.txt.
+
+### D-046 · cuaderno_ce · 2026-12-06
+**Decisión:** Guía del libro aplicada en Supabase Desdecero.
+- 009: páginas por paso y tabla `guia_pasos`.
+- 010: reglas, auditoría y RLS (todos leen, solo Admin Uniline edita).
+- 011: 92 renglones literales.
+
+Comprobado en remoto:
+- el contenido es idéntico al extraído y verificado (huella md5);
+- 102/102 textos literales en su página;
+- permisos 6/6.
+
+OT-14 terminada: 22/22 comprobaciones en navegador.
+**Origen:** «CONFIRMO aplicar migraciones guía».
+**Evidencia:**
+- pruebas/r1/ot-14/evidencia-bd.txt;
+- pruebas/r1/ot-14/e2e/.
+
+### D-047 · ux · 2026-12-06
+**Decisión:** El texto escrito en tablas nunca se corta: las cajas crecen hacia abajo (Enter guarda, Mayús+Enter salta de renglón).
+- **Paso 3:** cada dolor es un renglón plegable con sus tres detalles a lo ancho. Uno nuevo se abre solo; cerrado muestra «Detalles: N de 3».
+- **Regla para pantallas futuras:** campos de texto libre en tabla usan `crece`. Si la fila tiene 3 o más textos largos, van en detalle plegable.
+
+**Origen:** reporte del dueño con captura del Paso 3; eligió «Plegables» (sobre «siempre visibles» y «solo crecer en tabla»).
+**Afecta:** ControlGuardado, Tres Sí, Pasos 2, 3 y 5 (OT-15); INC-002.
+

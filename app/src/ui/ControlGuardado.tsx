@@ -1,4 +1,4 @@
-import { useEffect, useId, useRef, useState } from 'react'
+import { useEffect, useId, useLayoutEffect, useRef, useState } from 'react'
 
 import { convertir, type TipoControl as Tipo, type ValorControl as Valor } from '../lib/convertir'
 export interface Opcion {
@@ -20,6 +20,8 @@ interface Props {
   max?: number
   placeholder?: string
   filas?: number
+  /** Solo para «area»: arranca de un renglón y crece hacia abajo con el texto (tablas). Enter guarda; Mayús+Enter salta de renglón. */
+  crece?: boolean
   deshabilitado?: boolean
 }
 
@@ -34,6 +36,28 @@ export function ControlGuardado(p: Props) {
   const [error, setError] = useState<string | null>(null)
   const [editando, setEditando] = useState(false)
   const temporizador = useRef<number | undefined>(undefined)
+  const area = useRef<HTMLTextAreaElement>(null)
+
+  // Texto largo en tablas: la caja mide lo que su contenido, nunca lo corta (OT-15).
+  // Se vuelve a medir al escribir y cuando cambia su ancho (la columna se angosta al aparecer otros datos).
+  useLayoutEffect(() => {
+    const el = area.current
+    if (!p.crece || !el) return
+    const medir = () => {
+      el.style.height = 'auto'
+      el.style.height = `${el.scrollHeight + el.offsetHeight - el.clientHeight}px`
+    }
+    medir()
+    if (typeof ResizeObserver === 'undefined') return
+    let ancho = el.clientWidth
+    const observador = new ResizeObserver(() => {
+      if (el.clientWidth === ancho) return
+      ancho = el.clientWidth
+      medir()
+    })
+    observador.observe(el)
+    return () => observador.disconnect()
+  }, [texto, p.crece])
 
   // Si el dato cambia desde fuera (p. ej. recálculo de la BD) y no se está editando, mostrarlo.
   const externo = aTexto(p.valor)
@@ -120,7 +144,15 @@ export function ControlGuardado(p: Props) {
     control = (
       <textarea
         {...comunes}
-        rows={p.filas ?? 3}
+        ref={area}
+        className={p.crece ? 'campo__control campo__control--crece' : 'campo__control'}
+        rows={p.crece ? 1 : (p.filas ?? 3)}
+        onKeyDown={(e) => {
+          if (p.crece && e.key === 'Enter' && !e.shiftKey) {
+            e.preventDefault()
+            e.currentTarget.blur()
+          }
+        }}
         value={texto}
         placeholder={p.placeholder}
         onFocus={() => setEditando(true)}
