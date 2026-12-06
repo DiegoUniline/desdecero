@@ -191,3 +191,7 @@
 **Decisión:** R1 se construye primero solo para computadora (web de escritorio). La adaptación a celular (barra inferior, filas como tarjetas, formularios a pantalla completa) se hace después en una orden aparte (OT-M).
 **Origen:** el dueño: «Ahorita haz todo solo web, no móvil, todo web; después haremos lo móvil».
 **Afecta:** plan-construccion.md (OT-04 sin barra inferior; QA de celular pasa a OT-M).
+
+### D-042 · proceso · 2026-12-06
+**Decisión:** Las órdenes OT-04 a OT-12 de R1 se construyen de corrido (solo web, D-041), sin OK por orden; al final se muestran con capturas y pruebas. Se detiene solo ante decisiones de negocio o acciones que requieren CONFIRMO.
+**Origen:** el dueño eligió «De corrido» (pregunta de avance, 2026-12-06).

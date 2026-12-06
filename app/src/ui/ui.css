@@ -127,3 +127,14 @@ textarea.campo__control { min-height: 88px; resize: vertical; }
 .cargando { padding: var(--e-8); text-align: center; color: var(--color-texto-suave); }
 .aviso__texto { margin: 0; display: inline; }
 .aviso__accion { margin-top: var(--e-3); }
+
+/* Campos que se guardan solos */
+select.campo__control { appearance: auto; }
+.casilla { width: 20px; height: 20px; accent-color: var(--color-acento); cursor: pointer; }
+.campo--casilla { flex-direction: row-reverse; justify-content: flex-end; align-items: center; gap: var(--e-2); }
+.celda { min-width: 0; }
+.celda .campo__control { min-height: 36px; padding: var(--e-1) var(--e-2); font-size: var(--t-14); border-color: transparent; background: transparent; }
+.celda .campo__control:hover { border-color: var(--color-borde); }
+.celda .campo__control:focus { background: var(--color-tarjeta); }
+.celda textarea.campo__control { min-height: 36px; }
+.campo__control--calculado { display: flex; align-items: center; background: var(--color-muted); color: var(--color-texto-suave); font-weight: 600; }

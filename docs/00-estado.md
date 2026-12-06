@@ -1,16 +1,17 @@
 # Estado del proyecto — DOCUMENTO VIVO
 > Se lee al iniciar cada sesión y se actualiza después de cada respuesta, decisión, cambio o hallazgo.
 
-**Última actualización:** 2026-12-05 · **Agente:** desarrollador
+**Última actualización:** 2026-12-06 · **Agente:** desarrollador
 
 ## Dónde vamos
 - **Paso:** Vuelta 3 · R1 · Construcción (desarrollador)
 - **Rebanada en curso:** R1 (cuaderno_ce)
 - **Módulo en curso:** cuaderno_ce (pasos 1–5)
 - **Última pregunta:** — (ninguna abierta)
-- **Siguiente paso exacto:** OT-04 (esqueleto web, D-041) — mostrar orden y esperar OK. Dueño: URLs de Auth en Supabase. Pendientes: índices duplicados (CONFIRMO), correo propio antes de lanzar.
+- **Siguiente paso exacto:** OT-04…OT-12 ✅ (cuaderno web pasos 1–5). Sigue OT-13: el dueño despliega en Cloudflare Pages y pone en Supabase la URL del sitio (Site URL y Redirect URLs). Pendientes: índices duplicados (CONFIRMO), correo propio antes de lanzar, OT-M celular.
 
 ## Decisiones recientes (últimas 10)
+- D-042 OT-04…OT-12 de corrido
 - D-041 R1 solo web; celular después (OT-M)
 - D-040 Confirmar correo antes de entrar
 - D-039 Migraciones R1 aplicadas en Supabase Desdecero, 20/20 OK remoto

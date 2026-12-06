@@ -48,3 +48,5 @@
 - 2026-12-05 · desarrollador · OT-03 propuesta · P-039 respondida: confirmar correo · D-040
 - 2026-12-05 · desarrollador · OT-03 terminada: acceso con confirmación de correo, 16 comprobaciones e2e contra Supabase real + 23 unitarias · red: host del proyecto agregado a Default y entorno «desdecero» creado (aprobados) · pendiente dueño: URLs de Auth en Supabase
 - 2026-12-06 · desarrollador · D-041: R1 solo web por ahora, celular después (OT-M)
+- 2026-12-06 · desarrollador · D-042: OT-04…OT-12 de corrido (elección del dueño)
+- 2026-12-06 · desarrollador · OT-04…OT-12 terminadas (web): marco, pasos 1–5, Tres Sí, Mis proyectos, listas y terminar/reabrir · 15/15 e2e contra Supabase real + 35 unitarias · alumno de prueba borrado · sigue OT-13 Cloudflare (dueño)
