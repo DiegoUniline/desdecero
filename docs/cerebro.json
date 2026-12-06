@@ -24,7 +24,7 @@
       {
         "id": "cuaderno_ce",
         "nombre": "Cuaderno · Conócete y Escucha (pasos 1–5)",
-        "estado": "cerrado",
+        "estado": "reabierto",
         "depende_de": []
       },
       {
@@ -1034,7 +1034,7 @@
     "pasos_metodo": {
       "entidad": "paso_metodo",
       "modulo": "cuaderno_ce",
-      "estado": "aprobada",
+      "estado": "propuesta",
       "origen": "dueño",
       "campos": [
         {
@@ -1084,6 +1084,22 @@
           "por_que": "La idea clave",
           "fuente": "dueño",
           "estado": "aprobado"
+        },
+        {
+          "nombre": "pagina_inicio",
+          "tipo": "entero",
+          "obligatorio": false,
+          "por_que": "Primera página del paso en el libro (D-043)",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "pagina_fin",
+          "tipo": "entero",
+          "obligatorio": false,
+          "por_que": "Última página del paso, la de «En pocas palabras» (D-043)",
+          "fuente": "dueño",
+          "estado": "propuesto"
         }
       ],
       "unicos": []
@@ -1306,6 +1322,62 @@
           "por_que": "💡 PROPUESTO: libro p. 30, al menos una fortaleza vino de lo que te dijeron otros",
           "fuente": "dueño",
           "estado": "aprobado"
+        }
+      ],
+      "unicos": []
+    },
+    "guia_pasos": {
+      "entidad": "guia_paso",
+      "modulo": "cuaderno_ce",
+      "estado": "propuesta",
+      "origen": "dueño",
+      "campos": [
+        {
+          "nombre": "paso_id",
+          "tipo": "referencia",
+          "obligatorio": true,
+          "por_que": "Paso al que pertenece",
+          "fuente": "dueño",
+          "estado": "propuesto",
+          "ref": "pasos_metodo"
+        },
+        {
+          "nombre": "seccion",
+          "tipo": "lista",
+          "obligatorio": true,
+          "por_que": "Secciones del libro que van en la app (D-043): Cómo se hace, La herramienta, Tu ejercicio y citas a casos/errores/tips",
+          "fuente": "dueño",
+          "estado": "propuesto",
+          "valores": [
+            "como_se_hace",
+            "herramienta",
+            "ejercicio",
+            "ver_en_libro"
+          ]
+        },
+        {
+          "nombre": "orden",
+          "tipo": "entero",
+          "obligatorio": true,
+          "por_que": "Orden del renglón dentro de la sección (1, 2, 3… como en el libro)",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "texto",
+          "tipo": "texto_largo",
+          "obligatorio": true,
+          "por_que": "Texto literal del libro",
+          "fuente": "dueño",
+          "estado": "propuesto"
+        },
+        {
+          "nombre": "pagina",
+          "tipo": "entero",
+          "obligatorio": true,
+          "por_que": "Página del libro donde está (D-043)",
+          "fuente": "dueño",
+          "estado": "propuesto"
         }
       ],
       "unicos": []
@@ -2483,6 +2555,62 @@
       "modulo": "cuaderno_ce",
       "texto": "Módulo cuaderno_ce cerrado: perfiles_emprendedor, usuarios, ideas, proyectos, usuarios_objetivo, dolores, entrevistas, entrevista_dolores, competidores, criterios_comparacion, calificaciones_competencia, pasos_metodo, ejemplos_paso, checklist_items, avance_pasos, avance_checklist, habilidades",
       "origen": "dueño"
+    },
+    {
+      "id": "D-168",
+      "fecha": "2026-12-06",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla nueva guia_pasos (guia_paso) — D-043: instrucciones literales del libro con su página dentro de cada paso",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-169",
+      "fecha": "2026-12-06",
+      "modulo": "cuaderno_ce",
+      "texto": "guia_pasos: agregar paso_id (referencia) — Paso al que pertenece",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-170",
+      "fecha": "2026-12-06",
+      "modulo": "cuaderno_ce",
+      "texto": "guia_pasos: agregar seccion (lista) — Secciones del libro que van en la app (D-043): Cómo se hace, La herramienta, Tu ejercicio y citas a casos/errores/tips",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-171",
+      "fecha": "2026-12-06",
+      "modulo": "cuaderno_ce",
+      "texto": "guia_pasos: agregar orden (entero) — Orden del renglón dentro de la sección (1, 2, 3… como en el libro)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-172",
+      "fecha": "2026-12-06",
+      "modulo": "cuaderno_ce",
+      "texto": "guia_pasos: agregar texto (texto_largo) — Texto literal del libro",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-173",
+      "fecha": "2026-12-06",
+      "modulo": "cuaderno_ce",
+      "texto": "guia_pasos: agregar pagina (entero) — Página del libro donde está (D-043)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-174",
+      "fecha": "2026-12-06",
+      "modulo": "cuaderno_ce",
+      "texto": "pasos_metodo: agregar pagina_inicio (entero) — Primera página del paso en el libro (D-043)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-175",
+      "fecha": "2026-12-06",
+      "modulo": "cuaderno_ce",
+      "texto": "pasos_metodo: agregar pagina_fin (entero) — Última página del paso, la de «En pocas palabras» (D-043)",
+      "origen": "dueño"
     }
   ],
   "recetas_aplicadas": [],
@@ -2647,10 +2775,10 @@
     }
   ],
   "contadores": {
-    "decision": 167,
+    "decision": 175,
     "pendiente": 0,
     "regla": 0,
-    "historial": 181
+    "historial": 189
   },
   "historial": [
     {
@@ -5060,6 +5188,122 @@
       "comando": "migracion",
       "args": {
         "nombre": "007_r1_habilidades"
+      }
+    },
+    {
+      "n": 182,
+      "fecha": "2026-12-06",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "guia_pasos",
+        "entidad": "guia_paso",
+        "modulo": "cuaderno_ce",
+        "por_que": "D-043: instrucciones literales del libro con su página dentro de cada paso"
+      }
+    },
+    {
+      "n": 183,
+      "fecha": "2026-12-06",
+      "comando": "agregar",
+      "args": {
+        "tabla": "guia_pasos",
+        "campo": "paso_id",
+        "tipo": "referencia",
+        "obligatorio": true,
+        "por_que": "Paso al que pertenece",
+        "ref": "pasos_metodo",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 184,
+      "fecha": "2026-12-06",
+      "comando": "agregar",
+      "args": {
+        "tabla": "guia_pasos",
+        "campo": "seccion",
+        "tipo": "lista",
+        "obligatorio": true,
+        "por_que": "Secciones del libro que van en la app (D-043): Cómo se hace, La herramienta, Tu ejercicio y citas a casos/errores/tips",
+        "ref": null,
+        "de": null,
+        "valores": "como_se_hace,herramienta,ejercicio,ver_en_libro"
+      }
+    },
+    {
+      "n": 185,
+      "fecha": "2026-12-06",
+      "comando": "agregar",
+      "args": {
+        "tabla": "guia_pasos",
+        "campo": "orden",
+        "tipo": "entero",
+        "obligatorio": true,
+        "por_que": "Orden del renglón dentro de la sección (1, 2, 3… como en el libro)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 186,
+      "fecha": "2026-12-06",
+      "comando": "agregar",
+      "args": {
+        "tabla": "guia_pasos",
+        "campo": "texto",
+        "tipo": "texto_largo",
+        "obligatorio": true,
+        "por_que": "Texto literal del libro",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 187,
+      "fecha": "2026-12-06",
+      "comando": "agregar",
+      "args": {
+        "tabla": "guia_pasos",
+        "campo": "pagina",
+        "tipo": "entero",
+        "obligatorio": true,
+        "por_que": "Página del libro donde está (D-043)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 188,
+      "fecha": "2026-12-06",
+      "comando": "agregar",
+      "args": {
+        "tabla": "pasos_metodo",
+        "campo": "pagina_inicio",
+        "tipo": "entero",
+        "obligatorio": false,
+        "por_que": "Primera página del paso en el libro (D-043)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 189,
+      "fecha": "2026-12-06",
+      "comando": "agregar",
+      "args": {
+        "tabla": "pasos_metodo",
+        "campo": "pagina_fin",
+        "tipo": "entero",
+        "obligatorio": false,
+        "por_que": "Última página del paso, la de «En pocas palabras» (D-043)",
+        "ref": null,
+        "de": null,
+        "valores": null
       }
     }
   ]

@@ -10,3 +10,8 @@ OK archivada no impide volver a agregarla
 OK Beto no ve ni cambia habilidades de Ana
 OK sin sesión no se puede leer
 Resultado: 10/10 OK. Remoto: pendiente de CONFIRMO.
+
+Remoto (Supabase Desdecero, 2026-12-06), con 2 alumnos temporales borrados al final:
+OK agregar con nivel 4; OK nivel 6 rechazado; OK sin duplicados; OK no escribe en otro alumno; OK no se borra; OK B no ve a A; OK anon no lee → 7/7.
+Datos reales: 2 habilidades del dueño (1 técnica, 1 personal) pasaron del texto a la lista, sin calificar.
+Revisión Supabase: sin avisos nuevos. Aviso previo para el dueño: activar «Leaked password protection» en Auth.

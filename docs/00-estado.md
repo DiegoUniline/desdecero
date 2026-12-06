@@ -7,10 +7,12 @@
 - **Paso:** Vuelta 3 · R1 · Construcción (desarrollador)
 - **Rebanada en curso:** R1 (cuaderno_ce)
 - **Módulo en curso:** cuaderno_ce (pasos 1–5)
-- **Última pregunta:** P-040 (calificar habilidades: 1–5 o 0–100) · P-041 (estilo visual, espera si quiere muestra)
-- **Siguiente paso exacto:** OT-13 en manos del dueño: crear el Worker en Cloudflare con build `cd app && npm ci && npm run build` y deploy `npx wrangler deploy`, rama `claude/wonderful-hamilton-vdkez1`; luego poner la URL del sitio en Supabase (Site URL y Redirect URLs). Índices duplicados ✅ (006). Pendientes: correo propio antes de lanzar, OT-M celular.
+- **Última pregunta:** OK a OT-14 + aprobar tabla guia_pasos · P-041 (estilo visual) abierta
+- **Siguiente paso exacto:** Esperar OK de OT-14 (`docs/ordenes/OT-14.md`) y aprobación de guia_pasos; luego CONFIRMO para migración 009. Habilidades ✅ en Supabase (D-045). Dueño: activar «Leaked password protection» en Auth.
 
 ## Decisiones recientes (últimas 10)
+- D-045 Habilidades aplicadas en Supabase (10/10 local, 7/7 remoto)
+- D-044 Habilidades por filas, calificación 1–5
 - D-043 En la app solo instrucciones literales con página; el libro sigue siendo necesario
 - D-042 OT-04…OT-12 de corrido
 - D-041 R1 solo web; celular después (OT-M)
