@@ -180,6 +180,28 @@
         "dataMatches": true,
         "sourceUnchanged": true
       }
+    },
+    {
+      "id": "dolor-lectura-libro",
+      "description": "Paso 3: la lectura de puntos de dolor sigue el libro p. 41 (16 o más suele pagarse; menos de 9 molestia; 9–15 sin etiqueta).",
+      "applicable": true,
+      "adapter": "vitest:app/src/lib/progreso.test.ts",
+      "input": {
+        "puntos": [
+          25,
+          16,
+          12,
+          9,
+          8
+        ]
+      },
+      "expected": {
+        "25": "Suele pagarse",
+        "16": "Suele pagarse",
+        "12": null,
+        "9": null,
+        "8": "Molestia que se tolera"
+      }
     }
   ]
 }

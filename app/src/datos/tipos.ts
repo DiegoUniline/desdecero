@@ -16,6 +16,30 @@ export interface PasoMetodo extends Base {
   titulo: string
   pregunta: string | null
   idea_clave: string | null
+  pagina_inicio: number | null
+  pagina_fin: number | null
+}
+
+export type SeccionGuia = 'como_se_hace' | 'herramienta' | 'ejercicio' | 'ver_en_libro'
+
+/** Texto literal del libro con su página (D-043). Solo lectura para el alumno. */
+export interface GuiaPaso extends Base {
+  paso_id: string
+  seccion: SeccionGuia
+  orden: number
+  texto: string
+  pagina: number
+}
+
+export type TipoHabilidad = 'tecnica' | 'personal'
+
+/** Habilidad del alumno (D-044): nivel 1–5 es agregado de la app, no del libro. */
+export interface Habilidad extends Base {
+  usuario_id: string
+  tipo: TipoHabilidad
+  habilidad: string
+  nivel: number | null
+  me_lo_dijeron_otros: boolean | null
 }
 
 export interface ChecklistItem extends Base {

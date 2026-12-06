@@ -41,7 +41,11 @@ export function siguientePaso(avances: AvancePaso[], pasos: PasoMetodo[], proyec
   return null
 }
 
-/** 🧭 Lectura de un dolor según el libro: «tres dolores con 12 puntos o más». Sin umbral inventado para el resto. */
+/** Lectura de un dolor según el libro (p. 41): «Una puntuación de 16 o más suele indicar un dolor por el que la gente paga.
+ * Debajo de 9, casi siempre es una molestia que se tolera.» Entre 9 y 15 el libro no dice nada: sin etiqueta. (INC-001) */
 export function lecturaDolor(puntos: number | null): { texto: string; tono: TonoChip } | null {
-  return puntos !== null && puntos >= 12 ? { texto: 'Vale validar', tono: 'exito' } : null
+  if (puntos === null) return null
+  if (puntos >= 16) return { texto: 'Suele pagarse', tono: 'exito' }
+  if (puntos < 9) return { texto: 'Molestia que se tolera', tono: 'neutro' }
+  return null
 }

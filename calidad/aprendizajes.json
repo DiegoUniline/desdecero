@@ -1,4 +1,19 @@
 {
   "schemaVersion": 1,
-  "incidents": []
+  "incidents": [
+    {
+      "id": "INC-001",
+      "classification": "DEFECTO_COMPROBADO",
+      "severity": "medium",
+      "status": "open",
+      "module": "cuaderno_ce",
+      "rootCause": "Umbral de lectura de dolor tomado de la casilla p. 44 (12) en lugar de la herramienta p. 41 (16 / 9); sin prueba contra el libro",
+      "evidenceLevel": "REPRODUCIDO",
+      "regressionCaseIds": [
+        "dolor-lectura-libro"
+      ],
+      "reproductionFile": "docs/incidentes/pruebas/INC-001-red.md",
+      "reviewer": null
+    }
+  ]
 }

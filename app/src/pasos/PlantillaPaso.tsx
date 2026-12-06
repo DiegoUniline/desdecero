@@ -3,6 +3,8 @@ import { CheckCircle2 } from 'lucide-react'
 import { NOMBRE_ETAPA } from '../lib/progreso'
 import { Boton, Chip, Tarjeta } from '../ui'
 import type { usePaso } from './usePaso'
+import { QueHacer, TuEjercicio } from './GuiaLibro'
+import { paginas } from './libro'
 import './pasos.css'
 
 interface Props {
@@ -30,6 +32,7 @@ export function PlantillaPaso({ paso: p, proyecto, conChecklist = true, children
       <header className="paso__cabecera">
         <p className="paso__kicker">
           {proyecto ? `${proyecto} · ` : ''}Paso {paso.numero} · Etapa {paso.etapa} · {NOMBRE_ETAPA[paso.etapa]}
+          {paso.pagina_inicio ? ` · Libro ${paginas(paso.pagina_inicio, paso.pagina_fin)}` : ''}
         </p>
         <div className="paso__titulo-fila">
           <h1 className="paso__titulo">{paso.titulo}</h1>
@@ -38,13 +41,17 @@ export function PlantillaPaso({ paso: p, proyecto, conChecklist = true, children
         {paso.pregunta && <p className="paso__pregunta">{paso.pregunta}</p>}
         {paso.idea_clave && (
           <blockquote className="paso__idea">
-            <span>La idea clave</span>
+            <span>La idea clave{paso.pagina_fin ? ` · ${paginas(paso.pagina_fin)}` : ''}</span>
             {paso.idea_clave}
           </blockquote>
         )}
       </header>
 
+      {conChecklist && <QueHacer paso={paso} guia={p.guia} abierta={p.estado === 'sin_iniciar'} />}
+
       {children}
+
+      {conChecklist && <TuEjercicio guia={p.guia} />}
 
       {conChecklist && (
       <Tarjeta titulo="Sabes que terminaste cuando…" className="paso__checklist">

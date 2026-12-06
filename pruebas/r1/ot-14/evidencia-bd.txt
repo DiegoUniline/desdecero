@@ -1,0 +1,9 @@
+Pruebas 009–011 guía del libro · BD local PG16 limpia (001–011 + 10_pruebas_r1) · 2026-12-06
+OK el alumno lee la guía: 92 renglones, páginas dentro de su paso
+OK el alumno no puede agregar a la guía
+OK el alumno no puede cambiar la guía
+OK Admin Uniline edita, pero no con página fuera del libro
+OK sin sesión no se lee la guía
+Literalidad (verificar_literal.py contra el PDF, texto exportado de la BD): 102/102 (92 renglones de guía + 5 preguntas + 5 ideas clave).
+La prueba de literalidad falla si se altera un texto o la página (comprobado: 91/93, exit 1).
+Remoto: pendiente de CONFIRMO.

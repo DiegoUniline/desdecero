@@ -24,7 +24,7 @@
       {
         "id": "cuaderno_ce",
         "nombre": "Cuaderno · Conócete y Escucha (pasos 1–5)",
-        "estado": "reabierto",
+        "estado": "cerrado",
         "depende_de": []
       },
       {
@@ -1034,7 +1034,7 @@
     "pasos_metodo": {
       "entidad": "paso_metodo",
       "modulo": "cuaderno_ce",
-      "estado": "propuesta",
+      "estado": "aprobada",
       "origen": "dueño",
       "campos": [
         {
@@ -1091,7 +1091,7 @@
           "obligatorio": false,
           "por_que": "Primera página del paso en el libro (D-043)",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "pagina_fin",
@@ -1099,7 +1099,7 @@
           "obligatorio": false,
           "por_que": "Última página del paso, la de «En pocas palabras» (D-043)",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         }
       ],
       "unicos": []
@@ -1329,7 +1329,7 @@
     "guia_pasos": {
       "entidad": "guia_paso",
       "modulo": "cuaderno_ce",
-      "estado": "propuesta",
+      "estado": "aprobada",
       "origen": "dueño",
       "campos": [
         {
@@ -1338,7 +1338,7 @@
           "obligatorio": true,
           "por_que": "Paso al que pertenece",
           "fuente": "dueño",
-          "estado": "propuesto",
+          "estado": "aprobado",
           "ref": "pasos_metodo"
         },
         {
@@ -1347,7 +1347,7 @@
           "obligatorio": true,
           "por_que": "Secciones del libro que van en la app (D-043): Cómo se hace, La herramienta, Tu ejercicio y citas a casos/errores/tips",
           "fuente": "dueño",
-          "estado": "propuesto",
+          "estado": "aprobado",
           "valores": [
             "como_se_hace",
             "herramienta",
@@ -1361,7 +1361,7 @@
           "obligatorio": true,
           "por_que": "Orden del renglón dentro de la sección (1, 2, 3… como en el libro)",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "texto",
@@ -1369,7 +1369,7 @@
           "obligatorio": true,
           "por_que": "Texto literal del libro",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         },
         {
           "nombre": "pagina",
@@ -1377,7 +1377,7 @@
           "obligatorio": true,
           "por_que": "Página del libro donde está (D-043)",
           "fuente": "dueño",
-          "estado": "propuesto"
+          "estado": "aprobado"
         }
       ],
       "unicos": []
@@ -2611,6 +2611,27 @@
       "modulo": "cuaderno_ce",
       "texto": "pasos_metodo: agregar pagina_fin (entero) — Última página del paso, la de «En pocas palabras» (D-043)",
       "origen": "dueño"
+    },
+    {
+      "id": "D-176",
+      "fecha": "2026-12-06",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla guia_pasos aprobada (5 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-177",
+      "fecha": "2026-12-06",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla pasos_metodo aprobada (7 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-178",
+      "fecha": "2026-12-06",
+      "modulo": "cuaderno_ce",
+      "texto": "Módulo cuaderno_ce cerrado: perfiles_emprendedor, usuarios, ideas, proyectos, usuarios_objetivo, dolores, entrevistas, entrevista_dolores, competidores, criterios_comparacion, calificaciones_competencia, pasos_metodo, ejemplos_paso, checklist_items, avance_pasos, avance_checklist, habilidades, guia_pasos",
+      "origen": "dueño"
     }
   ],
   "recetas_aplicadas": [],
@@ -2756,7 +2777,15 @@
     "habilidades.tipo",
     "habilidades.habilidad",
     "habilidades.nivel",
-    "habilidades.me_lo_dijeron_otros"
+    "habilidades.me_lo_dijeron_otros",
+    "pasos_metodo.pagina_inicio",
+    "pasos_metodo.pagina_fin",
+    "guia_pasos",
+    "guia_pasos.paso_id",
+    "guia_pasos.seccion",
+    "guia_pasos.orden",
+    "guia_pasos.texto",
+    "guia_pasos.pagina"
   ],
   "migraciones": [
     {
@@ -2772,13 +2801,20 @@
       "archivo": "migraciones/002_007_r1_habilidades.sql",
       "fecha": "2026-12-06",
       "elementos": 6
+    },
+    {
+      "numero": "003",
+      "nombre": "009_r1_guia_libro",
+      "archivo": "migraciones/003_009_r1_guia_libro.sql",
+      "fecha": "2026-12-06",
+      "elementos": 8
     }
   ],
   "contadores": {
-    "decision": 175,
+    "decision": 178,
     "pendiente": 0,
     "regla": 0,
-    "historial": 189
+    "historial": 193
   },
   "historial": [
     {
@@ -5304,6 +5340,38 @@
         "ref": null,
         "de": null,
         "valores": null
+      }
+    },
+    {
+      "n": 190,
+      "fecha": "2026-12-06",
+      "comando": "aprobar",
+      "args": {
+        "tabla": "guia_pasos"
+      }
+    },
+    {
+      "n": 191,
+      "fecha": "2026-12-06",
+      "comando": "aprobar",
+      "args": {
+        "tabla": "pasos_metodo"
+      }
+    },
+    {
+      "n": 192,
+      "fecha": "2026-12-06",
+      "comando": "cerrar-modulo",
+      "args": {
+        "id": "cuaderno_ce"
+      }
+    },
+    {
+      "n": 193,
+      "fecha": "2026-12-06",
+      "comando": "migracion",
+      "args": {
+        "nombre": "009_r1_guia_libro"
       }
     }
   ]

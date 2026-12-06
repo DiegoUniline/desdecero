@@ -9,7 +9,7 @@ export interface Opcion {
 interface Props {
   tipo: Tipo
   valor: Valor
-  alGuardar: (v: Valor) => Promise<unknown> | void
+  alGuardar: (v: Valor) => Promise<unknown> | unknown
   etiqueta: string
   /** En tablas la etiqueta va en el encabezado: solo se anuncia a lectores de pantalla. */
   etiquetaOculta?: boolean
@@ -62,7 +62,11 @@ export function ControlGuardado(p: Props) {
       return
     }
     setError(null)
-    void p.alGuardar(v)
+    // Si quien guarda responde false (regla de negocio, p. ej. «uno o dos grupos»), el control vuelve al valor guardado.
+    const previo = externo
+    void Promise.resolve(p.alGuardar(v)).then((r) => {
+      if (r === false) setTexto(previo)
+    })
   }
 
   function cambiar(nuevo: string) {

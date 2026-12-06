@@ -1,0 +1,584 @@
+{
+ "1": {
+  "pagina_inicio": 24,
+  "pagina_fin": 31,
+  "filas": [
+   {
+    "seccion": "como_se_hace",
+    "orden": 1,
+    "pagina": 24,
+    "texto": "Haz tu inventario de habilidades. Escribe todo lo que sabes hacer, sin filtrar. Sepáralo en dos columnas: · Habilidades técnicas: lo que aprendiste a hacer (reparar, diseñar, cocinar, vender, programar, enseñar, contabilizar). · Habilidades personales: cómo trabajas (eres paciente, explicas bien, eres ordenado, negocias, te ganas la confianza de la gente)."
+   },
+   {
+    "seccion": "como_se_hace",
+    "orden": 2,
+    "pagina": 25,
+    "texto": "Pregúntale a tres personas. Pregunta a alguien que trabajó contigo, a un familiar y a un amigo: \"¿Para qué me buscarías si tuvieras un problema?\". Las respuestas casi siempre incluyen algo que no habías anotado."
+   },
+   {
+    "seccion": "como_se_hace",
+    "orden": 3,
+    "pagina": 25,
+    "texto": "Identifica tu pasión con evidencia. No escribas \"me apasiona ayudar\". Escribe en qué gastas tu tiempo libre, de qué podrías hablar una hora sin cansarte y qué harías aunque no te pagaran. La pasión que sirve para emprender es la que sobrevive a un mes malo."
+   },
+   {
+    "seccion": "como_se_hace",
+    "orden": 4,
+    "pagina": 25,
+    "texto": "Haz tu FODA personal (la herramienta de este paso)."
+   },
+   {
+    "seccion": "como_se_hace",
+    "orden": 5,
+    "pagina": 25,
+    "texto": "Cuenta tus recursos. Dinero disponible, gasto mensual mínimo para vivir, horas por semana que puedes dedicar y personas que pueden ayudarte o abrirte puertas."
+   },
+   {
+    "seccion": "como_se_hace",
+    "orden": 6,
+    "pagina": 25,
+    "texto": "Calcula tu pista de aterrizaje. Divide el dinero que puedes arriesgar entre tu gasto mensual mínimo. El resultado son los meses que puedes sostenerte mientras el negocio todavía no paga tus gastos."
+   },
+   {
+    "seccion": "herramienta",
+    "orden": 1,
+    "pagina": 25,
+    "texto": "La herramienta: el FODA personal"
+   },
+   {
+    "seccion": "herramienta",
+    "orden": 2,
+    "pagina": 28,
+    "texto": "Tu prueba de los Tres Sí"
+   },
+   {
+    "seccion": "ejercicio",
+    "orden": 1,
+    "pagina": 30,
+    "texto": "Tu inventario de habilidades técnicas y personales."
+   },
+   {
+    "seccion": "ejercicio",
+    "orden": 2,
+    "pagina": 30,
+    "texto": "Las respuestas de tres personas a \"¿Para qué me buscarías?\"."
+   },
+   {
+    "seccion": "ejercicio",
+    "orden": 3,
+    "pagina": 30,
+    "texto": "Tres evidencias de tu pasión."
+   },
+   {
+    "seccion": "ejercicio",
+    "orden": 4,
+    "pagina": 30,
+    "texto": "Tu FODA personal."
+   },
+   {
+    "seccion": "ejercicio",
+    "orden": 5,
+    "pagina": 30,
+    "texto": "Tus recursos y tu pista de aterrizaje en meses."
+   },
+   {
+    "seccion": "ejercicio",
+    "orden": 6,
+    "pagina": 30,
+    "texto": "Tu conclusión de una línea."
+   },
+   {
+    "seccion": "ejercicio",
+    "orden": 0,
+    "pagina": 30,
+    "texto": "Entrega una hoja con:"
+   },
+   {
+    "seccion": "ver_en_libro",
+    "orden": 1,
+    "pagina": 24,
+    "texto": "Qué es y por qué importa"
+   },
+   {
+    "seccion": "ver_en_libro",
+    "orden": 2,
+    "pagina": 26,
+    "texto": "El caso de Carlos"
+   },
+   {
+    "seccion": "ver_en_libro",
+    "orden": 3,
+    "pagina": 27,
+    "texto": "El caso de Fernanda"
+   },
+   {
+    "seccion": "ver_en_libro",
+    "orden": 4,
+    "pagina": 27,
+    "texto": "Otros ejemplos"
+   },
+   {
+    "seccion": "ver_en_libro",
+    "orden": 5,
+    "pagina": 29,
+    "texto": "Tips prácticos"
+   },
+   {
+    "seccion": "ver_en_libro",
+    "orden": 6,
+    "pagina": 29,
+    "texto": "Errores comunes"
+   },
+   {
+    "seccion": "ver_en_libro",
+    "orden": 7,
+    "pagina": 29,
+    "texto": "Trabájalo con inteligencia artificial"
+   }
+  ]
+ },
+ "2": {
+  "pagina_inicio": 33,
+  "pagina_fin": 39,
+  "filas": [
+   {
+    "seccion": "como_se_hace",
+    "orden": 1,
+    "pagina": 34,
+    "texto": "Lista grupos que conoces de cerca. Por tu trabajo anterior, tu barrio, tu familia, tus aficiones. Escribe al menos diez."
+   },
+   {
+    "seccion": "como_se_hace",
+    "orden": 2,
+    "pagina": 34,
+    "texto": "Para cada grupo, separa usuario y cliente. ¿Quién usaría tu solución y quién pagaría por ella?"
+   },
+   {
+    "seccion": "como_se_hace",
+    "orden": 3,
+    "pagina": 34,
+    "texto": "Filtra con tres preguntas: · ¿Puedo llegar a ellos? (sé dónde están y cómo contactarlos) · ¿Tienen con qué pagar? (dinero y costumbre de pagar por ayuda) · ¿Mis habilidades les sirven?"
+   },
+   {
+    "seccion": "como_se_hace",
+    "orden": 4,
+    "pagina": 34,
+    "texto": "Elige uno o dos grupos que pasen las tres preguntas."
+   },
+   {
+    "seccion": "como_se_hace",
+    "orden": 5,
+    "pagina": 34,
+    "texto": "Describe a una persona concreta de ese grupo con el mapa de empatía (la herramienta de este paso). Ponle nombre, edad, lugar y situación."
+   },
+   {
+    "seccion": "herramienta",
+    "orden": 1,
+    "pagina": 34,
+    "texto": "La herramienta: el mapa de empatía"
+   },
+   {
+    "seccion": "ejercicio",
+    "orden": 1,
+    "pagina": 37,
+    "texto": "Tu lista de al menos diez grupos que conoces de cerca."
+   },
+   {
+    "seccion": "ejercicio",
+    "orden": 2,
+    "pagina": 37,
+    "texto": "La tabla de filtros con usuario y cliente de cada grupo."
+   },
+   {
+    "seccion": "ejercicio",
+    "orden": 3,
+    "pagina": 37,
+    "texto": "Los uno o dos grupos elegidos, con una frase de por qué."
+   },
+   {
+    "seccion": "ejercicio",
+    "orden": 4,
+    "pagina": 37,
+    "texto": "El mapa de empatía de una persona concreta, con nombre y situación."
+   },
+   {
+    "seccion": "ver_en_libro",
+    "orden": 1,
+    "pagina": 33,
+    "texto": "Qué es y por qué importa"
+   },
+   {
+    "seccion": "ver_en_libro",
+    "orden": 2,
+    "pagina": 35,
+    "texto": "El caso de Carlos"
+   },
+   {
+    "seccion": "ver_en_libro",
+    "orden": 3,
+    "pagina": 35,
+    "texto": "El caso de Fernanda"
+   },
+   {
+    "seccion": "ver_en_libro",
+    "orden": 4,
+    "pagina": 36,
+    "texto": "Otros ejemplos"
+   },
+   {
+    "seccion": "ver_en_libro",
+    "orden": 5,
+    "pagina": 36,
+    "texto": "Tips prácticos"
+   },
+   {
+    "seccion": "ver_en_libro",
+    "orden": 6,
+    "pagina": 37,
+    "texto": "Errores comunes"
+   },
+   {
+    "seccion": "ver_en_libro",
+    "orden": 7,
+    "pagina": 37,
+    "texto": "Trabájalo con inteligencia artificial"
+   }
+  ]
+ },
+ "3": {
+  "pagina_inicio": 40,
+  "pagina_fin": 46,
+  "filas": [
+   {
+    "seccion": "como_se_hace",
+    "orden": 1,
+    "pagina": 41,
+    "texto": "Haz una lista larga. Para tu grupo elegido, escribe todos los problemas que se te ocurran: al menos quince. Usa tu experiencia, lo que has oído y lo que ves en redes, reseñas y grupos donde ese grupo se queja."
+   },
+   {
+    "seccion": "como_se_hace",
+    "orden": 2,
+    "pagina": 41,
+    "texto": "Escribe cada dolor como lo diría tu usuario, en sus palabras y con una consecuencia concreta."
+   },
+   {
+    "seccion": "como_se_hace",
+    "orden": 3,
+    "pagina": 41,
+    "texto": "Anota lo que ya intentaron. Si un dolor existe pero nadie ha intentado resolverlo nunca, quizá no duele tanto. Si lo han intentado varias veces sin éxito, ahí hay oportunidad."
+   },
+   {
+    "seccion": "como_se_hace",
+    "orden": 4,
+    "pagina": 41,
+    "texto": "Califica cada dolor del 1 al 5 en frecuencia (¿cada cuánto pasa?) e intensidad (¿cuánto le cuesta cuando pasa?). Multiplica: el resultado va de 1 a 25."
+   },
+   {
+    "seccion": "como_se_hace",
+    "orden": 5,
+    "pagina": 41,
+    "texto": "Elige los tres dolores con mayor puntuación. Esos son los que vas a comprobar en el paso 4."
+   },
+   {
+    "seccion": "herramienta",
+    "orden": 1,
+    "pagina": 41,
+    "texto": "La herramienta: la tabla de dolores"
+   },
+   {
+    "seccion": "ejercicio",
+    "orden": 1,
+    "pagina": 44,
+    "texto": "Tu lista de al menos quince dolores, escritos en palabras del usuario."
+   },
+   {
+    "seccion": "ejercicio",
+    "orden": 2,
+    "pagina": 44,
+    "texto": "La tabla de dolores con frecuencia, intensidad y puntos."
+   },
+   {
+    "seccion": "ejercicio",
+    "orden": 3,
+    "pagina": 44,
+    "texto": "Los tres dolores principales que vas a comprobar en el paso 4."
+   },
+   {
+    "seccion": "ver_en_libro",
+    "orden": 1,
+    "pagina": 40,
+    "texto": "Qué es y por qué importa"
+   },
+   {
+    "seccion": "ver_en_libro",
+    "orden": 2,
+    "pagina": 42,
+    "texto": "El caso de Carlos"
+   },
+   {
+    "seccion": "ver_en_libro",
+    "orden": 3,
+    "pagina": 42,
+    "texto": "El caso de Fernanda"
+   },
+   {
+    "seccion": "ver_en_libro",
+    "orden": 4,
+    "pagina": 43,
+    "texto": "Otros ejemplos"
+   },
+   {
+    "seccion": "ver_en_libro",
+    "orden": 5,
+    "pagina": 43,
+    "texto": "Tips prácticos"
+   },
+   {
+    "seccion": "ver_en_libro",
+    "orden": 6,
+    "pagina": 43,
+    "texto": "Errores comunes"
+   },
+   {
+    "seccion": "ver_en_libro",
+    "orden": 7,
+    "pagina": 44,
+    "texto": "Trabájalo con inteligencia artificial"
+   }
+  ]
+ },
+ "4": {
+  "pagina_inicio": 47,
+  "pagina_fin": 54,
+  "filas": [
+   {
+    "seccion": "como_se_hace",
+    "orden": 1,
+    "pagina": 48,
+    "texto": "Define qué quieres comprobar. Escribe tus tres dolores principales como afirmaciones: \"Los dueños de fondas pierden mercancía al menos una vez al año porque el técnico no llega a tiempo\"."
+   },
+   {
+    "seccion": "como_se_hace",
+    "orden": 2,
+    "pagina": 48,
+    "texto": "Define tu criterio antes de empezar. Por ejemplo: \"Si al menos 6 de cada 10 personas confirman el dolor con un caso reciente y ya han gastado en resolverlo, sigo\". Escribirlo antes evita que después interpretes los resultados a tu favor."
+   },
+   {
+    "seccion": "como_se_hace",
+    "orden": 3,
+    "pagina": 48,
+    "texto": "Consigue entre 10 y 15 entrevistas. Empieza por conocidos de conocidos; luego visita negocios o escribe en grupos donde está tu usuario. Pide 15 minutos, no una reunión."
+   },
+   {
+    "seccion": "como_se_hace",
+    "orden": 4,
+    "pagina": 48,
+    "texto": "No vendas nada. En este paso no presentas tu idea. Si la mencionas, la conversación se vuelve sobre ti."
+   },
+   {
+    "seccion": "como_se_hace",
+    "orden": 5,
+    "pagina": 48,
+    "texto": "Usa la guía de entrevista (la herramienta de este paso) y anota las frases textuales que más te llamen la atención."
+   },
+   {
+    "seccion": "como_se_hace",
+    "orden": 6,
+    "pagina": 48,
+    "texto": "Resume en una tabla: cuántos confirmaron cada dolor, cuánto les costó, qué intentaron y qué te sorprendió."
+   },
+   {
+    "seccion": "como_se_hace",
+    "orden": 7,
+    "pagina": 48,
+    "texto": "Decide con tu criterio: seguir, ajustar el dolor o regresar al paso 2 con otro grupo."
+   },
+   {
+    "seccion": "herramienta",
+    "orden": 1,
+    "pagina": 49,
+    "texto": "La herramienta: la guía de entrevista"
+   },
+   {
+    "seccion": "ejercicio",
+    "orden": 1,
+    "pagina": 53,
+    "texto": "Tus tres dolores escritos como afirmaciones comprobables."
+   },
+   {
+    "seccion": "ejercicio",
+    "orden": 2,
+    "pagina": 53,
+    "texto": "Tu criterio de decisión, escrito antes de la primera entrevista."
+   },
+   {
+    "seccion": "ejercicio",
+    "orden": 3,
+    "pagina": 53,
+    "texto": "Notas de entre 10 y 15 entrevistas, con frases textuales."
+   },
+   {
+    "seccion": "ejercicio",
+    "orden": 4,
+    "pagina": 53,
+    "texto": "La tabla de resultados."
+   },
+   {
+    "seccion": "ejercicio",
+    "orden": 5,
+    "pagina": 53,
+    "texto": "Tu decisión: seguir, ajustar el dolor o regresar al paso 2."
+   },
+   {
+    "seccion": "ver_en_libro",
+    "orden": 1,
+    "pagina": 47,
+    "texto": "Qué es y por qué importa"
+   },
+   {
+    "seccion": "ver_en_libro",
+    "orden": 2,
+    "pagina": 49,
+    "texto": "El caso de Carlos"
+   },
+   {
+    "seccion": "ver_en_libro",
+    "orden": 3,
+    "pagina": 50,
+    "texto": "El caso de Fernanda"
+   },
+   {
+    "seccion": "ver_en_libro",
+    "orden": 4,
+    "pagina": 51,
+    "texto": "Otros ejemplos"
+   },
+   {
+    "seccion": "ver_en_libro",
+    "orden": 5,
+    "pagina": 51,
+    "texto": "Tips prácticos"
+   },
+   {
+    "seccion": "ver_en_libro",
+    "orden": 6,
+    "pagina": 52,
+    "texto": "Errores comunes"
+   },
+   {
+    "seccion": "ver_en_libro",
+    "orden": 7,
+    "pagina": 52,
+    "texto": "Trabájalo con inteligencia artificial"
+   }
+  ]
+ },
+ "5": {
+  "pagina_inicio": 55,
+  "pagina_fin": 61,
+  "filas": [
+   {
+    "seccion": "como_se_hace",
+    "orden": 1,
+    "pagina": 56,
+    "texto": "Haz la lista. Usa lo que te contaron en el paso 4: ¿a quién llamaron, qué compraron, qué probaron? Completa con búsquedas en internet, mapas, redes sociales y grupos de tu zona."
+   },
+   {
+    "seccion": "como_se_hace",
+    "orden": 2,
+    "pagina": 56,
+    "texto": "Investiga a cinco o seis competidores. Para cada uno: qué ofrece, cuánto cobra, cómo llega a sus clientes, qué dicen de él en reseñas y comentarios."
+   },
+   {
+    "seccion": "como_se_hace",
+    "orden": 3,
+    "pagina": 56,
+    "texto": "Lee las quejas. Las reseñas negativas de tu competencia son una lista gratuita de dolores que nadie está resolviendo bien."
+   },
+   {
+    "seccion": "como_se_hace",
+    "orden": 4,
+    "pagina": 56,
+    "texto": "Haz la tabla comparativa (la herramienta de este paso)."
+   },
+   {
+    "seccion": "como_se_hace",
+    "orden": 5,
+    "pagina": 56,
+    "texto": "Escribe amenazas y oportunidades. Las amenazas son lo que tu competencia hace mejor o lo que podría hacer para frenarte. Las oportunidades son lo que nadie hace bien y a tus usuarios les importa."
+   },
+   {
+    "seccion": "herramienta",
+    "orden": 1,
+    "pagina": 56,
+    "texto": "La herramienta: la tabla comparativa"
+   },
+   {
+    "seccion": "ejercicio",
+    "orden": 1,
+    "pagina": 60,
+    "texto": "La lista de competidores directos, indirectos y alternativas."
+   },
+   {
+    "seccion": "ejercicio",
+    "orden": 2,
+    "pagina": 60,
+    "texto": "Fichas de cinco o seis competidores: qué ofrecen, cuánto cobran, cómo venden y qué dicen sus reseñas."
+   },
+   {
+    "seccion": "ejercicio",
+    "orden": 3,
+    "pagina": 60,
+    "texto": "La tabla comparativa con los criterios de tu usuario."
+   },
+   {
+    "seccion": "ejercicio",
+    "orden": 4,
+    "pagina": 60,
+    "texto": "Tres amenazas y tres oportunidades."
+   },
+   {
+    "seccion": "ver_en_libro",
+    "orden": 1,
+    "pagina": 55,
+    "texto": "Qué es y por qué importa"
+   },
+   {
+    "seccion": "ver_en_libro",
+    "orden": 2,
+    "pagina": 57,
+    "texto": "El caso de Carlos"
+   },
+   {
+    "seccion": "ver_en_libro",
+    "orden": 3,
+    "pagina": 57,
+    "texto": "El caso de Fernanda"
+   },
+   {
+    "seccion": "ver_en_libro",
+    "orden": 4,
+    "pagina": 58,
+    "texto": "Otros ejemplos"
+   },
+   {
+    "seccion": "ver_en_libro",
+    "orden": 5,
+    "pagina": 59,
+    "texto": "Tips prácticos"
+   },
+   {
+    "seccion": "ver_en_libro",
+    "orden": 6,
+    "pagina": 59,
+    "texto": "Errores comunes"
+   },
+   {
+    "seccion": "ver_en_libro",
+    "orden": 7,
+    "pagina": 60,
+    "texto": "Trabájalo con inteligencia artificial"
+   }
+  ]
+ }
+}

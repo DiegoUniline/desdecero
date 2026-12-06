@@ -19,9 +19,13 @@ describe('progreso', () => {
     expect(siguientePaso(avances, pasos, 'X')).toBe(3)
     expect(siguientePaso([av(2, 'X', 'terminado'), av(3, 'X', 'terminado'), av(4, 'X', 'terminado'), av(5, 'X', 'terminado')], pasos, 'X')).toBeNull()
   })
-  it('lectura de dolor: 12 o más vale validar; menos, sin etiqueta', () => {
-    expect(lecturaDolor(12)?.texto).toBe('Vale validar')
-    expect(lecturaDolor(11)).toBeNull()
+  // INC-001 · libro p. 41: «16 o más suele indicar un dolor por el que la gente paga. Debajo de 9, casi siempre es una molestia que se tolera.»
+  it('lectura de dolor según el libro p. 41: 16 o más / menos de 9 / en medio sin etiqueta', () => {
+    expect(lecturaDolor(16)?.texto).toBe('Suele pagarse')
+    expect(lecturaDolor(25)?.texto).toBe('Suele pagarse')
+    expect(lecturaDolor(12)).toBeNull()
+    expect(lecturaDolor(9)).toBeNull()
+    expect(lecturaDolor(8)?.texto).toBe('Molestia que se tolera')
     expect(lecturaDolor(null)).toBeNull()
   })
 })

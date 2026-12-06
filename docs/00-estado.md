@@ -7,8 +7,8 @@
 - **Paso:** Vuelta 3 · R1 · Construcción (desarrollador)
 - **Rebanada en curso:** R1 (cuaderno_ce)
 - **Módulo en curso:** cuaderno_ce (pasos 1–5)
-- **Última pregunta:** OK a OT-14 + aprobar tabla guia_pasos · P-041 (estilo visual) abierta
-- **Siguiente paso exacto:** Esperar OK de OT-14 (`docs/ordenes/OT-14.md`) y aprobación de guia_pasos; luego CONFIRMO para migración 009. Habilidades ✅ en Supabase (D-045). Dueño: activar «Leaked password protection» en Auth.
+- **Última pregunta:** CONFIRMO aplicar migraciones guía (009–011) · P-041 (estilo visual) abierta
+- **Siguiente paso exacto:** OT-14 en curso: código listo (38 unitarias OK) y migraciones 009–011 probadas en local (102/102 literales). Falta CONFIRMO para aplicarlas en Supabase, luego e2e, capturas y push. INC-001 (umbral dolor) corregido, falta revisión independiente.
 
 ## Decisiones recientes (últimas 10)
 - D-045 Habilidades aplicadas en Supabase (10/10 local, 7/7 remoto)

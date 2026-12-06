@@ -66,3 +66,37 @@
 .puntos { font-variant-numeric: tabular-nums; font-weight: 600; }
 
 .tabla-ed + .campo, .tabla-ed + div > .campo { margin-top: var(--e-4); }
+
+/* Guía del libro (D-043) */
+.guia { border: 1px solid var(--color-borde); border-radius: var(--radio-tarjeta); background: var(--color-tarjeta); }
+.guia > summary { display: flex; align-items: center; gap: var(--e-2); padding: var(--e-3) var(--e-4); cursor: pointer; font-weight: 600; font-size: var(--t-14); }
+.guia__nota { margin-left: auto; font-weight: 400; font-size: var(--t-12); color: var(--color-texto-suave); }
+.guia[open] > summary { border-bottom: 1px solid var(--color-borde); }
+.guia__cuerpo { display: flex; flex-direction: column; gap: var(--e-3); padding: var(--e-4); font-size: var(--t-14); }
+.guia__pasos { margin: 0; padding-left: var(--e-5); display: flex; flex-direction: column; gap: var(--e-2); line-height: 1.55; }
+.guia__subs { margin: var(--e-1) 0 0; padding-left: var(--e-4); list-style: circle; }
+.guia__pag { white-space: nowrap; font-size: var(--t-12); color: var(--color-texto-suave); font-variant-numeric: tabular-nums; }
+.guia__linea { margin: 0; }
+.guia__citas { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e-2); color: var(--color-texto-suave); }
+.guia__cita { padding: 2px var(--e-2); border: 1px solid var(--color-borde); border-radius: var(--radio-pildora); font-size: var(--t-12); color: var(--color-texto); }
+.tarjeta__pag { font-weight: 400; font-size: var(--t-12); color: var(--color-texto-suave); margin-left: var(--e-2); }
+
+/* Habilidades por filas (D-044) */
+.habilidades { display: flex; flex-direction: column; gap: var(--e-2); }
+.habilidades__titulo { margin: 0; font-size: var(--t-14); }
+.habilidades__lista { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; border-top: 1px solid var(--color-borde); }
+.habilidad { display: flex; align-items: center; gap: var(--e-3); padding: var(--e-2) 0; border-bottom: 1px solid var(--color-borde); font-size: var(--t-14); }
+.habilidad__nombre { flex: 1; min-width: 0; }
+.habilidad__otros { display: inline-flex; align-items: center; gap: var(--e-1); font-size: var(--t-12); color: var(--color-texto-suave); white-space: nowrap; cursor: pointer; }
+.habilidades__nota { margin-top: var(--e-3); font-size: var(--t-12); }
+.nivel { display: inline-flex; align-items: center; gap: 4px; }
+.nivel__punto { width: 14px; height: 14px; padding: 0; border-radius: 50%; border: 1.5px solid var(--color-borde); background: var(--color-tarjeta); cursor: pointer; }
+.nivel__punto:hover, .nivel__punto--lleno { border-color: var(--color-acento); }
+.nivel__punto--lleno { background: var(--color-acento); }
+.nivel__num { margin-left: var(--e-1); font-size: var(--t-12); color: var(--color-texto-suave); font-variant-numeric: tabular-nums; min-width: 2.2em; }
+.resumen { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--e-4); margin: 0; }
+.resumen div { padding: var(--e-3); border: 1px solid var(--color-borde); border-radius: var(--radio); }
+.resumen dt { font-size: var(--t-12); color: var(--color-texto-suave); }
+.resumen dd { margin: var(--e-1) 0 0; font-size: var(--t-26); font-weight: 700; font-variant-numeric: tabular-nums; }
+.resumen__top { margin: var(--e-4) 0 0; font-size: var(--t-14); }
+.top-habilidades { font-size: var(--t-14); }

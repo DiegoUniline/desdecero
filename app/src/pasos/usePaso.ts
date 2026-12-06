@@ -3,7 +3,7 @@ import { supabase } from '../lib/supabase'
 import { useCuaderno } from '../cuaderno/contexto'
 import { useGuardado } from '../datos/guardado'
 import { useFilas } from '../datos/useFilas'
-import type { AvanceChecklist, AvancePaso, ChecklistItem, EstadoAvance } from '../datos/tipos'
+import type { AvanceChecklist, AvancePaso, ChecklistItem, EstadoAvance, GuiaPaso } from '../datos/tipos'
 
 /** Avance y checklist de un paso. Paso 1 → del alumno; pasos 2–12 → del proyecto (D-018). */
 export function usePaso(numero: number, proyectoId: string | null) {
@@ -16,6 +16,7 @@ export function usePaso(numero: number, proyectoId: string | null) {
     [avances, paso, proyecto],
   )
   const items = useFilas<ChecklistItem>('checklist_items', { paso_id: paso?.id }, { habilitado: !!paso, orden: { campo: 'orden' } })
+  const guia = useFilas<GuiaPaso>('guia_pasos', { paso_id: paso?.id }, { habilitado: !!paso, orden: { campo: 'orden' } })
   const marcas = useFilas<AvanceChecklist>('avance_checklist', { avance_paso_id: avance?.id }, { habilitado: !!avance })
 
   /** Crea el avance si no existe (estado en progreso) y devuelve su id. */
@@ -85,6 +86,8 @@ export function usePaso(numero: number, proyectoId: string | null) {
     paso,
     estado: (avance?.estado ?? 'sin_iniciar') as EstadoAvance,
     items: items.filas,
+    /** Texto literal del libro con su página (D-043). */
+    guia: guia.filas,
     marcado: (itemId: string) => enVuelo[itemId] ?? marcas.filas.some((m) => m.checklist_item_id === itemId && m.marcado),
     marcarCasilla,
     terminar: () => cambiarEstado('terminado'),

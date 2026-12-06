@@ -10,6 +10,7 @@ import { AgregarFila, BotonArchivar } from './comunes'
 import { SI_NO } from './siNo'
 import { PlantillaPaso } from './PlantillaPaso'
 import { usePaso } from './usePaso'
+import { MejoresHabilidades } from './MejoresHabilidades'
 
 const NO_SE = [...SI_NO, { valor: 'no_se', texto: 'No sé' }]
 
@@ -37,7 +38,10 @@ export function TresSi() {
   return (
     <PlantillaPaso paso={paso} conChecklist={false}>
       <Tarjeta titulo="Tu prueba de los Tres Sí">
-        <p className="seccion__desc">Escribe hasta tres ideas y contesta con honestidad. El resultado lo calcula la app.</p>
+        <p className="seccion__desc">
+          Escribe hasta tres ideas de negocio y contesta con honestidad. Para el tercer sí todavía no tienes pruebas, así que contesta con lo que sabes hoy: el paso 4 lo confirmará. <span className="guia__pag">p. 28</span>
+        </p>
+        <MejoresHabilidades pregunta="¿Lo sé hacer?" />
         <table className="tabla-ed">
           <thead>
             <tr>

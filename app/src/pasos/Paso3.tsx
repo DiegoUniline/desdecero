@@ -35,7 +35,7 @@ export function Paso3({ proyecto }: { proyecto: Proyecto }) {
   return (
     <PlantillaPaso paso={paso} proyecto={proyecto.nombre}>
       {aValidar > MAX_VALIDAR && (
-        <Aviso tono="info">Marcaste {aValidar} dolores para validar. El libro recomienda máximo {MAX_VALIDAR}: elige los de más puntos.</Aviso>
+        <Aviso tono="info">Marcaste {aValidar} dolores para validar. El libro dice: «Elige los tres dolores con mayor puntuación» (p. 41).</Aviso>
       )}
       {ordenados.map((g) => {
         const suyos = dolores.filas.filter((d) => d.usuario_objetivo_id === g.id).sort(porPuntos)
@@ -88,7 +88,9 @@ export function Paso3({ proyecto }: { proyecto: Proyecto }) {
           </Tarjeta>
         )
       })}
-      <p className="paso__nota">Puntos = frecuencia × intensidad (máximo 25). Se ordenan de mayor a menor.</p>
+      <p className="paso__nota">
+        Califica cada dolor del 1 al 5 en frecuencia (¿cada cuánto pasa?) e intensidad (¿cuánto le cuesta cuando pasa?). Multiplica: el resultado va de 1 a 25. Una puntuación de 16 o más suele indicar un dolor por el que la gente paga. Debajo de 9, casi siempre es una molestia que se tolera. <span className="guia__pag">p. 41</span>
+      </p>
     </PlantillaPaso>
   )
 }
