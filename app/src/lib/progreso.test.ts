@@ -15,9 +15,11 @@ describe('progreso', () => {
   it('cuenta pasos terminados del proyecto más el paso 1', () => {
     expect(pasosTerminados(avances, pasos, 'X')).toBe(2)
   })
-  it('siguiente paso = primero de 2–5 sin terminar', () => {
+  it('siguiente paso = primero de los construidos sin terminar (2–6)', () => {
     expect(siguientePaso(avances, pasos, 'X')).toBe(3)
-    expect(siguientePaso([av(2, 'X', 'terminado'), av(3, 'X', 'terminado'), av(4, 'X', 'terminado'), av(5, 'X', 'terminado')], pasos, 'X')).toBeNull()
+    const hasta5 = [av(2, 'X', 'terminado'), av(3, 'X', 'terminado'), av(4, 'X', 'terminado'), av(5, 'X', 'terminado')]
+    expect(siguientePaso(hasta5, pasos, 'X')).toBe(6)
+    expect(siguientePaso([...hasta5, av(6, 'X', 'terminado')], pasos, 'X')).toBeNull()
   })
   // INC-001 · libro p. 41: «16 o más suele indicar un dolor por el que la gente paga. Debajo de 9, casi siempre es una molestia que se tolera.»
   it('lectura de dolor según el libro p. 41: 16 o más / menos de 9 / en medio sin etiqueta', () => {

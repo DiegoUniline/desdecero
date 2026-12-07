@@ -72,3 +72,4 @@
 - 2026-12-07 · desarrollador · OT-28 pestañas en pasos 2–5 (D-064) · 61/61 · e2e 14/14 contra Supabase · alumno de prueba borrado
 - 2026-12-07 · desarrollador · PR #2 fusionado en main a pedido del dueño («tú hazlo») · compilación de Cloudflare en main: éxito · la falla roja era solo de la rama
 - 2026-12-07 · desarrollador · OT-21 cuatro acciones literales p. 64 en paso 5 (componente reutilizable para el paso 6) · 6/6 literales · 64/64 · e2e 5/5 + regresión 14/14 · dueño: «me encantó por páginas»
+- 2026-12-07 · desarrollador · PR #3 (OT-21) fusionado en main, Cloudflare ok · OT-23 paso 6 Solucionador en 5 pestañas (D-065) · 9/9 literales · 68/68 · e2e 11/11 contra Supabase · alumno de prueba borrado

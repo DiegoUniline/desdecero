@@ -242,3 +242,32 @@ export interface ResumenEntrevistas {
   con_no_conocidos: number
   ya_pagaron: number
 }
+
+/** R2 · Paso 6: cruce de un dolor validado con la habilidad que lo resuelve (libro p. 63). */
+export interface CruceDolorHabilidad extends Base {
+  dolor_id: string
+  habilidad_id: string
+  como_lo_resuelve: string | null
+}
+
+/** R2 · Paso 6: propuesta de valor (plantilla p. 64) y la solución en tres partes (p. 64). Una por proyecto. */
+export interface PropuestaValor extends Base {
+  proyecto_id: string
+  para_quien: string | null
+  su_dolor: string | null
+  nombre_solucion: string | null
+  que_es: string | null
+  beneficio: string | null
+  alternativa: string | null
+  diferencia: string | null
+  que_recibe: string | null
+  como_lo_recibe: string | null
+  que_cambia: string | null
+  paso_cinco_segundos: boolean | null
+}
+
+/** R2 · Paso 6: lo que NO vas a hacer en la primera versión (p. 67). */
+export interface NoHare extends Base {
+  proyecto_id: string
+  texto: string
+}

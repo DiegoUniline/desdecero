@@ -1,0 +1,11 @@
+OK el paso 6 se abre desde el menú · 5 pestañas: Dolores y habilidades · Cuatro parámetros · Propuesta de valor · Tu solución · Lo que NO harás
+OK al elegir habilidad, tus 3 más fuertes van primero: Puntualidad · de tus 3 más fuertes | Reparar refrigeración comercial · de tus 3 más fuertes | Manejo de Excel · de tus 3 más fuertes
+OK cruce guardado (habilidad + cómo) · avance «1 de 2 cruzados»
+OK cuatro parámetros: se ve lo escrito en el paso 5 (matriz única, D-056)
+OK la frase se arma sola con la plantilla de la p. 64
+OK 7 de 7 cajas + prueba de los 5 segundos → pestaña con ✓
+OK al recargar, la propuesta sigue (una sola fila por proyecto en Supabase)
+OK solución en tres partes → ✓
+OK «lo que NO harás»: 2 agregados, repetido avisa · lista de cierre solo en la última pestaña
+OK el paso 5 ve lo que escribiste en el paso 6 (misma matriz)
+OK sin errores en consola

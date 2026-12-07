@@ -3,7 +3,7 @@ import { Link, useNavigate } from 'react-router-dom'
 import { FolderOpen, Plus } from 'lucide-react'
 import { useSesion } from '../sesion/contexto'
 import type { Proyecto } from '../datos/tipos'
-import { estadoDe, pasosTerminados, RESULTADO_IDEA, siguientePaso, TOTAL_PASOS } from '../lib/progreso'
+import { estadoDe, PASOS_DISPONIBLES, pasosTerminados, RESULTADO_IDEA, siguientePaso, TOTAL_PASOS } from '../lib/progreso'
 import { Boton, Chip, EstadoVacio, Tarjeta } from '../ui'
 import { useCuaderno } from './contexto'
 import { NuevoProyecto } from './NuevoProyecto'
@@ -82,7 +82,7 @@ export function MisProyectos() {
                   <span style={{ width: `${(hechos / TOTAL_PASOS) * 100}%` }} />
                 </div>
                 <p className="paso__nota">
-                  {hechos} de {TOTAL_PASOS} pasos{sigPaso ? ` · siguiente: ${sigPaso.numero} · ${sigPaso.titulo}` : ' · pasos 1 a 5 terminados'}
+                  {hechos} de {TOTAL_PASOS} pasos{sigPaso ? ` · siguiente: ${sigPaso.numero} · ${sigPaso.titulo}` : ` · pasos 1 a ${PASOS_DISPONIBLES.length} terminados`}
                 </p>
                 <div className="proyecto__fila">
                   <Boton variante="principal" onClick={() => abrir(p, sig ?? 2)}>Continuar</Boton>
