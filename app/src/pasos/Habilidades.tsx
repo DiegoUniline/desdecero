@@ -61,9 +61,6 @@ export function Habilidades({ datos, usuarioId, alEditar, pagina, mesesPista }: 
         <p className="resumen__top">
           <strong>Tus 3 más fuertes:</strong> {datos.top.length ? textoMejores(datos.top) : 'califica tus habilidades para verlas aquí.'}
         </p>
-        {datos.filas.length > 0 && dijeronOtros === 0 && (
-          <p className="paso__nota">El libro pide que al menos una fortaleza venga de lo que te dijeron otros (p. 30). Márcala con «Me lo dijeron».</p>
-        )}
       </Tarjeta>
     </>
   )

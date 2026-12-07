@@ -1,17 +1,18 @@
 # Estado del proyecto — DOCUMENTO VIVO
 > Se lee al iniciar cada sesión y se actualiza después de cada respuesta, decisión, cambio o hallazgo.
 
-**Última actualización:** 2026-12-06 · **Agente:** desarrollador
+**Última actualización:** 2026-12-07 · **Agente:** desarrollador
 
 ## Dónde vamos
 - **Paso:** Vuelta 3 · R1 · Construcción (desarrollador)
 - **Rebanada en curso:** R1 (cuaderno_ce)
 - **Módulo en curso:** cuaderno_ce (pasos 1–5)
-- **Última pregunta:** CONFIRMO aplicar migraciones FODA (012–013) · P-041 (estilo visual) abierta
-- **Siguiente paso exacto:** OT-16 en curso. El código está listo (47 unitarias) y 012–013 pasan 15/15 en local. Falta el CONFIRMO para aplicarlas en Supabase; luego prueba en navegador, capturas y push. Otros pendientes: revisión independiente de INC-001/INC-002, P-041, protección de contraseñas y SMTP (dueño), OT-M.
+- **Última pregunta:** CONFIRMO aplicar migraciones FODA (aplicadas) · P-041 (estilo visual) abierta
+- **Siguiente paso exacto:** OT-16 terminada y en Supabase (D-049). Pendientes: evidencias de pasión por filas (no pedido aún); revisión independiente de INC-001/INC-002; P-041 estilo visual; dueño: protección de contraseñas filtradas y SMTP antes de lanzar; OT-M celular; marcar como no aplicables los escenarios genéricos de calidad/ (ventas, inventario).
 
 ## Decisiones recientes (últimas 10)
-- D-048 FODA y tres personas por filas (espera CONFIRMO 012–013)
+- D-049 FODA y tres personas aplicados en Supabase (15/15 local, 8/8 remoto, 12/12 e2e)
+- D-048 FODA y tres personas por filas
 - D-047 Texto en tablas crece hacia abajo; Paso 3 con detalles plegables
 - D-046 Guía del libro aplicada en Supabase (102/102 literales, permisos 6/6)
 - D-045 Habilidades aplicadas en Supabase (10/10 local, 7/7 remoto)

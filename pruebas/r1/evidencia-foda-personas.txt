@@ -14,4 +14,10 @@ OK archivar una respuesta permite volver a capturarla
 OK auditoría: created_by del alumno
 OK Beto no ve ni cambia el FODA ni las respuestas de Ana
 OK sin sesión no se puede leer
-Local: 15/15. Remoto: pendiente de CONFIRMO.
+Local: 15/15.
+Remoto (Supabase Desdecero, tras «CONFIRMO aplicar migraciones FODA», 2026-12-07):
+OK 012 y 013 aplicadas · 6 políticas RLS · 0 frases migradas (nadie tenía FODA escrito)
+OK A agrega respuesta y fortaleza · una respuesta por persona · frase no se duplica · cuadrante fuera del FODA rechazado
+OK A no escribe en B (RLS) · no se borra (0) · B no ve lo de A (0+0) · anónimo sin permiso · auditoría created_by
+(alumnos temporales dentro de una transacción con rollback: 0 usuarios de prueba quedan)
+Asesor de seguridad: sin avisos nuevos (los 2 aceptados en D-039 + protección de contraseñas filtradas, pendiente del dueño).

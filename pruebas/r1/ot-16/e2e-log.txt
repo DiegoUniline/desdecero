@@ -1,0 +1,14 @@
+OK entrar → «Hola, Ana Prueba»
+OK tres personas: tarjetas del libro (p. 25) y «0 de 3 respondieron»
+OK tres personas: 3 respuestas guardadas → «3 de 3 respondieron»
+OK tres personas: el nombre escrito antes de la respuesta se guarda con ella
+OK «Pasar a fortalezas» → aparece en Fortalezas marcada «Me lo dijeron» (p. 30) y el botón cambia a «Ya está en tus fortalezas»
+OK FODA: sugerencia de tus habilidades más fuertes agregada con un clic
+OK FODA: Fortalezas llega a «3 de 3» (p. 30)
+OK FODA: frase repetida → «Ya la tienes en este cuadrante.»
+OK FODA: contadores por cuadrante (Oportunidades 2 de 3, Debilidades 1 de 3)
+OK FODA: tres reglas literales de la p. 26 debajo de la tabla
+OK al recargar: 3 respuestas y 3 fortalezas siguen ahí
+OK FODA: archivar una frase (con confirmación) → «0 de 3»
+1280px: scroll horizontal 0
+errores de página/consola: 0

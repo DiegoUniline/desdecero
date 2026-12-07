@@ -250,3 +250,14 @@ OT-14 terminada: 22/22 comprobaciones en navegador.
 **Origen:** «OK OT-16».
 **Afecta:** Paso 1, migraciones 012–013 (pendientes de CONFIRMO).
 
+### D-049 · cuaderno_ce · 2026-12-07
+**Decisión:** Migraciones 012 (foda_personal, respuestas_personas) y 013 (reglas, auditoría, RLS sin borrar, paso del FODA escrito) aplicadas en Supabase Desdecero.
+- **Pruebas:** 15/15 local, 8/8 remoto, 12/12 en navegador.
+- **Datos migrados:** 0 frases (nadie tenía FODA escrito). El «para qué me buscan» del dueño queda como «Lo que tenías escrito».
+
+OT-16 terminada.
+**Origen:** «CONFIRMO aplicar migraciones FODA».
+**Evidencia:**
+- pruebas/r1/evidencia-foda-personas.txt;
+- pruebas/r1/ot-16/.
+
