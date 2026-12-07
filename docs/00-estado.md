@@ -4,11 +4,11 @@
 **Última actualización:** 2026-12-07 · **Agente:** desarrollador
 
 ## Dónde vamos
-- **Paso:** Vuelta 3 · R1 · Construcción (desarrollador)
-- **Rebanada en curso:** R1 (cuaderno_ce)
-- **Módulo en curso:** cuaderno_ce (pasos 1–5)
-- **Última pregunta:** Redirect URLs de Supabase con /app/** (dueño)
-- **Siguiente paso exacto:** OT-17, OT-18, OT-19 y OT-20 terminadas y probadas (55 unitarias, 4 del worker, 22/22 citas, e2e 10/10, capturas). Subido a main (OK del dueño). Falta: que el dueño agregue `/app/**` a Redirect URLs en Supabase. Otros: revisión independiente INC-001/INC-002, protección de contraseñas y SMTP (dueño), OT-M.
+- **Paso:** Vuelta 3 · R2 · R.1 — Contexto e impacto (arquitecto) · R1 construida y en producción
+- **Rebanada en curso:** R2 (cuaderno_r) · diseño
+- **Módulo en curso:** cuaderno_r (pasos 6–8)
+- **Última pregunta:** P-042 ¿producto mínimo del paso 7 = vuelta 1 de la bitácora del paso 8?
+- **Siguiente paso exacto:** R2 R.1: confirmar impacto (rebanadas.md) con P-042 y P-043 (dónde vive la matriz de cuatro acciones); luego R.2 tablas con el cerebro. PR #2 (letra de la landing) espera merge del dueño. Pendientes: OT corrección preguntas no literales del paso 5 (D-043), Redirect URLs en Supabase (dueño), INC-001/002, OT-M.
 
 ## Decisiones recientes (últimas 10)
 - D-054 Acceso con tarjeta de dos paneles y ojito en contraseñas
