@@ -7,8 +7,8 @@
 - **Paso:** Vuelta 3 · R1 · Construcción (desarrollador)
 - **Rebanada en curso:** R1 (cuaderno_ce)
 - **Módulo en curso:** cuaderno_ce (pasos 1–5)
-- **Última pregunta:** CONFIRMO aplicar migraciones OT-17 (014–015) · P-041 (estilo visual) abierta
-- **Siguiente paso exacto:** OT-17 en curso. El código está listo (51 unitarias) y 014–015 pasan 13/13 en local. Falta el CONFIRMO para aplicarlas en Supabase; luego prueba en navegador y capturas. Otros pendientes: revisión independiente de INC-001/INC-002, P-041, protección de contraseñas y SMTP (dueño), OT-M, escenarios genéricos de calidad/.
+- **Última pregunta:** Landing pública (propuesta enviada, espera OK) · P-041 (estilo visual) abierta
+- **Siguiente paso exacto:** OT-17: 014–015 aplicadas en Supabase (9/9 remoto); falta e2e en navegador y capturas. Landing: propuesta OT-18 esperando decisión del dueño. Otros: revisión independiente INC-001/INC-002, protección de contraseñas y SMTP (dueño), OT-M.
 
 ## Decisiones recientes (últimas 10)
 - D-051 Pasión, afirmaciones y amenazas/oportunidades medibles; todas las cajas crecen (espera CONFIRMO 014–015)

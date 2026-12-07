@@ -12,4 +12,11 @@ OK auditoría: created_by del alumno
 OK Beto no ve ni cambia las evidencias ni las amenazas/oportunidades de Ana
 OK Beto no escribe en el proyecto de Ana (RLS)
 OK sin sesión no se puede leer
-Local: 13/13. Remoto: pendiente de CONFIRMO.
+Local: 13/13.
+Remoto (Supabase Desdecero, tras «CONFIRMO aplicar migraciones OT-17», 2026-12-07):
+OK 014 y 015 aplicadas · 6 políticas RLS · 1 evidencia de pasión migrada del texto existente · 0 amenazas/oportunidades (nadie tenía)
+OK A agrega evidencia, amenaza y afirmación · repetida rechazada · texto vacío rechazado · afirmación en blanco rechazada
+OK A no escribe en B (RLS) · no se borra · auditoría created_by · B no ve ni cambia lo de A · anónimo sin permiso
+(alumnos temporales en transacción con rollback: 0 usuarios de prueba quedan)
+Asesor de seguridad: sin avisos nuevos (los 2 aceptados en D-039 + protección de contraseñas filtradas, pendiente del dueño).
+Pendiente: prueba en navegador (e2e) y capturas.

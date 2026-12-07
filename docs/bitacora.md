@@ -60,3 +60,4 @@
 - 2026-12-07 · desarrollador · CONFIRMO FODA: 012–013 en Supabase · 8/8 remoto · asesor sin avisos nuevos · e2e 12/12 · aviso p. 30 duplicado quitado del resumen · D-049 · OT-16 terminada
 - 2026-12-07 · desarrollador · D-050 principio del dueño: todo medible, fácil y sin texto perdido · inventario de cuadros de texto que faltan
 - 2026-12-07 · desarrollador · Confirmo OT-17 · cajas que crecen en todo · cerebro D-199/D-200/D-201 · 014–015 probadas en local 13/13 · ListaContada · 51 unitarias · 6/6 literales · D-051 · espera CONFIRMO 014–015
+- 2026-12-07 · desarrollador · 014–015 aplicadas en Supabase (CONFIRMO OT-17), 9/9 remoto, asesor sin avisos nuevos · rama subida a main por pedido del dueño · landing pública: propuesta
