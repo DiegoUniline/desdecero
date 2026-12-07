@@ -1,16 +1,17 @@
 # Estado del proyecto — DOCUMENTO VIVO
 > Se lee al iniciar cada sesión y se actualiza después de cada respuesta, decisión, cambio o hallazgo.
 
-**Última actualización:** 2026-12-07 · **Agente:** arquitecto
+**Última actualización:** 2026-12-07 · **Agente:** desarrollador
 
 ## Dónde vamos
 - **Paso:** Vuelta 3 · R2 · R.8–R.9 — Base de datos y plan de construcción (✅ APROBADO R2, D-061)
 - **Rebanada en curso:** R2 (cuaderno_r) · construcción
 - **Módulo en curso:** cuaderno_r (pasos 6–8)
-- **Última pregunta:** ¿Paso 1 en pantallas separadas (una cosa por pantalla)? — propuesta del dueño, en análisis
-- **Siguiente paso exacto:** OT-22 ✅ (016–017 en Supabase, 36/36 remoto). Construcción en sesión nueva: OT-21 (preguntas literales p. 64 en paso 5) → OT-23 paso 6 → OT-24 paso 7 → OT-25 paso 8 → OT-26 guía/checklist (plan en docs/plan-construccion.md). PR #2 espera merge. Pendientes: Redirect URLs (dueño), INC-001/002, OT-M.
+- **Última pregunta:** ¿Te gusta el paso 1 en pestañas? Si sí, el mismo patrón en pasos 2–5 (OT-28) y 6–8 (D-063)
+- **Siguiente paso exacto:** OT-27 ✅ (paso 1 en pestañas). Con el visto bueno: OT-28 pestañas en pasos 2–5. OT-22 ✅ (016–017 en Supabase, 36/36 remoto). Construcción en sesión nueva: OT-21 (preguntas literales p. 64 en paso 5) → OT-23 paso 6 → OT-24 paso 7 → OT-25 paso 8 → OT-26 guía/checklist (plan en docs/plan-construccion.md). PR #2 espera merge. Pendientes: Redirect URLs (dueño), INC-001/002, OT-M.
 
 ## Decisiones recientes (últimas 10)
+- D-063 Una cosa por pantalla: pasos en pestañas (paso 1 hecho, OT-27)
 - D-062 016–017 aplicadas en Supabase (36/36 remoto)
 - D-061 APROBADO R2: módulo cerrado, migraciones 016–017 (local 36/36), plan OT-21…OT-26
 - D-060 Pantallas de R2 aprobadas

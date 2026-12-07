@@ -44,7 +44,8 @@ const pausa = (ms) => new Promise((r) => setTimeout(r, ms))
   if (m.panel === m.tarjeta || m.fondo === m.tarjeta) throw new Error('sin distinción de superficies ' + JSON.stringify(m))
   ok(`calificación con números 1–5 de ${m.w}×${m.h} px · panel ${m.panel} ≠ tarjeta ${m.tarjeta} ≠ fondo ${m.fondo} · contenido ${Math.round(m.cont)} de ${m.ventana} px`)
 
-  // OT-17: pasión 3 de 3
+  // OT-17: pasión 3 de 3 (OT-27: vive en su pestaña)
+  await p.getByRole('tab', { name: /Tu pasión/ }).click()
   await lista('Nueva evidencia de tu pasión', ['Podría hablar una hora de compresores', 'Veo videos de refrigeración los domingos', 'Arreglo gratis los aparatos de mis vecinos'])
   await p.getByRole('region', { name: 'Tres evidencias de tu pasión' }).getByText('3 de 3').waitFor(); ok('pasión: «3 de 3»')
   await p.getByLabel('Nueva evidencia de tu pasión').fill('podría hablar una hora de COMPRESORES'); await p.getByLabel('Nueva evidencia de tu pasión').press('Enter')

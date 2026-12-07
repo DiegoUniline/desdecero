@@ -346,3 +346,8 @@ Lo escrito antes pasa a filas, salvo las afirmaciones, que no se reparten (se mu
 **Decisión:** 016 y 017 aplicadas en Supabase (OT-22 terminada). Riesgo aceptado: `es_mi_dolor` y `es_mi_prueba` quedan ejecutables por alumnos con sesión (igual que `es_mi_proyecto`, 004): las usan las políticas RLS y solo responden por ids propios.
 **Origen:** «CONFIRMO aplicar migraciones R2».
 **Evidencia:** `pruebas/r2/evidencia-resuelve.txt` (36/36 local y 36/36 remoto, sin datos residuales).
+
+### D-063 · ux · 2026-12-07
+**Decisión:** una cosa por pantalla: cada paso se divide en pestañas numeradas en el orden del libro, con avance y ✓ por pestaña, botón «Siguiente» y la pestaña guardada en la dirección. La lista de cierre va solo en la última. Se aplicó primero al paso 1 (OT-27); los pasos 2–5 y 6–8 seguirán el mismo patrón si el dueño lo aprueba al verlo.
+**Origen:** el dueño (guía de Apple: una tarea principal por pantalla) → «dale, primero el paso 1».
+**Evidencia:** `docs/ordenes/OT-27.md`.

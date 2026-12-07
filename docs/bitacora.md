@@ -68,3 +68,4 @@
 - 2026-12-07 · arquitecto · R2: P-042 A (D-055), P-043 A (D-056), resultados por persona (D-057), regla español + «Elegir todo» (D-058), tablas y reglas (D-059, cerebro D-202…D-261), pantallas (D-060) · espera APROBADO R2
 - 2026-12-07 · arquitecto · APROBADO R2 (D-061) · cerrar-modulo cuaderno_r (D-262) · 016 del cerebro + 017 reglas · local 36/36 · plan OT-21…OT-26 · espera CONFIRMO aplicar migraciones R2
 - 2026-12-07 · desarrollador · CONFIRMO R2: 016–017 en Supabase · 36/36 remoto (se deshace) · 2 avisos de asesor = riesgo aceptado (D-062) · OT-22 terminada · dueño propone paso 1 en pantallas separadas
+- 2026-12-07 · desarrollador · OT-27 paso 1 en 6 pestañas (D-063) · componente Pestanas + ?parte= · 61/61 unitarias · e2e 11/11 contra Supabase · alumno de prueba borrado · espera visto bueno para pasos 2–5

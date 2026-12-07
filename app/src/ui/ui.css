@@ -147,3 +147,28 @@ select.campo__control { appearance: auto; }
 textarea.campo__control--auto { resize: none; overflow: hidden; }
 textarea.campo__control--crece, .celda textarea.campo__control--crece { min-height: 36px; resize: none; overflow: hidden; line-height: 1.4; white-space: pre-wrap; overflow-wrap: anywhere; }
 .campo__control--calculado { display: flex; align-items: center; background: var(--color-muted); color: var(--color-texto-suave); font-weight: 600; }
+
+/* Pestañas · una cosa por pantalla (D-063) */
+.pestanas { display: flex; flex-direction: column; gap: var(--e-4); min-width: 0; scroll-margin-top: var(--e-4); }
+.pestanas__lista {
+  display: flex; gap: var(--e-2); overflow-x: auto; scrollbar-width: thin;
+  padding: var(--e-1); background: var(--color-tarjeta); border: 1px solid var(--color-borde); border-radius: var(--radio-tarjeta);
+}
+.pestanas__pestana {
+  display: flex; align-items: center; gap: var(--e-2); flex: 1 0 auto; min-height: 44px;
+  padding: var(--e-2) var(--e-3); border: 0; border-radius: var(--radio); background: transparent;
+  color: var(--color-texto-suave); font: inherit; font-size: var(--t-14); text-align: left; cursor: pointer; white-space: nowrap;
+}
+.pestanas__pestana:hover { background: var(--color-muted); color: var(--color-texto); }
+.pestanas__pestana:focus-visible { outline: 2px solid var(--color-foco); outline-offset: 1px; }
+.pestanas__pestana--activa { background: var(--color-info-suave); color: var(--color-texto); font-weight: 600; }
+.pestanas__numero {
+  display: inline-grid; place-items: center; flex: none; width: 24px; height: 24px; border-radius: var(--radio-pildora);
+  border: 1.5px solid currentColor; font-size: var(--t-12); font-weight: 600;
+}
+.pestanas__pestana--activa .pestanas__numero { background: var(--color-acento); border-color: var(--color-acento); color: var(--color-sobre-primario); }
+.pestanas__pestana--completa .pestanas__numero { background: var(--color-exito-suave); border-color: var(--color-exito); color: var(--color-exito); }
+.pestanas__texto { display: flex; flex-direction: column; line-height: 1.2; }
+.pestanas__avance { font-size: var(--t-12); font-weight: 400; color: var(--color-texto-suave); }
+.pestanas__panel { display: flex; flex-direction: column; gap: var(--e-5); min-width: 0; }
+.pestanas__pie { display: flex; justify-content: flex-end; }
