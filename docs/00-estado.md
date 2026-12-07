@@ -4,13 +4,19 @@
 **Última actualización:** 2026-12-07 · **Agente:** desarrollador
 
 ## Dónde vamos
-- **Paso:** Vuelta 3 · R2 · R.1 — Contexto e impacto (arquitecto) · R1 construida y en producción
+- **Paso:** Vuelta 3 · R2 · R.7 — Cierre y aprobación (arquitecto)
 - **Rebanada en curso:** R2 (cuaderno_r) · diseño
 - **Módulo en curso:** cuaderno_r (pasos 6–8)
-- **Última pregunta:** P-042 ¿producto mínimo del paso 7 = vuelta 1 de la bitácora del paso 8?
-- **Siguiente paso exacto:** R2 R.1: confirmar impacto (rebanadas.md) con P-042 y P-043 (dónde vive la matriz de cuatro acciones); luego R.2 tablas con el cerebro. PR #2 (letra de la landing) espera merge del dueño. Pendientes: OT corrección preguntas no literales del paso 5 (D-043), Redirect URLs en Supabase (dueño), INC-001/002, OT-M.
+- **Última pregunta:** ¿APROBADO R2? (tablas, reglas y pantallas ya aprobadas: D-055…D-060)
+- **Siguiente paso exacto:** con «APROBADO R2»: cerrar-modulo cuaderno_r, migración 016–017 del cerebro (pide CONFIRMO para aplicar), plan de construcción OT-21 (preguntas literales p. 64 en paso 5) y OT-22… (pasos 6–8). PR #2 espera merge. Pendientes: Redirect URLs (dueño), INC-001/002, OT-M.
 
 ## Decisiones recientes (últimas 10)
+- D-060 Pantallas de R2 aprobadas
+- D-059 Tablas y 11 reglas de R2 aprobadas
+- D-058 Todo en español; selección múltiple en positivo con «Elegir todo»
+- D-057 Resultados de la prueba: una fila por persona
+- D-056 Matriz de cuatro acciones única en pasos 5 y 6
+- D-055 Producto mínimo = prueba 1 de la bitácora
 - D-054 Acceso con tarjeta de dos paneles y ojito en contraseñas
 - D-053 Páginas públicas indexables en la raíz y app en /app
 - D-052 Regla universal: aprovechar el espacio y separar lo distinto; calificación 1–5 numerada

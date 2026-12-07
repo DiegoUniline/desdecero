@@ -65,3 +65,4 @@
 - 2026-12-07 · desarrollador · OT-17…OT-20 subidas a main por OK del dueño («sí súbelo a main»)
 - 2026-12-07 · desarrollador · landing: letra más chica a pedido del dueño (título 48 px, texto 15 px, citas 16 px); capturas 8/8
 - 2026-12-07 · arquitecto · R2 inicia (R.1): libro pp. 63–89 leído, impacto en rebanadas.md · hallazgo: preguntas de la matriz de cuatro acciones del paso 5 no literales (D-043) · P-042, P-043 abiertas · PR #2 abierto (letra landing)
+- 2026-12-07 · arquitecto · R2: P-042 A (D-055), P-043 A (D-056), resultados por persona (D-057), regla español + «Elegir todo» (D-058), tablas y reglas (D-059, cerebro D-202…D-261), pantallas (D-060) · espera APROBADO R2

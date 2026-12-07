@@ -310,3 +310,28 @@ Lo escrito antes pasa a filas, salvo las afirmaciones, que no se reparten (se mu
 **Decisión:** pantallas de acceso con tarjeta de dos paneles sobre el verde de la marca (referencia del dueño adaptada a Desde Cero): a la izquierda saludo, frase del libro y diagrama de los Tres Sí; a la derecha la marca y el formulario. Todas las contraseñas tienen «ojito» para mostrar/ocultar; los campos obligatorios llevan asterisco. «Olvidé mi contraseña» va bajo el botón. En teléfono se apila y se oculta la ilustración.
 **Origen:** «al login ya hazle su super diseño, ponle el ojito en contraseñas… algo así como este estilo pero de Desde Cero».
 **Evidencia:** pruebas/r1/ot-20/ (4/4 capturas, ojito probado), prueba unitaria del campo de contraseña.
+
+### D-055 · cuaderno_r · 2026-12-07
+**Decisión:** el producto mínimo del paso 7 es la prueba 1 de la bitácora del paso 8. Una sola lista de pruebas por proyecto: cada vuelta nueva copia la anterior y cambia una sola pieza (usuario, dolor, solución, precio o forma de pago, canal), con su propia meta, resultado y decisión.
+**Origen:** P-042 → «A · Una sola lista». Libro p. 84 (bitácora con «1 · Producto mínimo original») y p. 86 (caso de Fernanda).
+
+### D-056 · cuaderno_r · 2026-12-07
+**Decisión:** la matriz de cuatro acciones es una sola por proyecto (`proyectos.accion_*`, sin migrar datos) y se muestra en el paso 5 y en el paso 6 con las preguntas literales de la p. 64 («Eliminar · ¿Qué da por hecho la competencia que al usuario no le importa o le molesta?», etc.). Corrige las preguntas no literales del paso 5 (D-043) → OT-21.
+**Origen:** P-043 → «A · Una sola, en ambos».
+
+### D-057 · cuaderno_r · 2026-12-07
+**Decisión:** los resultados de cada prueba se capturan con una fila por persona a la que se le ofreció (nombre, fecha, resultado: pagó o apartó / lo pensará / no, monto, objeción, qué dijo, siguiente contacto). Ofrecimientos y compromisos se cuentan solos y se comparan con la meta; la lista de seguimiento sale de ahí.
+**Origen:** «A · Una fila por persona». Libro pp. 77–78.
+
+### D-058 · proceso · 2026-12-07
+**Decisión:** todo en español, incluidas las preguntas con opciones. En las de selección múltiple se pregunta en positivo («¿Cuáles apruebas?») y la primera opción es «Elegir todo».
+**Origen:** el dueño: «siempre haz todo en español y en todo agrega una opción que diga elegir todo».
+**Afecta:** CLAUDE.md (candados).
+
+### D-059 · cuaderno_r · 2026-12-07
+**Decisión:** tablas de R2 aprobadas (cerebro D-202…D-261: cruces_dolor_habilidad, propuestas_valor, no_hare, pruebas, prueba_dolores, prueba_alcance, ofrecimientos, proyectos.limite_vueltas) y sus 11 reglas (docs/bocetos/r2-mundo-propuesto.md, grupos A, B y C).
+**Origen:** «Elegir todo» en tablas y en reglas.
+
+### D-060 · cuaderno_r · 2026-12-07
+**Decisión:** pantallas de R2 aprobadas (pasos 6, 7 y 8; docs/bocetos/r2-mundo-propuesto.md, sección R.5). Avisos de R2 solo dentro de la app (objeción repetida, límite de vueltas, fecha de la meta); sin correos ni notificaciones externas.
+**Origen:** «Elegir todo» en pantallas.

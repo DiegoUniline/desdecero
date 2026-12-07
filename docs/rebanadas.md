@@ -73,7 +73,7 @@ Nota: el botón «Preguntar a Diego León» se ve desde R1 pero funciona hasta R
 
 ✅ Aplicadas en Supabase «Desdecero» (D-039) + `004_r1_endurecer_funciones.sql`; 20/20 OK remoto (`pruebas/r1/evidencia-remoto.txt`).
 
-## R2 · Resuelve (pasos 6–8) · Impacto (R.1, 2026-12-07) · 🔨 EN DISEÑO
+## R2 · Resuelve (pasos 6–8) · Impacto (R.1, 2026-12-07) · ✅ impacto confirmado · diseño completo, espera «APROBADO R2»
 Fuente: libro pp. 63–89 (leído). Lo que pide cada paso:
 - **Paso 6 · Solucionador (pp. 63–69):** cruce dolor validado ↔ habilidad · cuatro parámetros (eliminar, reducir, aumentar, crear) contra la competencia · propuesta de valor con plantilla «Para… que… es… que… A diferencia de… nosotros…» · solución en tres partes (qué recibe, cómo, qué cambia) · lista de lo que NO harás · 4 casillas de «Sabes que terminaste».
 - **Paso 7 · Producto mínimo (pp. 70–81):** tipo (preventa, servicio manual, piloto, página de interés, prototipo) · 1–2 dolores · listas «incluye» y «no incluye» · precio de prueba (nunca cero) · meta escrita ANTES (qué medir, cuánto, fecha) · resultados (ofrecimientos, compromisos, qué dijeron) · comparación con la meta · seguimiento (nombre, fecha, objeción, siguiente contacto).
