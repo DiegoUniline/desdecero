@@ -142,3 +142,44 @@
 }
 .frase-valor__lleno { font-weight: 600; color: var(--color-texto); }
 .frase-valor__hueco { color: var(--color-texto-suave); }
+
+/* ── Paso 7 · Producto mínimo (OT-24) ── */
+.tipos-producto { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: var(--e-3); }
+.tipo-producto {
+  display: flex; flex-direction: column; gap: var(--e-2); text-align: left; padding: var(--e-4);
+  border: 1px solid var(--color-borde); border-radius: var(--radio); background: var(--color-tarjeta);
+  color: var(--color-texto); font: inherit; cursor: pointer; min-height: 44px;
+}
+.tipo-producto:hover { background: var(--color-muted); }
+.tipo-producto:focus-visible { outline: 2px solid var(--color-foco); outline-offset: 2px; }
+.tipo-producto--elegido { border: 2px solid var(--color-acento); box-shadow: 0 0 0 3px var(--color-info-suave); }
+.tipo-producto__nombre { font-weight: 700; font-size: var(--t-16); }
+.tipo-producto__quees { font-size: var(--t-14); }
+.tipo-producto__sirve { font-size: var(--t-14); color: var(--color-texto-suave); }
+.tipo-producto__rotulo { display: block; font-size: var(--t-12); font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
+.dolores-prueba { border: 0; padding: 0; margin: 0; }
+.dolor-prueba { display: flex; align-items: center; gap: var(--e-3); padding: var(--e-3); border: 1px solid var(--color-borde); border-radius: var(--radio); cursor: pointer; }
+.dolor-prueba input { width: 20px; height: 20px; flex: none; }
+.dolor-prueba__texto { flex: 1; min-width: 0; }
+.dolor-prueba:has(input:disabled) { color: var(--color-texto-suave); cursor: not-allowed; }
+.agregar-ofrecimiento select { width: auto; flex: none; }
+.marcador-corto { margin: 0 0 var(--e-3); display: flex; flex-wrap: wrap; align-items: center; gap: var(--e-2); }
+.marcador { display: grid; gap: var(--e-4); margin-bottom: var(--e-4); }
+.marcador__principal { display: flex; flex-direction: column; gap: var(--e-1); }
+.marcador__numero { font-size: var(--t-32); font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.marcador__de { font-size: var(--t-20); color: var(--color-texto-suave); font-weight: 600; }
+.marcador__que { color: var(--color-texto-suave); }
+.marcador__datos { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: var(--e-3); margin: 0; }
+.marcador__datos div { border: 1px solid var(--color-borde); border-radius: var(--radio); padding: var(--e-3); }
+.marcador__datos dt { font-size: var(--t-12); color: var(--color-texto-suave); }
+.marcador__datos dd { margin: 0; font-size: var(--t-20); font-weight: 700; font-variant-numeric: tabular-nums; }
+.contactos { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--e-2); }
+.contactos li { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e-2); padding: var(--e-2) 0; border-bottom: 1px solid var(--color-borde); }
+.contactos__fecha { font-variant-numeric: tabular-nums; font-weight: 600; }
+.contactos__nombre { font-weight: 600; }
+/* Ningún texto cortado (D-050): las opciones más largas caben completas. */
+.tabla-ofrecimientos .col-fecha { width: 150px; }
+.tabla-ofrecimientos .col-resultado { width: 160px; }
+.tabla-ofrecimientos .col-monto { width: 110px; }
+.tabla-ofrecimientos .col-objecion { width: 200px; }
+.tabla-ofrecimientos select.campo__control { width: 100%; text-overflow: clip; }

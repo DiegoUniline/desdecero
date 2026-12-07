@@ -361,3 +361,8 @@ Lo escrito antes pasa a filas, salvo las afirmaciones, que no se reparten (se mu
 **Decisión:** paso 6 construido (OT-23). 🧭 En el cruce dolor–habilidad se listan los dolores marcados para validar con su estado del paso 4 («Confirmado / Sin confirmar»), no solo los confirmados, para no bloquear a quien aún no termina el paso 4.
 **Origen:** «sí, súbelo a main y sigue con OT-23».
 **Evidencia:** `docs/ordenes/OT-23.md`.
+
+### D-066 · cuaderno_r · 2026-12-07
+**Decisión:** paso 7 construido (OT-24) en 6 pestañas. 🧭 «Resultado» va después de «A quién se lo ofreciste» (orden del libro: ofrecer y luego comparar); para la meta cuentan los compromisos hasta su fecha; «Otra» no cuenta como objeción repetida. Se corrigió la traducción de errores para que las reglas de R2 se muestren tal cual.
+**Origen:** «sí, súbelo a main y sigue con OT-24».
+**Evidencia:** `docs/ordenes/OT-24.md`.

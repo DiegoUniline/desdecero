@@ -1,0 +1,17 @@
+OK el paso 7 se abre desde el menú · 6 pestañas: Tipo · Dolor · Incluye / No incluye · Precio y meta · A quién se lo ofreciste · Resultado
+OK sin prueba, las otras pestañas mandan a «Tipo»
+OK 5 tipos con su «sirve para» · elegir Piloto y luego Preventa (una sola prueba) → ✓
+OK 1 o 2 dolores: con 2 elegidos el tercero se bloquea; quitar y volver a marcar reactiva la misma fila
+OK dos listas: 2 incluye · 1 no incluye → ✓
+OK sin precio ni meta, no aparece el renglón para ofrecer
+OK precio 0 → la BD lo rechaza con «lo gratis no valida nada»
+OK precio, forma de pago y meta (qué, cuánto, fecha) → ✓
+OK 4 ofrecimientos en tabla · «Está caro.» 3 veces → aviso de pista para la reingeniería
+OK «Próximos contactos»: Sofía (mañana) antes que Luz; quienes pagaron no salen
+OK marcador corto «Compromisos 2 de 3»
+OK al primer ofrecimiento aparece «Meta escrita el …» y la meta queda bloqueada
+OK marcador: 2 de 3 anticipos · En curso · faltan 14 días · cobrado $3,900.00
+OK «Lo que pasó» guardado · lista de cierre solo en la última pestaña
+OK al recargar, todo sigue en Supabase
+NOTA teléfono 390 px: desborde horizontal 596px (pendiente OT-M)
+OK sin errores en consola (salvo el 400 esperado del precio 0)

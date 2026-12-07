@@ -271,3 +271,54 @@ export interface NoHare extends Base {
   proyecto_id: string
   texto: string
 }
+
+export type TipoProducto = 'preventa' | 'servicio_manual' | 'piloto' | 'pagina_interes' | 'prototipo'
+export type PiezaCambiada = 'usuario' | 'dolor' | 'solucion' | 'precio_forma_pago' | 'canal'
+export type DecisionVuelta = 'seguir' | 'cambiar_rumbo' | 'detenerte'
+
+/** R2 · Paso 7 (vuelta 1) y paso 8 (vueltas siguientes): una prueba con su producto mínimo y su meta (pp. 71–72, D-055). */
+export interface Prueba extends Base {
+  proyecto_id: string
+  numero: number
+  tipo: TipoProducto
+  pieza_cambiada: PiezaCambiada | null
+  que_cambie: string | null
+  por_que: string | null
+  precio_prueba: number | null
+  forma_pago: string | null
+  meta_que_mide: string | null
+  meta_cuanto: number | null
+  meta_fecha: string | null
+  /** La pone la BD al registrar el primer ofrecimiento; desde ahí la meta ya no cambia (p. 79). */
+  meta_escrita_el: string | null
+  resultado_texto: string | null
+  decision: DecisionVuelta | null
+}
+
+/** R2 · Paso 7: el dolor (uno o dos) que resuelve la prueba (p. 71). */
+export interface PruebaDolor extends Base {
+  prueba_id: string
+  dolor_id: string
+}
+
+/** R2 · Paso 7: las dos listas «incluye / no incluye» (p. 72). */
+export interface PruebaAlcance extends Base {
+  prueba_id: string
+  tipo: 'incluye' | 'no_incluye'
+  texto: string
+}
+
+export type ResultadoOfrecimiento = 'pago_aparto' | 'lo_pensara' | 'no'
+export type Objecion = 'caro' | 'lo_pensare' | 'ya_tengo' | 'ahorita_no' | 'y_si_no_funciona' | 'otra'
+
+/** R2 · Paso 7: a quién se lo ofreciste y qué pasó; también es la lista de seguimiento (p. 77). */
+export interface Ofrecimiento extends Base {
+  prueba_id: string
+  nombre: string
+  fecha: string | null
+  resultado: ResultadoOfrecimiento
+  monto: number | null
+  objecion: Objecion | null
+  que_dijo: string | null
+  siguiente_contacto: string | null
+}
