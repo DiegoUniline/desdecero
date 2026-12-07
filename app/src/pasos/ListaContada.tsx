@@ -11,8 +11,8 @@ export interface Elemento {
 interface Props {
   titulo: string
   ayuda?: string
-  /** Cuántas pide el libro («tres evidencias», «tres amenazas»). */
-  meta: number
+  /** Cuántas pide el libro («tres evidencias», «tres amenazas»). Sin meta del libro: solo se cuenta. */
+  meta?: number
   elementos: Elemento[]
   alAgregar: (texto: string) => Promise<unknown>
   alArchivar: (id: string) => Promise<unknown>
@@ -48,7 +48,7 @@ export function ListaContada({ titulo, ayuda, meta, elementos, alAgregar, alArch
     <section className="lista-contada" aria-label={titulo}>
       <header className="foda__cabeza">
         <h4>{titulo}</h4>
-        <Chip tono={n >= meta ? 'exito' : 'neutro'}>{`${n} de ${meta}`}</Chip>
+        <Chip tono={meta && n >= meta ? 'exito' : 'neutro'}>{meta ? `${n} de ${meta}` : `${n}`}</Chip>
       </header>
       {ayuda && <p className="paso__nota">{ayuda}</p>}
       <ul className="habilidades__lista" aria-label={`Lista de ${titulo}`}>

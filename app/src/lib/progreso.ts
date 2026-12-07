@@ -1,8 +1,8 @@
 import type { AvancePaso, EstadoAvance, PasoMetodo, ResultadoIdea } from '../datos/tipos'
 import type { TonoChip } from '../ui'
 
-/** Pasos construidos en R1 (los demás llegan en R2/R3). */
-export const PASOS_DISPONIBLES = [1, 2, 3, 4, 5]
+/** Pasos construidos (R1: 1–5; R2: 6–8 conforme se terminan). */
+export const PASOS_DISPONIBLES = [1, 2, 3, 4, 5, 6]
 export const TOTAL_PASOS = 12
 
 export const NOMBRE_ETAPA: Record<string, string> = { C: 'Conócete', E: 'Escucha', R: 'Resuelve', O: 'Organiza', GO: 'Let’s go' }
@@ -32,7 +32,7 @@ export function pasosTerminados(avances: AvancePaso[], pasos: PasoMetodo[], proy
   return n
 }
 
-/** Primer paso disponible (2–5) sin terminar; null si ya terminó todos los de R1. */
+/** Primer paso disponible sin terminar; null si ya terminó todos los construidos. */
 export function siguientePaso(avances: AvancePaso[], pasos: PasoMetodo[], proyectoId: string): number | null {
   for (const n of PASOS_DISPONIBLES) {
     if (n === 1) continue

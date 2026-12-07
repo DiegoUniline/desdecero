@@ -7,6 +7,7 @@ import { Paso2 } from './Paso2'
 import { Paso3 } from './Paso3'
 import { Paso4 } from './Paso4'
 import { Paso5 } from './Paso5'
+import { Paso6 } from './Paso6'
 
 /** /proyecto/:pid/paso/:n → la pantalla del paso para ese proyecto. */
 export function PasoProyecto() {
@@ -36,7 +37,9 @@ export function PasoProyecto() {
       return <Paso4 {...props} />
     case 5:
       return <Paso5 {...props} />
+    case 6:
+      return <Paso6 {...props} />
     default:
-      return <Aviso tono="info">El paso {n} llega en la siguiente parte del cuaderno. Por ahora puedes trabajar los pasos 1 a 5.</Aviso>
+      return <Aviso tono="info">El paso {n} llega en la siguiente parte del cuaderno. Por ahora puedes trabajar los pasos 1 a 6.</Aviso>
   }
 }

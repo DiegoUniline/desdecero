@@ -356,3 +356,8 @@ Lo escrito antes pasa a filas, salvo las afirmaciones, que no se reparten (se mu
 **Decisión:** pestañas (D-063) en los pasos 2–5 (OT-28): paso 3 con una pestaña por grupo, el elegido primero. Los pasos 6–8 nacen con este patrón.
 **Origen:** «sí, aplícalo a los pasos 2 a 5».
 **Evidencia:** `docs/ordenes/OT-28.md`.
+
+### D-065 · cuaderno_r · 2026-12-07
+**Decisión:** paso 6 construido (OT-23). 🧭 En el cruce dolor–habilidad se listan los dolores marcados para validar con su estado del paso 4 («Confirmado / Sin confirmar»), no solo los confirmados, para no bloquear a quien aún no termina el paso 4.
+**Origen:** «sí, súbelo a main y sigue con OT-23».
+**Evidencia:** `docs/ordenes/OT-23.md`.
