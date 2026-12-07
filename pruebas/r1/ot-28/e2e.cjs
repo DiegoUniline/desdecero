@@ -83,9 +83,9 @@ const falla = (m) => { throw new Error(m) }
   await tab(/Amenazas y oportunidades.*completa/).waitFor()
   ok('Paso 5 · tres amenazas y tres oportunidades → pestaña con ✓ (6 de 6)')
   await foto('06-paso5-amenazas')
-  await tab(/Qué haré distinto/).click(); await p.getByLabel('Eliminar').waitFor()
+  await tab(/Cuatro acciones/).click(); await p.getByLabel('Eliminar').waitFor()
   if (await cierre()) falla('paso 5: la lista de cierre aparece fuera de la última pestaña')
-  ok('Paso 5 · «¿Qué haré distinto?» en su pestaña, sin la lista de cierre')
+  ok('Paso 5 · «Cuatro acciones» en su pestaña, sin la lista de cierre')
 
   // Teléfono
   const pt = await (await b.newContext({ ...devices['iPhone 13'], storageState: await ctx.storageState() })).newPage()

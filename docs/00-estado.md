@@ -7,8 +7,8 @@
 - **Paso:** Vuelta 3 · R2 · R.8–R.9 — Base de datos y plan de construcción (✅ APROBADO R2, D-061)
 - **Rebanada en curso:** R2 (cuaderno_r) · construcción
 - **Módulo en curso:** cuaderno_r (pasos 6–8)
-- **Última pregunta:** ¿Sigo con OT-21 (preguntas literales p. 64 en el paso 5) y la construcción de R2?
-- **Siguiente paso exacto:** OT-27 ✅ y OT-28 ✅ (pasos 1–5 en pestañas). Sigue OT-21. OT-22 ✅ (016–017 en Supabase, 36/36 remoto). Construcción en sesión nueva: OT-21 (preguntas literales p. 64 en paso 5) → OT-23 paso 6 → OT-24 paso 7 → OT-25 paso 8 → OT-26 guía/checklist (plan en docs/plan-construccion.md). PR #2 fusionado en main (8ec8179), Cloudflare compiló bien. Pendientes: Redirect URLs (dueño), INC-001/002, OT-M.
+- **Última pregunta:** ¿Sigo con OT-23 (pantallas del paso 6 · Solucionador)?
+- **Siguiente paso exacto:** OT-27 ✅ y OT-28 ✅ (pasos 1–5 en pestañas). OT-21 ✅ (cuatro acciones literales). Sigue OT-23. OT-22 ✅ (016–017 en Supabase, 36/36 remoto). Construcción en sesión nueva: OT-21 (preguntas literales p. 64 en paso 5) → OT-23 paso 6 → OT-24 paso 7 → OT-25 paso 8 → OT-26 guía/checklist (plan en docs/plan-construccion.md). PR #2 fusionado en main (8ec8179), Cloudflare compiló bien. Pendientes: Redirect URLs (dueño), INC-001/002, OT-M.
 
 ## Decisiones recientes (últimas 10)
 - D-064 Pestañas también en pasos 2–5 (OT-28)

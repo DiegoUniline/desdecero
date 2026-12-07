@@ -7,8 +7,8 @@ OK Paso 4 · pestañas: Antes de preguntar · Entrevistas · Resultado
 OK Paso 4 · «Antes de preguntar» con metas, afirmaciones y guion; avance «1 de 3» al poner la meta
 OK Paso 4 · «Entrevistas» cuenta contra la meta (0 de 10)
 OK Paso 4 · «Resultado» con la decisión y la lista de cierre
-OK Paso 5 · pestañas: Tu competencia · Tabla comparativa · ¿Qué haré distinto? · Amenazas y oportunidades
+OK Paso 5 · pestañas: Tu competencia · Tabla comparativa · Cuatro acciones · Amenazas y oportunidades
 OK Paso 5 · tres amenazas y tres oportunidades → pestaña con ✓ (6 de 6)
-OK Paso 5 · «¿Qué haré distinto?» en su pestaña, sin la lista de cierre
+OK Paso 5 · «Cuatro acciones» en su pestaña, sin la lista de cierre
 OK teléfono: paso 4 abre directo en «Entrevistas» · sin desborde
 OK sin errores en consola

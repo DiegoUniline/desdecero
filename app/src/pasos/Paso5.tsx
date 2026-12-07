@@ -5,6 +5,8 @@ import type { AmenazaOportunidad, Calificacion, Competidor, Criterio, Proyecto }
 import { Chip, ControlGuardado, Pestanas, Tarjeta, usePestanaEnUrl, type Opcion } from '../ui'
 import { AgregarFila, BotonArchivar } from './comunes'
 import { ListaContada } from './ListaContada'
+import { CuatroAcciones } from './CuatroAcciones'
+import { accionesEscritas } from './acciones'
 import { SI_NO, aSiNo, deSiNo } from './siNo'
 import { PlantillaPaso } from './PlantillaPaso'
 import { usePaso } from './usePaso'
@@ -53,11 +55,8 @@ export function Paso5({ proyecto }: { proyecto: Proyecto }) {
     await paso.alEditar()
     await competidores.actualizar(c.id, { [campo]: v } as Partial<Competidor>)
   }
-  const area = (campo: keyof Proyecto, etiqueta: string, ayuda?: string) => (
-    <ControlGuardado tipo="area" etiqueta={etiqueta} ayuda={ayuda} valor={proyecto[campo] as string | null} alGuardar={guardarProyecto(campo)} />
-  )
 
-  const acciones = [proyecto.accion_eliminar, proyecto.accion_reducir, proyecto.accion_incrementar, proyecto.accion_crear].filter((v) => v?.trim()).length
+  const acciones = accionesEscritas(proyecto)
   const nAmenazas = Math.min(3, hallazgos.filas.filter((h) => h.tipo === 'amenaza').length)
   const nOportunidades = Math.min(3, hallazgos.filas.filter((h) => h.tipo === 'oportunidad').length)
 
@@ -70,7 +69,7 @@ export function Paso5({ proyecto }: { proyecto: Proyecto }) {
         pestanas={[
           { id: 'competencia', etiqueta: 'Tu competencia', avance: `${competidores.filas.length} competidor${competidores.filas.length === 1 ? '' : 'es'}`, completa: competidores.filas.length > 0 },
           { id: 'tabla', etiqueta: 'Tabla comparativa', avance: `${criterios.filas.length} criterio${criterios.filas.length === 1 ? '' : 's'}` },
-          { id: 'distinto', etiqueta: '¿Qué haré distinto?', avance: `${acciones} de 4`, completa: acciones === 4 },
+          { id: 'distinto', etiqueta: 'Cuatro acciones', avance: `${acciones} de 4`, completa: acciones === 4 },
           { id: 'amenazas', etiqueta: 'Amenazas y oportunidades', avance: `${nAmenazas + nOportunidades} de 6`, completa: nAmenazas + nOportunidades === 6 },
         ]}
       >
@@ -110,13 +109,8 @@ export function Paso5({ proyecto }: { proyecto: Proyecto }) {
       )}
 
       {parte === 'distinto' && (
-      <Tarjeta titulo="¿Qué haré distinto?">
-        <div className="rejilla-2">
-          {area('accion_eliminar', 'Eliminar', '¿Qué hace todo el mundo que el cliente no valora?')}
-          {area('accion_reducir', 'Reducir', '¿Qué se puede dar en menor medida?')}
-          {area('accion_incrementar', 'Incrementar', '¿Qué debería ser mucho mejor que lo que hay?')}
-          {area('accion_crear', 'Crear', '¿Qué nadie ofrece y el cliente agradecería?')}
-        </div>
+      <Tarjeta titulo={<>La herramienta: matriz de cuatro acciones <span className="tarjeta__pag">p. 61</span></>}>
+        <CuatroAcciones proyecto={proyecto} alGuardar={guardarProyecto} />
       </Tarjeta>
       )}
 
