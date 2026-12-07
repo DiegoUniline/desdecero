@@ -261,3 +261,12 @@ OT-16 terminada.
 - pruebas/r1/evidencia-foda-personas.txt;
 - pruebas/r1/ot-16/.
 
+### D-050 · ux · 2026-12-07
+**Decisión (principio del dueño):** Todo debe ser medible y fácil, y ningún texto se pierde.
+- **Medible:** lo que el libro pide contar («tres frases», «al menos diez», «tres evidencias») se captura por filas, con contador «N de M».
+- **Fácil:** escribir y dar Enter para agregar; calificar con un clic donde aplique; conectar lo que ya se capturó (p. ej. «Pasar a fortalezas», el top 3 de habilidades).
+- **Sin texto perdido:** ninguna caja corta ni esconde su contenido; crece hacia abajo.
+- Aplica a toda pantalla nueva o revisada (amplía D-047).
+
+**Origen:** el dueño, al revisar OT-16: «Así va hermoso… la idea que todo sea medible, fácil, no se pierda texto».
+

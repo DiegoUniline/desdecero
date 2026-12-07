@@ -58,3 +58,4 @@
 - 2026-12-06 · desarrollador · reporte del dueño: texto cortado en tablas · análisis (5 tablas, 4 afectadas) · eligió «Plegables» para Paso 3 · OT-15 terminada · INC-002 (caja no se medía al angostarse la columna) RED→GREEN · D-047
 - 2026-12-06 · desarrollador · OK OT-16 · tablas foda_personal y respuestas_personas aprobadas (cerebro) · 012–013 probadas en local 15/15 · pantallas FODA con ejes del libro y tres personas · 47 unitarias · D-048 · espera CONFIRMO 012–013
 - 2026-12-07 · desarrollador · CONFIRMO FODA: 012–013 en Supabase · 8/8 remoto · asesor sin avisos nuevos · e2e 12/12 · aviso p. 30 duplicado quitado del resumen · D-049 · OT-16 terminada
+- 2026-12-07 · desarrollador · D-050 principio del dueño: todo medible, fácil y sin texto perdido · inventario de cuadros de texto que faltan
