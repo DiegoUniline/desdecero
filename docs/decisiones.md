@@ -351,3 +351,8 @@ Lo escrito antes pasa a filas, salvo las afirmaciones, que no se reparten (se mu
 **Decisión:** una cosa por pantalla: cada paso se divide en pestañas numeradas en el orden del libro, con avance y ✓ por pestaña, botón «Siguiente» y la pestaña guardada en la dirección. La lista de cierre va solo en la última. Se aplicó primero al paso 1 (OT-27); los pasos 2–5 y 6–8 seguirán el mismo patrón si el dueño lo aprueba al verlo.
 **Origen:** el dueño (guía de Apple: una tarea principal por pantalla) → «dale, primero el paso 1».
 **Evidencia:** `docs/ordenes/OT-27.md`.
+
+### D-064 · ux · 2026-12-07
+**Decisión:** pestañas (D-063) en los pasos 2–5 (OT-28): paso 3 con una pestaña por grupo, el elegido primero. Los pasos 6–8 nacen con este patrón.
+**Origen:** «sí, aplícalo a los pasos 2 a 5».
+**Evidencia:** `docs/ordenes/OT-28.md`.

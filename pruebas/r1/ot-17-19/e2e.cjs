@@ -63,7 +63,7 @@ const pausa = (ms) => new Promise((r) => setTimeout(r, ms))
   await foto('02-paso4')
 
   // OT-17: Paso 5 amenazas / oportunidades
-  await p.goto(B + `/app/proyecto/${pid}/paso/5`)
+  await p.goto(B + `/app/proyecto/${pid}/paso/5?parte=amenazas`) // OT-28: su pestaña
   await lista('Nueva amenaza', ['Técnicos baratos sin factura', 'Cadenas con servicio propio', 'Refacciones que suben de precio'])
   await lista('Nueva oportunidad', ['Nadie da mantenimiento preventivo', 'Atención en menos de 2 horas', 'Pago con tarjeta en sitio'])
   for (const t of ['amenazas', 'oportunidades']) await p.getByRole('region', { name: new RegExp(t, 'i') }).getByText('3 de 3').first().waitFor()

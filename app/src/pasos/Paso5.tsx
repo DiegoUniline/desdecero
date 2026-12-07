@@ -2,12 +2,14 @@ import { useState } from 'react'
 import { useCuaderno } from '../cuaderno/contexto'
 import { useFilas } from '../datos/useFilas'
 import type { AmenazaOportunidad, Calificacion, Competidor, Criterio, Proyecto } from '../datos/tipos'
-import { Chip, ControlGuardado, Tarjeta, type Opcion } from '../ui'
+import { Chip, ControlGuardado, Pestanas, Tarjeta, usePestanaEnUrl, type Opcion } from '../ui'
 import { AgregarFila, BotonArchivar } from './comunes'
 import { ListaContada } from './ListaContada'
 import { SI_NO, aSiNo, deSiNo } from './siNo'
 import { PlantillaPaso } from './PlantillaPaso'
 import { usePaso } from './usePaso'
+
+const PARTES = ['competencia', 'tabla', 'distinto', 'amenazas']
 
 const TIPOS: Opcion[] = [
   { valor: 'directa', texto: 'Directa' },
@@ -24,6 +26,7 @@ const CALIFICACIONES: Opcion[] = [
 export function Paso5({ proyecto }: { proyecto: Proyecto }) {
   const { actualizarProyecto } = useCuaderno()
   const paso = usePaso(5, proyecto.id)
+  const [parte, irA] = usePestanaEnUrl(PARTES)
   const competidores = useFilas<Competidor>('competidores', { proyecto_id: proyecto.id })
   const criterios = useFilas<Criterio>('criterios_comparacion', { proyecto_id: proyecto.id })
   const hallazgos = useFilas<AmenazaOportunidad>('amenazas_oportunidades', { proyecto_id: proyecto.id })
@@ -54,8 +57,24 @@ export function Paso5({ proyecto }: { proyecto: Proyecto }) {
     <ControlGuardado tipo="area" etiqueta={etiqueta} ayuda={ayuda} valor={proyecto[campo] as string | null} alGuardar={guardarProyecto(campo)} />
   )
 
+  const acciones = [proyecto.accion_eliminar, proyecto.accion_reducir, proyecto.accion_incrementar, proyecto.accion_crear].filter((v) => v?.trim()).length
+  const nAmenazas = Math.min(3, hallazgos.filas.filter((h) => h.tipo === 'amenaza').length)
+  const nOportunidades = Math.min(3, hallazgos.filas.filter((h) => h.tipo === 'oportunidad').length)
+
   return (
-    <PlantillaPaso paso={paso} proyecto={proyecto.nombre}>
+    <PlantillaPaso paso={paso} proyecto={proyecto.nombre} conCierre={parte === 'amenazas'}>
+      <Pestanas
+        etiqueta="Partes del paso 5"
+        activa={parte}
+        alCambiar={irA}
+        pestanas={[
+          { id: 'competencia', etiqueta: 'Tu competencia', avance: `${competidores.filas.length} competidor${competidores.filas.length === 1 ? '' : 'es'}`, completa: competidores.filas.length > 0 },
+          { id: 'tabla', etiqueta: 'Tabla comparativa', avance: `${criterios.filas.length} criterio${criterios.filas.length === 1 ? '' : 's'}` },
+          { id: 'distinto', etiqueta: '¿Qué haré distinto?', avance: `${acciones} de 4`, completa: acciones === 4 },
+          { id: 'amenazas', etiqueta: 'Amenazas y oportunidades', avance: `${nAmenazas + nOportunidades} de 6`, completa: nAmenazas + nOportunidades === 6 },
+        ]}
+      >
+      {parte === 'competencia' && (
       <Tarjeta titulo="Tu competencia">
         <p className="seccion__desc">Directa (vende lo mismo), indirecta (resuelve el dolor de otra forma) y alternativa (lo que la gente hace hoy, aunque sea «nada»).</p>
         <div className="pila">
@@ -73,7 +92,9 @@ export function Paso5({ proyecto }: { proyecto: Proyecto }) {
           />
         </div>
       </Tarjeta>
+      )}
 
+      {parte === 'tabla' && (
       <Tarjeta titulo="Tabla comparativa">
         <p className="seccion__desc">Escribe lo que le importa a tu cliente (precio, rapidez, trato…) y califica a cada competidor.</p>
         <TablaComparativa
@@ -86,7 +107,9 @@ export function Paso5({ proyecto }: { proyecto: Proyecto }) {
           }}
         />
       </Tarjeta>
+      )}
 
+      {parte === 'distinto' && (
       <Tarjeta titulo="¿Qué haré distinto?">
         <div className="rejilla-2">
           {area('accion_eliminar', 'Eliminar', '¿Qué hace todo el mundo que el cliente no valora?')}
@@ -95,13 +118,17 @@ export function Paso5({ proyecto }: { proyecto: Proyecto }) {
           {area('accion_crear', 'Crear', '¿Qué nadie ofrece y el cliente agradecería?')}
         </div>
       </Tarjeta>
+      )}
 
+      {parte === 'amenazas' && (
       <Tarjeta titulo={<>Tres amenazas y tres oportunidades <span className="tarjeta__pag">p. 56 · p. 60</span></>}>
         <div className="rejilla-2">
           {lista('amenaza', 'Amenazas', 'Las amenazas son lo que tu competencia hace mejor o lo que podría hacer para frenarte.')}
           {lista('oportunidad', 'Oportunidades', 'Las oportunidades son lo que nadie hace bien y a tus usuarios les importa.')}
         </div>
       </Tarjeta>
+      )}
+      </Pestanas>
     </PlantillaPaso>
   )
 }
