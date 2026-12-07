@@ -137,5 +137,6 @@ select.campo__control { appearance: auto; }
 .celda .campo__control:hover { border-color: var(--color-borde); }
 .celda .campo__control:focus { background: var(--color-tarjeta); }
 .celda textarea.campo__control { min-height: 36px; }
+textarea.campo__control--auto { resize: none; overflow: hidden; }
 textarea.campo__control--crece, .celda textarea.campo__control--crece { min-height: 36px; resize: none; overflow: hidden; line-height: 1.4; white-space: pre-wrap; overflow-wrap: anywhere; }
 .campo__control--calculado { display: flex; align-items: center; background: var(--color-muted); color: var(--color-texto-suave); font-weight: 600; }

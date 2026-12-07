@@ -270,3 +270,15 @@ OT-16 terminada.
 
 **Origen:** el dueño, al revisar OT-16: «Así va hermoso… la idea que todo sea medible, fácil, no se pierda texto».
 
+### D-051 · cuaderno_ce · 2026-12-07
+**Decisión:** Se aplica D-050 a lo que faltaba (OT-17):
+- **Todas las cajas de texto** crecen con su contenido.
+- **Por filas, con contador «N de 3»:**
+  - las tres evidencias de pasión (`evidencias_pasion`);
+  - las tres amenazas y tres oportunidades (`amenazas_oportunidades`).
+- **Afirmaciones de dolores:** se escriben una por cada dolor marcado para validar (`dolores.afirmacion`).
+
+Lo escrito antes pasa a filas, salvo las afirmaciones, que no se reparten (se muestran como «Lo que tenías escrito»).
+**Origen:** «Confirmo» del dueño a OT-17 con las cuatro partes.
+**Afecta:** Pasos 1, 4 y 5; migraciones 014–015 (pendientes de CONFIRMO).
+

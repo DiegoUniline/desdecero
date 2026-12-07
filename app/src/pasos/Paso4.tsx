@@ -56,7 +56,7 @@ export function Paso4({ proyecto }: { proyecto: Proyecto }) {
             alGuardar={guardarProyecto('meta_confirman')}
           />
         </div>
-        <ControlGuardado tipo="area" etiqueta="Mis dolores escritos como afirmaciones" ayuda="Ej.: «A las dueñas de estéticas se les pierden citas cada semana»." valor={proyecto.dolores_afirmaciones} alGuardar={guardarProyecto('dolores_afirmaciones')} />
+        <Afirmaciones dolores={dolores} alEditar={paso.alEditar} textoAnterior={proyecto.dolores_afirmaciones} />
         <ControlGuardado tipo="area" filas={6} etiqueta="Mi guion de entrevista" ayuda="Pregunta por el pasado («¿cuándo fue la última vez…?»), no por el futuro («¿comprarías…?»)." valor={proyecto.guion_entrevista} alGuardar={guardarProyecto('guion_entrevista')} />
       </Tarjeta>
 
@@ -215,5 +215,43 @@ function FichaEntrevista({ numero, entrevista: e, dolores, opcionesGrupo, alGuar
         </div>
       </div>
     </details>
+  )
+}
+
+/** Libro p. 48 y p. 53: un renglón por cada dolor que marcaste para validar en el paso 3, escrito como afirmación (OT-17). */
+function Afirmaciones({ dolores, alEditar, textoAnterior }: { dolores: ReturnType<typeof useFilas<Dolor>>; alEditar: () => Promise<void>; textoAnterior: string | null }) {
+  const escritas = dolores.filas.filter((d) => d.afirmacion?.trim()).length
+  return (
+    <section className="lista-contada" aria-label="Tus dolores como afirmaciones">
+      <header className="foda__cabeza">
+        <h4>Tus dolores escritos como afirmaciones <span className="guia__pag">p. 48</span></h4>
+        {dolores.filas.length > 0 && <Chip tono={escritas === dolores.filas.length ? 'exito' : 'neutro'}>{`${escritas} de ${dolores.filas.length} escritas`}</Chip>}
+      </header>
+      <p className="paso__nota">Escribe tus tres dolores principales como afirmaciones: "Los dueños de fondas pierden mercancía al menos una vez al año porque el técnico no llega a tiempo".</p>
+      {dolores.filas.length === 0 ? (
+        <Aviso tono="info">En el paso 3 marca con «¿Validar?» los dolores que vas a comprobar; aparecerán aquí para escribirlos como afirmación.</Aviso>
+      ) : (
+        dolores.filas.map((d) => (
+          <ControlGuardado
+            key={d.id}
+            tipo="area"
+            crece
+            etiqueta={`Dolor: ${d.dolor}`}
+            placeholder="Quién, qué le pasa, cada cuánto y por qué"
+            valor={d.afirmacion}
+            alGuardar={async (v) => {
+              await alEditar()
+              await dolores.actualizar(d.id, { afirmacion: (v as string | null)?.trim() || null })
+            }}
+          />
+        ))
+      )}
+      {textoAnterior?.trim() && (
+        <div className="personas__anterior">
+          <span className="paso__nota">Lo que tenías escrito (cópialo a su dolor):</span>
+          <p>{textoAnterior}</p>
+        </div>
+      )}
+    </section>
   )
 }

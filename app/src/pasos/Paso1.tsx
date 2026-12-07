@@ -1,17 +1,16 @@
 import { useCuaderno } from '../cuaderno/contexto'
 import { useFilas } from '../datos/useFilas'
-import type { FraseFoda, Perfil, RespuestaPersona } from '../datos/tipos'
+import type { EvidenciaPasion, FraseFoda, Perfil, RespuestaPersona } from '../datos/tipos'
 import { dinero } from '../lib/formato'
 import { ControlGuardado, Tarjeta } from '../ui'
 import { PlantillaPaso } from './PlantillaPaso'
 import { Foda } from './Foda'
 import { Habilidades } from './Habilidades'
+import { ListaContada } from './ListaContada'
 import { TresPersonas } from './TresPersonas'
 import { useHabilidades } from './habilidades'
 import { herramienta, paginasDePasos } from './libro'
 import { usePaso } from './usePaso'
-
-type CampoTexto = keyof Pick<Perfil, 'pasion' | 'conclusion'>
 
 /** Paso 1 · Tú, el emprendedor (perfil del alumno, D-018). */
 export function Paso1() {
@@ -22,6 +21,7 @@ export function Paso1() {
   const habilidades = useHabilidades()
   const frases = useFilas<FraseFoda>('foda_personal', { usuario_id: usuarioId })
   const respuestas = useFilas<RespuestaPersona>('respuestas_personas', { usuario_id: usuarioId })
+  const evidencias = useFilas<EvidenciaPasion>('evidencias_pasion', { usuario_id: usuarioId })
   const g = paso.guia
 
   if (!perfil) return <PlantillaPaso paso={paso}>{perfiles.cargando ? <p className="cargando">Cargando…</p> : null}</PlantillaPaso>
@@ -30,9 +30,6 @@ export function Paso1() {
     await paso.alEditar()
     await perfiles.actualizar(perfil.id, { [campo]: v } as Partial<Perfil>)
   }
-  const area = (campo: CampoTexto, etiqueta: string, ayuda?: string) => (
-    <ControlGuardado tipo="area" etiqueta={etiqueta} ayuda={ayuda} valor={perfil[campo]} alGuardar={guardar(campo)} />
-  )
 
   return (
     <PlantillaPaso paso={paso}>
@@ -54,7 +51,18 @@ export function Paso1() {
       />
 
       <Tarjeta titulo={<>Tu pasión con evidencia <span className="tarjeta__pag">{paginasDePasos(g, [3])}</span></>}>
-        {area('pasion', 'Tres evidencias de tu pasión', 'Escribe en qué gastas tu tiempo libre, de qué podrías hablar una hora sin cansarte y qué harías aunque no te pagaran.')}
+        <ListaContada
+          titulo="Tres evidencias de tu pasión"
+          ayuda='No escribas "me apasiona ayudar". Escribe en qué gastas tu tiempo libre, de qué podrías hablar una hora sin cansarte y qué harías aunque no te pagaran.'
+          meta={3}
+          elementos={evidencias.filas.map((e) => ({ id: e.id, texto: e.evidencia }))}
+          etiquetaNueva="Nueva evidencia de tu pasión"
+          alAgregar={async (evidencia) => {
+            await paso.alEditar()
+            await evidencias.agregar({ usuario_id: usuarioId, evidencia })
+          }}
+          alArchivar={(id) => evidencias.archivar(id)}
+        />
       </Tarjeta>
 
       <Foda frases={frases} usuarioId={usuarioId} alEditar={paso.alEditar} top={habilidades.top} titulo={herramienta(g) || 'La herramienta: el FODA personal'} />

@@ -1,0 +1,15 @@
+Pruebas 014–015 OT-17 (pasión, afirmaciones, amenazas/oportunidades por filas) · BD local PG16 nueva (001–013 + 10_pruebas_r1 + 59_prep) · 2026-12-07
+OK lo ya escrito pasó a filas sin borrar el texto; las afirmaciones viejas no se asignan a ningún dolor
+OK agregar evidencia, afirmación de un dolor y oportunidad
+OK evidencia repetida no se duplica
+OK evidencia vacía rechazada
+OK afirmación en blanco rechazada (null sí se permite)
+OK tipo distinto de amenaza/oportunidad rechazado
+OK amenaza repetida no se duplica
+OK Ana no escribe evidencias de Beto (RLS)
+OK no se puede borrar (sin política DELETE)
+OK auditoría: created_by del alumno
+OK Beto no ve ni cambia las evidencias ni las amenazas/oportunidades de Ana
+OK Beto no escribe en el proyecto de Ana (RLS)
+OK sin sesión no se puede leer
+Local: 13/13. Remoto: pendiente de CONFIRMO.

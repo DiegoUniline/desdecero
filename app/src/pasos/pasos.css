@@ -127,3 +127,5 @@
 .persona .boton { align-self: flex-start; }
 .personas__anterior { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e-2); margin-bottom: var(--e-4); padding: var(--e-3) var(--e-4); border: 1px dashed var(--color-borde); border-radius: var(--radio); }
 .personas__anterior p { flex-basis: 100%; margin: 0; font-size: var(--t-14); }
+.lista-contada { display: flex; flex-direction: column; gap: var(--e-2); }
+.lista-contada .foda__cabeza h4 { margin: 0; font-size: var(--t-16); }

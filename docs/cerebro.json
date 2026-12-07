@@ -716,6 +716,14 @@
           "por_que": "Top 3 elegidos para el paso 4",
           "fuente": "dueño",
           "estado": "aprobado"
+        },
+        {
+          "nombre": "afirmacion",
+          "tipo": "texto",
+          "obligatorio": false,
+          "por_que": "Libro p. 48 y p. 53: tus tres dolores escritos como afirmaciones comprobables; uno por dolor a validar (OT-17)",
+          "fuente": "dueño",
+          "estado": "aprobado"
         }
       ],
       "unicos": []
@@ -1471,6 +1479,70 @@
           "tipo": "texto_largo",
           "obligatorio": true,
           "por_que": "Libro p. 25 y p. 30: su respuesta a ¿para qué me buscarías?",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        }
+      ],
+      "unicos": []
+    },
+    "evidencias_pasion": {
+      "entidad": "evidencias_pasion",
+      "modulo": "cuaderno_ce",
+      "estado": "aprobada",
+      "origen": "dueño",
+      "campos": [
+        {
+          "nombre": "usuario_id",
+          "tipo": "referencia",
+          "obligatorio": true,
+          "por_que": "Dueño de la evidencia; del alumno como su perfil (D-018)",
+          "fuente": "dueño",
+          "estado": "aprobado",
+          "ref": "usuarios"
+        },
+        {
+          "nombre": "evidencia",
+          "tipo": "texto",
+          "obligatorio": true,
+          "por_que": "Libro p. 25: en qué gastas tu tiempo libre, de qué podrías hablar una hora sin cansarte y qué harías aunque no te pagaran",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        }
+      ],
+      "unicos": []
+    },
+    "amenazas_oportunidades": {
+      "entidad": "amenazas_oportunidades",
+      "modulo": "cuaderno_ce",
+      "estado": "aprobada",
+      "origen": "dueño",
+      "campos": [
+        {
+          "nombre": "proyecto_id",
+          "tipo": "referencia",
+          "obligatorio": true,
+          "por_que": "Pertenece al análisis de competencia de un proyecto (paso 5)",
+          "fuente": "dueño",
+          "estado": "aprobado",
+          "ref": "proyectos"
+        },
+        {
+          "nombre": "tipo",
+          "tipo": "lista",
+          "obligatorio": true,
+          "por_que": "Libro p. 56: amenazas y oportunidades",
+          "fuente": "dueño",
+          "estado": "aprobado",
+          "valores": [
+            "amenaza",
+            "oportunidad"
+          ]
+        },
+        {
+          "nombre": "texto",
+          "tipo": "texto",
+          "obligatorio": true,
+          "por_que": "Libro p. 56: lo que tu competencia hace mejor o podría hacer para frenarte / lo que nadie hace bien y a tus usuarios les importa",
           "fuente": "dueño",
           "estado": "aprobado"
         }
@@ -2811,6 +2883,83 @@
       "modulo": "cuaderno_ce",
       "texto": "Tabla respuestas_personas aprobada (4 campos)",
       "origen": "dueño"
+    },
+    {
+      "id": "D-191",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla nueva evidencias_pasion (evidencias_pasion) — Libro p. 25 y p. 30: tres evidencias de tu pasión (OT-17, D-050)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-192",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_ce",
+      "texto": "evidencias_pasion: agregar usuario_id (referencia) — Dueño de la evidencia; del alumno como su perfil (D-018)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-193",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_ce",
+      "texto": "evidencias_pasion: agregar evidencia (texto) — Libro p. 25: en qué gastas tu tiempo libre, de qué podrías hablar una hora sin cansarte y qué harías aunque no te pagaran",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-194",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_ce",
+      "texto": "dolores: agregar afirmacion (texto) — Libro p. 48 y p. 53: tus tres dolores escritos como afirmaciones comprobables; uno por dolor a validar (OT-17)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-195",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla nueva amenazas_oportunidades (amenazas_oportunidades) — Libro p. 56 y p. 60: tres amenazas y tres oportunidades frente a la competencia (OT-17, D-050)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-196",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_ce",
+      "texto": "amenazas_oportunidades: agregar proyecto_id (referencia) — Pertenece al análisis de competencia de un proyecto (paso 5)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-197",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_ce",
+      "texto": "amenazas_oportunidades: agregar tipo (lista) — Libro p. 56: amenazas y oportunidades",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-198",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_ce",
+      "texto": "amenazas_oportunidades: agregar texto (texto) — Libro p. 56: lo que tu competencia hace mejor o podría hacer para frenarte / lo que nadie hace bien y a tus usuarios les importa",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-199",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla evidencias_pasion aprobada (2 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-200",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla amenazas_oportunidades aprobada (3 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-201",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla dolores aprobada (11 campos)",
+      "origen": "dueño"
     }
   ],
   "recetas_aplicadas": [],
@@ -2974,7 +3123,15 @@
     "respuestas_personas.usuario_id",
     "respuestas_personas.relacion",
     "respuestas_personas.nombre",
-    "respuestas_personas.respuesta"
+    "respuestas_personas.respuesta",
+    "dolores.afirmacion",
+    "evidencias_pasion",
+    "evidencias_pasion.usuario_id",
+    "evidencias_pasion.evidencia",
+    "amenazas_oportunidades",
+    "amenazas_oportunidades.proyecto_id",
+    "amenazas_oportunidades.tipo",
+    "amenazas_oportunidades.texto"
   ],
   "migraciones": [
     {
@@ -3004,13 +3161,20 @@
       "archivo": "migraciones/004_r1_foda_personas.sql",
       "fecha": "2026-12-06",
       "elementos": 10
+    },
+    {
+      "numero": "005",
+      "nombre": "r1_medible",
+      "archivo": "migraciones/005_r1_medible.sql",
+      "fecha": "2026-12-07",
+      "elementos": 8
     }
   ],
   "contadores": {
-    "decision": 190,
+    "decision": 201,
     "pendiente": 0,
     "regla": 0,
-    "historial": 206
+    "historial": 218
   },
   "historial": [
     {
@@ -5734,6 +5898,150 @@
       "comando": "migracion",
       "args": {
         "nombre": "r1_foda_personas"
+      }
+    },
+    {
+      "n": 207,
+      "fecha": "2026-12-07",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "evidencias_pasion",
+        "entidad": "evidencias_pasion",
+        "modulo": "cuaderno_ce",
+        "por_que": "Libro p. 25 y p. 30: tres evidencias de tu pasión (OT-17, D-050)"
+      }
+    },
+    {
+      "n": 208,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "evidencias_pasion",
+        "campo": "usuario_id",
+        "tipo": "referencia",
+        "obligatorio": true,
+        "por_que": "Dueño de la evidencia; del alumno como su perfil (D-018)",
+        "ref": "usuarios",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 209,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "evidencias_pasion",
+        "campo": "evidencia",
+        "tipo": "texto",
+        "obligatorio": true,
+        "por_que": "Libro p. 25: en qué gastas tu tiempo libre, de qué podrías hablar una hora sin cansarte y qué harías aunque no te pagaran",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 210,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "dolores",
+        "campo": "afirmacion",
+        "tipo": "texto",
+        "obligatorio": false,
+        "por_que": "Libro p. 48 y p. 53: tus tres dolores escritos como afirmaciones comprobables; uno por dolor a validar (OT-17)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 211,
+      "fecha": "2026-12-07",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "amenazas_oportunidades",
+        "entidad": "amenazas_oportunidades",
+        "modulo": "cuaderno_ce",
+        "por_que": "Libro p. 56 y p. 60: tres amenazas y tres oportunidades frente a la competencia (OT-17, D-050)"
+      }
+    },
+    {
+      "n": 212,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "amenazas_oportunidades",
+        "campo": "proyecto_id",
+        "tipo": "referencia",
+        "obligatorio": true,
+        "por_que": "Pertenece al análisis de competencia de un proyecto (paso 5)",
+        "ref": "proyectos",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 213,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "amenazas_oportunidades",
+        "campo": "tipo",
+        "tipo": "lista",
+        "obligatorio": true,
+        "por_que": "Libro p. 56: amenazas y oportunidades",
+        "ref": null,
+        "de": null,
+        "valores": "amenaza,oportunidad"
+      }
+    },
+    {
+      "n": 214,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "amenazas_oportunidades",
+        "campo": "texto",
+        "tipo": "texto",
+        "obligatorio": true,
+        "por_que": "Libro p. 56: lo que tu competencia hace mejor o podría hacer para frenarte / lo que nadie hace bien y a tus usuarios les importa",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 215,
+      "fecha": "2026-12-07",
+      "comando": "aprobar",
+      "args": {
+        "tabla": "evidencias_pasion"
+      }
+    },
+    {
+      "n": 216,
+      "fecha": "2026-12-07",
+      "comando": "aprobar",
+      "args": {
+        "tabla": "amenazas_oportunidades"
+      }
+    },
+    {
+      "n": 217,
+      "fecha": "2026-12-07",
+      "comando": "aprobar",
+      "args": {
+        "tabla": "dolores"
+      }
+    },
+    {
+      "n": 218,
+      "fecha": "2026-12-07",
+      "comando": "migracion",
+      "args": {
+        "nombre": "r1_medible"
       }
     }
   ]

@@ -62,6 +62,19 @@ export interface RespuestaPersona extends Base {
   respuesta: string
 }
 
+/** Evidencia de la pasión del alumno (OT-17, libro p. 25; p. 30: tres evidencias). */
+export interface EvidenciaPasion extends Base {
+  usuario_id: string
+  evidencia: string
+}
+
+/** Amenaza u oportunidad frente a la competencia (OT-17, libro p. 56; p. 60: tres de cada una). */
+export interface AmenazaOportunidad extends Base {
+  proyecto_id: string
+  tipo: 'amenaza' | 'oportunidad'
+  texto: string
+}
+
 export interface ChecklistItem extends Base {
   paso_id: string
   texto: string
@@ -161,6 +174,8 @@ export interface Dolor extends Base {
   intensidad: number | null
   puntos: number | null
   para_validar: boolean | null
+  /** Libro p. 48 y p. 53: el dolor escrito como afirmación comprobable (OT-17). */
+  afirmacion: string | null
 }
 
 export interface Entrevista extends Base {

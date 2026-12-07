@@ -24,10 +24,12 @@ describe('ControlGuardado con texto que crece (OT-15)', () => {
     expect(caja).not.toHaveFocus()
   })
 
-  it('sin «crece» el área sigue igual (3 renglones, Enter escribe)', async () => {
+  it('sin «crece» el área arranca en 3 renglones, crece y Enter escribe', async () => {
     render(<ControlGuardado tipo="area" etiqueta="Pasión" valor={null} alGuardar={() => {}} />)
     const caja = screen.getByLabelText('Pasión')
     expect(caja).toHaveAttribute('rows', '3')
+    // D-050: también crece con su contenido (sin barra interna que esconda texto).
+    expect(caja).toHaveClass('campo__control--auto')
     await userEvent.type(caja, 'a{Enter}b')
     expect(caja).toHaveValue('a\nb')
   })

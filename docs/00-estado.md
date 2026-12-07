@@ -7,10 +7,12 @@
 - **Paso:** Vuelta 3 · R1 · Construcción (desarrollador)
 - **Rebanada en curso:** R1 (cuaderno_ce)
 - **Módulo en curso:** cuaderno_ce (pasos 1–5)
-- **Última pregunta:** CONFIRMO aplicar migraciones FODA (aplicadas) · P-041 (estilo visual) abierta
-- **Siguiente paso exacto:** OT-16 terminada y en Supabase (D-049). Pendientes: evidencias de pasión por filas (no pedido aún); revisión independiente de INC-001/INC-002; P-041 estilo visual; dueño: protección de contraseñas filtradas y SMTP antes de lanzar; OT-M celular; marcar como no aplicables los escenarios genéricos de calidad/ (ventas, inventario).
+- **Última pregunta:** CONFIRMO aplicar migraciones OT-17 (014–015) · P-041 (estilo visual) abierta
+- **Siguiente paso exacto:** OT-17 en curso. El código está listo (51 unitarias) y 014–015 pasan 13/13 en local. Falta el CONFIRMO para aplicarlas en Supabase; luego prueba en navegador y capturas. Otros pendientes: revisión independiente de INC-001/INC-002, P-041, protección de contraseñas y SMTP (dueño), OT-M, escenarios genéricos de calidad/.
 
 ## Decisiones recientes (últimas 10)
+- D-051 Pasión, afirmaciones y amenazas/oportunidades medibles; todas las cajas crecen (espera CONFIRMO 014–015)
+- D-050 Principio: todo medible, fácil y sin texto perdido
 - D-049 FODA y tres personas aplicados en Supabase (15/15 local, 8/8 remoto, 12/12 e2e)
 - D-048 FODA y tres personas por filas
 - D-047 Texto en tablas crece hacia abajo; Paso 3 con detalles plegables

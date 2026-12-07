@@ -1,9 +1,10 @@
 import { useState } from 'react'
 import { useCuaderno } from '../cuaderno/contexto'
 import { useFilas } from '../datos/useFilas'
-import type { Calificacion, Competidor, Criterio, Proyecto } from '../datos/tipos'
+import type { AmenazaOportunidad, Calificacion, Competidor, Criterio, Proyecto } from '../datos/tipos'
 import { Chip, ControlGuardado, Tarjeta, type Opcion } from '../ui'
 import { AgregarFila, BotonArchivar } from './comunes'
+import { ListaContada } from './ListaContada'
 import { SI_NO, aSiNo, deSiNo } from './siNo'
 import { PlantillaPaso } from './PlantillaPaso'
 import { usePaso } from './usePaso'
@@ -25,6 +26,21 @@ export function Paso5({ proyecto }: { proyecto: Proyecto }) {
   const paso = usePaso(5, proyecto.id)
   const competidores = useFilas<Competidor>('competidores', { proyecto_id: proyecto.id })
   const criterios = useFilas<Criterio>('criterios_comparacion', { proyecto_id: proyecto.id })
+  const hallazgos = useFilas<AmenazaOportunidad>('amenazas_oportunidades', { proyecto_id: proyecto.id })
+  const lista = (tipo: AmenazaOportunidad['tipo'], titulo: string, ayuda: string) => (
+    <ListaContada
+      titulo={titulo}
+      ayuda={ayuda}
+      meta={3}
+      elementos={hallazgos.filas.filter((h) => h.tipo === tipo).map((h) => ({ id: h.id, texto: h.texto }))}
+      etiquetaNueva={`Nueva ${tipo}`}
+      alAgregar={async (texto) => {
+        await paso.alEditar()
+        await hallazgos.agregar({ proyecto_id: proyecto.id, tipo, texto })
+      }}
+      alArchivar={(id) => hallazgos.archivar(id)}
+    />
+  )
 
   const guardarProyecto = (campo: keyof Proyecto) => async (v: unknown) => {
     await paso.alEditar()
@@ -80,10 +96,10 @@ export function Paso5({ proyecto }: { proyecto: Proyecto }) {
         </div>
       </Tarjeta>
 
-      <Tarjeta titulo="Lo que aprendí de la competencia">
+      <Tarjeta titulo={<>Tres amenazas y tres oportunidades <span className="tarjeta__pag">p. 56 · p. 60</span></>}>
         <div className="rejilla-2">
-          {area('amenazas_competencia', 'Amenazas')}
-          {area('oportunidades_competencia', 'Oportunidades')}
+          {lista('amenaza', 'Amenazas', 'Las amenazas son lo que tu competencia hace mejor o lo que podría hacer para frenarte.')}
+          {lista('oportunidad', 'Oportunidades', 'Las oportunidades son lo que nadie hace bien y a tus usuarios les importa.')}
         </div>
       </Tarjeta>
     </PlantillaPaso>

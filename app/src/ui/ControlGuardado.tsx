@@ -38,11 +38,12 @@ export function ControlGuardado(p: Props) {
   const temporizador = useRef<number | undefined>(undefined)
   const area = useRef<HTMLTextAreaElement>(null)
 
-  // Texto largo en tablas: la caja mide lo que su contenido, nunca lo corta (OT-15).
+  // Ninguna caja de texto corta ni esconde lo escrito: mide lo que su contenido (OT-15 en tablas, D-050 en todas).
+  // Las áreas normales conservan sus renglones mínimos («filas») y crecen desde ahí.
   // Se vuelve a medir al escribir y cuando cambia su ancho (la columna se angosta al aparecer otros datos).
   useLayoutEffect(() => {
     const el = area.current
-    if (!p.crece || !el) return
+    if (p.tipo !== 'area' || !el) return
     const medir = () => {
       el.style.height = 'auto'
       el.style.height = `${el.scrollHeight + el.offsetHeight - el.clientHeight}px`
@@ -57,7 +58,7 @@ export function ControlGuardado(p: Props) {
     })
     observador.observe(el)
     return () => observador.disconnect()
-  }, [texto, p.crece])
+  }, [texto, p.tipo])
 
   // Si el dato cambia desde fuera (p. ej. recálculo de la BD) y no se está editando, mostrarlo.
   const externo = aTexto(p.valor)
@@ -145,7 +146,7 @@ export function ControlGuardado(p: Props) {
       <textarea
         {...comunes}
         ref={area}
-        className={p.crece ? 'campo__control campo__control--crece' : 'campo__control'}
+        className={p.crece ? 'campo__control campo__control--crece' : 'campo__control campo__control--auto'}
         rows={p.crece ? 1 : (p.filas ?? 3)}
         onKeyDown={(e) => {
           if (p.crece && e.key === 'Enter' && !e.shiftKey) {
