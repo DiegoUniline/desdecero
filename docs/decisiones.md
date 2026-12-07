@@ -341,3 +341,8 @@ Lo escrito antes pasa a filas, salvo las afirmaciones, que no se reparten (se mu
 🧭 Criterio: el primer ofrecimiento también exige precio de prueba — porque se ofrece «a un precio» (p. 72) y sin precio no hay compromiso que medir.
 **Origen:** el dueño: «APROBADO R2».
 **Evidencia:** `pruebas/r2/evidencia-resuelve.txt` (36/36 en BD local nueva).
+
+### D-062 · cuaderno_r · 2026-12-07
+**Decisión:** 016 y 017 aplicadas en Supabase (OT-22 terminada). Riesgo aceptado: `es_mi_dolor` y `es_mi_prueba` quedan ejecutables por alumnos con sesión (igual que `es_mi_proyecto`, 004): las usan las políticas RLS y solo responden por ids propios.
+**Origen:** «CONFIRMO aplicar migraciones R2».
+**Evidencia:** `pruebas/r2/evidencia-resuelve.txt` (36/36 local y 36/36 remoto, sin datos residuales).

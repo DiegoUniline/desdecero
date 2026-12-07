@@ -36,3 +36,9 @@ OK Beto no escribe en el proyecto de Ana (RLS)
 OK Beto no registra ofrecimientos en la prueba de Ana (RLS)
 OK sin sesión no se puede leer
 Local: 36/36.
+Remoto (Supabase Desdecero, tras «CONFIRMO aplicar migraciones R2», 2026-12-07):
+OK 016 y 017 aplicadas (list_migrations) · 21 políticas RLS en las 7 tablas, 0 de DELETE
+OK 36/36 con pruebas/r2/71_pruebas_resuelve_remoto.sql en una transacción que termina en excepción (todo se deshace)
+OK 0 usuarios temporales y 0 filas de pruebas quedan
+Asesor de seguridad: 2 avisos nuevos (es_mi_dolor, es_mi_prueba ejecutables por authenticated): mismo riesgo aceptado que
+es_mi_proyecto/es_mi_avance (004): las usan las políticas RLS y solo responden si el id es del propio alumno.

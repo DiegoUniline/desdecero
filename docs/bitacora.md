@@ -67,3 +67,4 @@
 - 2026-12-07 · arquitecto · R2 inicia (R.1): libro pp. 63–89 leído, impacto en rebanadas.md · hallazgo: preguntas de la matriz de cuatro acciones del paso 5 no literales (D-043) · P-042, P-043 abiertas · PR #2 abierto (letra landing)
 - 2026-12-07 · arquitecto · R2: P-042 A (D-055), P-043 A (D-056), resultados por persona (D-057), regla español + «Elegir todo» (D-058), tablas y reglas (D-059, cerebro D-202…D-261), pantallas (D-060) · espera APROBADO R2
 - 2026-12-07 · arquitecto · APROBADO R2 (D-061) · cerrar-modulo cuaderno_r (D-262) · 016 del cerebro + 017 reglas · local 36/36 · plan OT-21…OT-26 · espera CONFIRMO aplicar migraciones R2
+- 2026-12-07 · desarrollador · CONFIRMO R2: 016–017 en Supabase · 36/36 remoto (se deshace) · 2 avisos de asesor = riesgo aceptado (D-062) · OT-22 terminada · dueño propone paso 1 en pantallas separadas

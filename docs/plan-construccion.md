@@ -35,7 +35,7 @@ Regla: cada orden se construye, se prueba y se muestra antes de pasar a la sigui
 | OT | Qué se construye | Cómo se comprueba | Depende de |
 |---|---|---|---|
 | OT-21 | Paso 5: las cuatro acciones con las preguntas literales de la p. 64 (matriz única, D-056); componente reutilizable para el paso 6 | Verificador de literales contra el PDF; unitarias; e2e paso 5 | — |
-| OT-22 | Supabase: aplicar 016–017 | Repetir las 36 pruebas en transacción con rollback; asesor de seguridad sin avisos nuevos | ⚠️ `CONFIRMO aplicar migraciones R2` |
+| OT-22 ✅ | Supabase: aplicar 016–017 | Repetir las 36 pruebas en transacción con rollback; asesor de seguridad sin avisos nuevos | ⚠️ `CONFIRMO aplicar migraciones R2` |
 | OT-23 | Paso 6 · Solucionador: cruces dolor–habilidad (contador «N de M»), las cuatro acciones, propuesta de valor con frase que se arma sola y casilla de 5 segundos, la solución en 3 paneles, «lo que NO vas a hacer» | e2e + capturas 1280 px sin texto cortado | OT-21, OT-22 |
 | OT-24 | Paso 7 · Producto mínimo: tipo (5 tarjetas), 1–2 dolores, incluye/no incluye, precio y meta con candado «Meta escrita el …», marcador contra la meta, una fila por persona, «Próximos contactos» y aviso de objeción repetida | e2e: meta antes del primer ofrecimiento, candado, conteos; capturas | OT-22 |
 | OT-25 | Paso 8 · Reingeniería: bitácora de vueltas, tres decisiones con la sugerida marcada, nueva vuelta (una pieza + porqué, copia lo demás), «Vuelta N de 3» y aviso de límite; «detenerte» lleva al paso 2 o 3 sin borrar | e2e del ciclo completo (vuelta 1 → decisión → vuelta 2 → detenerte) | OT-24 |
