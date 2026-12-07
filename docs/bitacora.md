@@ -70,3 +70,4 @@
 - 2026-12-07 · desarrollador · CONFIRMO R2: 016–017 en Supabase · 36/36 remoto (se deshace) · 2 avisos de asesor = riesgo aceptado (D-062) · OT-22 terminada · dueño propone paso 1 en pantallas separadas
 - 2026-12-07 · desarrollador · OT-27 paso 1 en 6 pestañas (D-063) · componente Pestanas + ?parte= · 61/61 unitarias · e2e 11/11 contra Supabase · alumno de prueba borrado · espera visto bueno para pasos 2–5
 - 2026-12-07 · desarrollador · OT-28 pestañas en pasos 2–5 (D-064) · 61/61 · e2e 14/14 contra Supabase · alumno de prueba borrado
+- 2026-12-07 · desarrollador · PR #2 fusionado en main a pedido del dueño («tú hazlo») · compilación de Cloudflare en main: éxito · la falla roja era solo de la rama
