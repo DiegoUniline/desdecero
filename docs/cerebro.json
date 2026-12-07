@@ -30,7 +30,7 @@
       {
         "id": "cuaderno_r",
         "nombre": "Cuaderno · Resuelve (pasos 6–8)",
-        "estado": "en_curso",
+        "estado": "cerrado",
         "depende_de": [
           "cuaderno_ce"
         ]
@@ -3849,6 +3849,13 @@
       "modulo": "cuaderno_ce",
       "texto": "Tabla proyectos aprobada (16 campos)",
       "origen": "dueño"
+    },
+    {
+      "id": "D-262",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "Módulo cuaderno_r cerrado: cruces_dolor_habilidad, propuestas_valor, no_hare, pruebas, prueba_dolores, prueba_alcance, ofrecimientos",
+      "origen": "dueño"
     }
   ],
   "recetas_aplicadas": [],
@@ -4020,7 +4027,59 @@
     "amenazas_oportunidades",
     "amenazas_oportunidades.proyecto_id",
     "amenazas_oportunidades.tipo",
-    "amenazas_oportunidades.texto"
+    "amenazas_oportunidades.texto",
+    "proyectos.limite_vueltas",
+    "cruces_dolor_habilidad",
+    "cruces_dolor_habilidad.dolor_id",
+    "cruces_dolor_habilidad.habilidad_id",
+    "cruces_dolor_habilidad.como_lo_resuelve",
+    "propuestas_valor",
+    "propuestas_valor.proyecto_id",
+    "propuestas_valor.para_quien",
+    "propuestas_valor.su_dolor",
+    "propuestas_valor.nombre_solucion",
+    "propuestas_valor.que_es",
+    "propuestas_valor.beneficio",
+    "propuestas_valor.alternativa",
+    "propuestas_valor.diferencia",
+    "propuestas_valor.que_recibe",
+    "propuestas_valor.como_lo_recibe",
+    "propuestas_valor.que_cambia",
+    "propuestas_valor.paso_cinco_segundos",
+    "no_hare",
+    "no_hare.proyecto_id",
+    "no_hare.texto",
+    "pruebas",
+    "pruebas.proyecto_id",
+    "pruebas.numero",
+    "pruebas.tipo",
+    "pruebas.pieza_cambiada",
+    "pruebas.que_cambie",
+    "pruebas.por_que",
+    "pruebas.precio_prueba",
+    "pruebas.forma_pago",
+    "pruebas.meta_que_mide",
+    "pruebas.meta_cuanto",
+    "pruebas.meta_fecha",
+    "pruebas.meta_escrita_el",
+    "pruebas.resultado_texto",
+    "pruebas.decision",
+    "prueba_dolores",
+    "prueba_dolores.prueba_id",
+    "prueba_dolores.dolor_id",
+    "prueba_alcance",
+    "prueba_alcance.prueba_id",
+    "prueba_alcance.tipo",
+    "prueba_alcance.texto",
+    "ofrecimientos",
+    "ofrecimientos.prueba_id",
+    "ofrecimientos.nombre",
+    "ofrecimientos.fecha",
+    "ofrecimientos.resultado",
+    "ofrecimientos.monto",
+    "ofrecimientos.objecion",
+    "ofrecimientos.que_dijo",
+    "ofrecimientos.siguiente_contacto"
   ],
   "migraciones": [
     {
@@ -4057,13 +4116,20 @@
       "archivo": "migraciones/005_r1_medible.sql",
       "fecha": "2026-12-07",
       "elementos": 8
+    },
+    {
+      "numero": "006",
+      "nombre": "016_r2_resuelve",
+      "archivo": "migraciones/006_016_r2_resuelve.sql",
+      "fecha": "2026-12-07",
+      "elementos": 52
     }
   ],
   "contadores": {
-    "decision": 261,
+    "decision": 262,
     "pendiente": 0,
     "regla": 0,
-    "historial": 278
+    "historial": 280
   },
   "historial": [
     {
@@ -7747,6 +7813,22 @@
       "comando": "aprobar",
       "args": {
         "tabla": "proyectos"
+      }
+    },
+    {
+      "n": 279,
+      "fecha": "2026-12-07",
+      "comando": "cerrar-modulo",
+      "args": {
+        "id": "cuaderno_r"
+      }
+    },
+    {
+      "n": 280,
+      "fecha": "2026-12-07",
+      "comando": "migracion",
+      "args": {
+        "nombre": "016_r2_resuelve"
       }
     }
   ]

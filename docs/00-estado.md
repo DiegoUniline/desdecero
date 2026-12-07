@@ -1,16 +1,17 @@
 # Estado del proyecto — DOCUMENTO VIVO
 > Se lee al iniciar cada sesión y se actualiza después de cada respuesta, decisión, cambio o hallazgo.
 
-**Última actualización:** 2026-12-07 · **Agente:** desarrollador
+**Última actualización:** 2026-12-07 · **Agente:** arquitecto
 
 ## Dónde vamos
-- **Paso:** Vuelta 3 · R2 · R.7 — Cierre y aprobación (arquitecto)
-- **Rebanada en curso:** R2 (cuaderno_r) · diseño
+- **Paso:** Vuelta 3 · R2 · R.8–R.9 — Base de datos y plan de construcción (✅ APROBADO R2, D-061)
+- **Rebanada en curso:** R2 (cuaderno_r) · construcción
 - **Módulo en curso:** cuaderno_r (pasos 6–8)
-- **Última pregunta:** ¿APROBADO R2? (tablas, reglas y pantallas ya aprobadas: D-055…D-060)
-- **Siguiente paso exacto:** con «APROBADO R2»: cerrar-modulo cuaderno_r, migración 016–017 del cerebro (pide CONFIRMO para aplicar), plan de construcción OT-21 (preguntas literales p. 64 en paso 5) y OT-22… (pasos 6–8). PR #2 espera merge. Pendientes: Redirect URLs (dueño), INC-001/002, OT-M.
+- **Última pregunta:** ¿CONFIRMO aplicar migraciones R2? (016 tablas + 017 reglas; local 36/36)
+- **Siguiente paso exacto:** con «CONFIRMO aplicar migraciones R2»: OT-22 (aplicar 016–017 en Supabase y repetir pruebas en transacción). Construcción en sesión nueva: OT-21 (preguntas literales p. 64 en paso 5) → OT-23 paso 6 → OT-24 paso 7 → OT-25 paso 8 → OT-26 guía/checklist (plan en docs/plan-construccion.md). PR #2 espera merge. Pendientes: Redirect URLs (dueño), INC-001/002, OT-M.
 
 ## Decisiones recientes (últimas 10)
+- D-061 APROBADO R2: módulo cerrado, migraciones 016–017 (local 36/36), plan OT-21…OT-26
 - D-060 Pantallas de R2 aprobadas
 - D-059 Tablas y 11 reglas de R2 aprobadas
 - D-058 Todo en español; selección múltiple en positivo con «Elegir todo»

@@ -335,3 +335,9 @@ Lo escrito antes pasa a filas, salvo las afirmaciones, que no se reparten (se mu
 ### D-060 · cuaderno_r · 2026-12-07
 **Decisión:** pantallas de R2 aprobadas (pasos 6, 7 y 8; docs/bocetos/r2-mundo-propuesto.md, sección R.5). Avisos de R2 solo dentro de la app (objeción repetida, límite de vueltas, fecha de la meta); sin correos ni notificaciones externas.
 **Origen:** «Elegir todo» en pantallas.
+
+### D-061 · cuaderno_r · 2026-12-07
+**Decisión:** APROBADO R2. Módulo cerrado en el cerebro (D-262), migraciones 016 (tablas) y 017 (reglas: precio > 0, meta antes del primer ofrecimiento y congelada después, 1–2 dolores del mismo proyecto, vueltas consecutivas solo tras decisión distinta de «detenerte», sin duplicados, auditoría, RLS sin borrar) y plan de construcción OT-21…OT-26.
+🧭 Criterio: el primer ofrecimiento también exige precio de prueba — porque se ofrece «a un precio» (p. 72) y sin precio no hay compromiso que medir.
+**Origen:** el dueño: «APROBADO R2».
+**Evidencia:** `pruebas/r2/evidencia-resuelve.txt` (36/36 en BD local nueva).
