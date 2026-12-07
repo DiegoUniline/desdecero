@@ -7,8 +7,8 @@
 - **Paso:** Vuelta 3 · R1 · Construcción (desarrollador)
 - **Rebanada en curso:** R1 (cuaderno_ce)
 - **Módulo en curso:** cuaderno_ce (pasos 1–5)
-- **Última pregunta:** ¿Subir a main OT-18/19/20 (landing, /app, login)? · Redirect URLs de Supabase (dueño)
-- **Siguiente paso exacto:** OT-17, OT-18, OT-19 y OT-20 terminadas y probadas (55 unitarias, 4 del worker, 22/22 citas, e2e 10/10, capturas). Falta: que el dueño autorice subir a main y agregue `/app/**` a Redirect URLs en Supabase. Otros: revisión independiente INC-001/INC-002, protección de contraseñas y SMTP (dueño), OT-M.
+- **Última pregunta:** Redirect URLs de Supabase con /app/** (dueño)
+- **Siguiente paso exacto:** OT-17, OT-18, OT-19 y OT-20 terminadas y probadas (55 unitarias, 4 del worker, 22/22 citas, e2e 10/10, capturas). Subido a main (OK del dueño). Falta: que el dueño agregue `/app/**` a Redirect URLs en Supabase. Otros: revisión independiente INC-001/INC-002, protección de contraseñas y SMTP (dueño), OT-M.
 
 ## Decisiones recientes (últimas 10)
 - D-054 Acceso con tarjeta de dos paneles y ojito en contraseñas
