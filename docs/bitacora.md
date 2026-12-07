@@ -63,3 +63,4 @@
 - 2026-12-07 · desarrollador · 014–015 aplicadas en Supabase (CONFIRMO OT-17), 9/9 remoto, asesor sin avisos nuevos · rama subida a main por pedido del dueño · landing pública: propuesta
 - 2026-12-07 · desarrollador · OT-17 terminada (e2e 10/10) · OT-19 espacio/paneles/calificación 1–5 (D-052, regla en skill) · OT-18 landing indexable + app en /app (D-053, 22/22 citas, worker 4/4) · OT-20 acceso dos paneles + ojito (D-054) · P-041 respondida
 - 2026-12-07 · desarrollador · OT-17…OT-20 subidas a main por OK del dueño («sí súbelo a main»)
+- 2026-12-07 · desarrollador · landing: letra más chica a pedido del dueño (título 48 px, texto 15 px, citas 16 px); capturas 8/8
