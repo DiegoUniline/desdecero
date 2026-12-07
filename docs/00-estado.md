@@ -4,13 +4,23 @@
 **Última actualización:** 2026-12-07 · **Agente:** desarrollador
 
 ## Dónde vamos
-- **Paso:** Vuelta 3 · R1 · Construcción (desarrollador)
-- **Rebanada en curso:** R1 (cuaderno_ce)
-- **Módulo en curso:** cuaderno_ce (pasos 1–5)
-- **Última pregunta:** Redirect URLs de Supabase con /app/** (dueño)
-- **Siguiente paso exacto:** OT-17, OT-18, OT-19 y OT-20 terminadas y probadas (55 unitarias, 4 del worker, 22/22 citas, e2e 10/10, capturas). Subido a main (OK del dueño). Falta: que el dueño agregue `/app/**` a Redirect URLs en Supabase. Otros: revisión independiente INC-001/INC-002, protección de contraseñas y SMTP (dueño), OT-M.
+- **Paso:** Vuelta 3 · R2 · R.8–R.9 — Base de datos y plan de construcción (✅ APROBADO R2, D-061)
+- **Rebanada en curso:** R2 (cuaderno_r) · construcción
+- **Módulo en curso:** cuaderno_r (pasos 6–8)
+- **Última pregunta:** ¿Sigo con OT-21 (preguntas literales p. 64 en el paso 5) y la construcción de R2?
+- **Siguiente paso exacto:** OT-27 ✅ y OT-28 ✅ (pasos 1–5 en pestañas). Sigue OT-21. OT-22 ✅ (016–017 en Supabase, 36/36 remoto). Construcción en sesión nueva: OT-21 (preguntas literales p. 64 en paso 5) → OT-23 paso 6 → OT-24 paso 7 → OT-25 paso 8 → OT-26 guía/checklist (plan en docs/plan-construccion.md). PR #2 espera merge. Pendientes: Redirect URLs (dueño), INC-001/002, OT-M.
 
 ## Decisiones recientes (últimas 10)
+- D-064 Pestañas también en pasos 2–5 (OT-28)
+- D-063 Una cosa por pantalla: pasos en pestañas (paso 1 hecho, OT-27)
+- D-062 016–017 aplicadas en Supabase (36/36 remoto)
+- D-061 APROBADO R2: módulo cerrado, migraciones 016–017 (local 36/36), plan OT-21…OT-26
+- D-060 Pantallas de R2 aprobadas
+- D-059 Tablas y 11 reglas de R2 aprobadas
+- D-058 Todo en español; selección múltiple en positivo con «Elegir todo»
+- D-057 Resultados de la prueba: una fila por persona
+- D-056 Matriz de cuatro acciones única en pasos 5 y 6
+- D-055 Producto mínimo = prueba 1 de la bitácora
 - D-054 Acceso con tarjeta de dos paneles y ojito en contraseñas
 - D-053 Páginas públicas indexables en la raíz y app en /app
 - D-052 Regla universal: aprovechar el espacio y separar lo distinto; calificación 1–5 numerada

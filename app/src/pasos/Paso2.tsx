@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { useFilas } from '../datos/useFilas'
 import type { Proyecto, UsuarioObjetivo } from '../datos/tipos'
-import { Aviso, Chip, ControlGuardado, Tarjeta } from '../ui'
+import { Aviso, Chip, ControlGuardado, Pestanas, Tarjeta, usePestanaEnUrl } from '../ui'
 import { AgregarFila, BotonArchivar } from './comunes'
 import { SI_NO, aSiNo, deSiNo } from './siNo'
 import { PlantillaPaso } from './PlantillaPaso'
@@ -10,12 +10,15 @@ import { MejoresHabilidades } from './MejoresHabilidades'
 import { herramienta, paginasDePasos } from './libro'
 
 const MAX_ELEGIDOS = 2
+const PARTES = ['grupos', 'mapa']
+const CAMPOS_MAPA = ['por_que_elegido', 'persona_nombre', 'persona_situacion', 'piensa_siente', 've_oye', 'dice_hace', 'le_frustra', 'quiere_lograr', 'donde_encontrarlo'] as const
 
 type CampoMapa = keyof Pick<UsuarioObjetivo, 'persona_situacion' | 'piensa_siente' | 've_oye' | 'dice_hace' | 'le_frustra' | 'quiere_lograr' | 'donde_encontrarlo' | 'suposiciones'>
 
 /** Paso 2 · ¿Para quién es? Grupos posibles, elección y mapa de empatía del elegido. */
 export function Paso2({ proyecto }: { proyecto: Proyecto }) {
   const paso = usePaso(2, proyecto.id)
+  const [parte, irA] = usePestanaEnUrl(PARTES)
   const grupos = useFilas<UsuarioObjetivo>('usuarios_objetivo', { proyecto_id: proyecto.id })
   const elegidos = grupos.filas.filter((g) => g.elegido)
   const [aviso, setAviso] = useState<string | null>(null)
@@ -38,8 +41,21 @@ export function Paso2({ proyecto }: { proyecto: Proyecto }) {
     await grupos.actualizar(g.id, { elegido: deSiNo(v) })
   }
 
+  const llenos = elegidos.reduce((n, g) => n + CAMPOS_MAPA.filter((c) => g[c] !== null && String(g[c]).trim() !== '').length, 0)
+  const totalMapa = elegidos.length * CAMPOS_MAPA.length
+
   return (
-    <PlantillaPaso paso={paso} proyecto={proyecto.nombre}>
+    <PlantillaPaso paso={paso} proyecto={proyecto.nombre} conCierre={parte === 'mapa'}>
+      <Pestanas
+        etiqueta="Partes del paso 2"
+        activa={parte}
+        alCambiar={irA}
+        pestanas={[
+          { id: 'grupos', etiqueta: 'Grupos posibles', avance: `${grupos.filas.length} de 10 · ${elegidos.length} elegido${elegidos.length === 1 ? '' : 's'}`, completa: grupos.filas.length >= 10 && elegidos.length > 0 },
+          { id: 'mapa', etiqueta: 'Mapa de empatía', avance: totalMapa ? `${llenos} de ${totalMapa} campos` : 'Elige un grupo', completa: totalMapa > 0 && llenos === totalMapa },
+        ]}
+      >
+      {parte === 'grupos' && (
       <Tarjeta titulo="Grupos posibles">
         <p className="seccion__desc">
           Lista grupos que conoces de cerca: por tu trabajo anterior, tu barrio, tu familia, tus aficiones. Escribe al menos diez. Filtra con tres preguntas y elige uno o dos grupos que pasen las tres. <span className="guia__pag">{paginasDePasos(libro, [1, 4])}</span>
@@ -89,15 +105,17 @@ export function Paso2({ proyecto }: { proyecto: Proyecto }) {
           />
         </div>
       </Tarjeta>
+      )}
 
-      {elegidos.map((elegido) => (
+      {parte === 'mapa' && elegidos.map((elegido) => (
         <MapaEmpatia key={elegido.id} elegido={elegido} guardar={guardar} titulo={herramienta(libro)} />
       ))}
-      {elegidos.length === 0 && grupos.filas.length > 0 && (
+      {parte === 'mapa' && elegidos.length === 0 && (
         <Aviso tono="info">
-          Marca uno o dos grupos como <Chip tono="neutro">Elegido</Chip> para llenar su mapa de empatía.
+          En «Grupos posibles» marca uno o dos grupos como <Chip tono="neutro">Elegido</Chip> para llenar su mapa de empatía.
         </Aviso>
       )}
+      </Pestanas>
     </PlantillaPaso>
   )
 }

@@ -63,3 +63,10 @@
 - 2026-12-07 · desarrollador · 014–015 aplicadas en Supabase (CONFIRMO OT-17), 9/9 remoto, asesor sin avisos nuevos · rama subida a main por pedido del dueño · landing pública: propuesta
 - 2026-12-07 · desarrollador · OT-17 terminada (e2e 10/10) · OT-19 espacio/paneles/calificación 1–5 (D-052, regla en skill) · OT-18 landing indexable + app en /app (D-053, 22/22 citas, worker 4/4) · OT-20 acceso dos paneles + ojito (D-054) · P-041 respondida
 - 2026-12-07 · desarrollador · OT-17…OT-20 subidas a main por OK del dueño («sí súbelo a main»)
+- 2026-12-07 · desarrollador · landing: letra más chica a pedido del dueño (título 48 px, texto 15 px, citas 16 px); capturas 8/8
+- 2026-12-07 · arquitecto · R2 inicia (R.1): libro pp. 63–89 leído, impacto en rebanadas.md · hallazgo: preguntas de la matriz de cuatro acciones del paso 5 no literales (D-043) · P-042, P-043 abiertas · PR #2 abierto (letra landing)
+- 2026-12-07 · arquitecto · R2: P-042 A (D-055), P-043 A (D-056), resultados por persona (D-057), regla español + «Elegir todo» (D-058), tablas y reglas (D-059, cerebro D-202…D-261), pantallas (D-060) · espera APROBADO R2
+- 2026-12-07 · arquitecto · APROBADO R2 (D-061) · cerrar-modulo cuaderno_r (D-262) · 016 del cerebro + 017 reglas · local 36/36 · plan OT-21…OT-26 · espera CONFIRMO aplicar migraciones R2
+- 2026-12-07 · desarrollador · CONFIRMO R2: 016–017 en Supabase · 36/36 remoto (se deshace) · 2 avisos de asesor = riesgo aceptado (D-062) · OT-22 terminada · dueño propone paso 1 en pantallas separadas
+- 2026-12-07 · desarrollador · OT-27 paso 1 en 6 pestañas (D-063) · componente Pestanas + ?parte= · 61/61 unitarias · e2e 11/11 contra Supabase · alumno de prueba borrado · espera visto bueno para pasos 2–5
+- 2026-12-07 · desarrollador · OT-28 pestañas en pasos 2–5 (D-064) · 61/61 · e2e 14/14 contra Supabase · alumno de prueba borrado

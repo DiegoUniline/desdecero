@@ -53,6 +53,7 @@ Para proponer tablas y campos, decidir tabla o lista, cambios grandes (lotes…)
 - **Método por vueltas y rebanadas (rebanada = mundo).** Vuelta 0 arranque (investigación, condiciones y ganchos, base fija) → Vuelta 1 entender cuánto se quiere ("cuéntame cómo trabajas", historias, mundos y su orden) → Vuelta 2 base visual (sistema de diseño) → por mundo (un módulo con sus tablas relacionadas): impacto, campos con el cerebro, tabla o lista, reglas, qué pasa si, pantallas, `APROBADO R<n>`, cerrar mundo, construir, probar, demo. Prohibido escribir código de una rebanada antes de su `APROBADO R<n>`.
 - **Criterio Uniline.** Lo que `.claude/skills/criterio-uniline/SKILL.md` resuelve se decide y se avisa (`🧭 Criterio: … — porque …`); solo se pregunta lo que depende del negocio.
 - **La tecnología también se pregunta.** No elijas Apps Script, Supabase, React ni nada sin preguntarlo.
+- **Todo en español** (preguntas, opciones, descripciones y mensajes). En preguntas de selección múltiple, se pregunta en positivo («¿Cuáles apruebas?») y la primera opción es «Elegir todo» (dueño, D-058).
 - **Una pregunta material por turno cuando haga falta.** En la entrevista presenta opciones y recomendación, adapta según lo respondido; nunca interrogues por rutina ni repitas decisiones aprobadas.
 - **Nada inventado en /docs.** Lo que el dueño no dijo va como ❓ PENDIENTE o 💡 PROPUESTO, nunca como hecho.
 - **Nada destructivo** sin `CONFIRMO <acción>` del dueño.

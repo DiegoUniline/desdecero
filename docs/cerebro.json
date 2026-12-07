@@ -30,7 +30,7 @@
       {
         "id": "cuaderno_r",
         "nombre": "Cuaderno · Resuelve (pasos 6–8)",
-        "estado": "pendiente",
+        "estado": "cerrado",
         "depende_de": [
           "cuaderno_ce"
         ]
@@ -453,6 +453,14 @@
           "tipo": "texto_largo",
           "obligatorio": false,
           "por_que": "Paso 5: tres oportunidades",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        },
+        {
+          "nombre": "limite_vueltas",
+          "tipo": "entero",
+          "obligatorio": false,
+          "por_que": "Paso 8 (p. 84): límite de vueltas, sugerido 3 o la pista de aterrizaje",
           "fuente": "dueño",
           "estado": "aprobado"
         }
@@ -1543,6 +1551,467 @@
           "tipo": "texto",
           "obligatorio": true,
           "por_que": "Libro p. 56: lo que tu competencia hace mejor o podría hacer para frenarte / lo que nadie hace bien y a tus usuarios les importa",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        }
+      ],
+      "unicos": []
+    },
+    "cruces_dolor_habilidad": {
+      "entidad": "cruce_dolor_habilidad",
+      "modulo": "cuaderno_r",
+      "estado": "aprobada",
+      "origen": "dueño",
+      "campos": [
+        {
+          "nombre": "dolor_id",
+          "tipo": "referencia",
+          "obligatorio": true,
+          "por_que": "Dolor validado que se resuelve (p. 63)",
+          "fuente": "dueño",
+          "estado": "aprobado",
+          "ref": "dolores"
+        },
+        {
+          "nombre": "habilidad_id",
+          "tipo": "referencia",
+          "obligatorio": true,
+          "por_que": "Habilidad del paso 1 que lo resuelve (p. 63)",
+          "fuente": "dueño",
+          "estado": "aprobado",
+          "ref": "habilidades"
+        },
+        {
+          "nombre": "como_lo_resuelve",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "Cómo esa habilidad resuelve el dolor (caso de Carlos, p. 64)",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        }
+      ],
+      "unicos": []
+    },
+    "propuestas_valor": {
+      "entidad": "propuesta_valor",
+      "modulo": "cuaderno_r",
+      "estado": "aprobada",
+      "origen": "dueño",
+      "campos": [
+        {
+          "nombre": "proyecto_id",
+          "tipo": "referencia",
+          "obligatorio": true,
+          "por_que": "Una propuesta por proyecto",
+          "fuente": "dueño",
+          "estado": "aprobado",
+          "unico": true,
+          "ref": "proyectos"
+        },
+        {
+          "nombre": "para_quien",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "Para [tu usuario] (p. 64)",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        },
+        {
+          "nombre": "su_dolor",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "que [su dolor principal] (p. 64)",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        },
+        {
+          "nombre": "nombre_solucion",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "[tu solución] (p. 64)",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        },
+        {
+          "nombre": "que_es",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "es [qué es] (p. 64)",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        },
+        {
+          "nombre": "beneficio",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "que [el beneficio principal] (p. 64)",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        },
+        {
+          "nombre": "alternativa",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "A diferencia de [la alternativa principal] (p. 64)",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        },
+        {
+          "nombre": "diferencia",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "nosotros [tu diferencia más importante] (p. 64)",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        },
+        {
+          "nombre": "que_recibe",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "Solución: qué recibe el cliente (p. 64)",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        },
+        {
+          "nombre": "como_lo_recibe",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "Solución: cómo lo recibe (p. 64)",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        },
+        {
+          "nombre": "que_cambia",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "Solución: qué cambia en su vida o negocio (p. 64)",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        },
+        {
+          "nombre": "paso_cinco_segundos",
+          "tipo": "si_no",
+          "obligatorio": false,
+          "por_que": "Regla de los cinco segundos: alguien la repitió (p. 67)",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        }
+      ],
+      "unicos": []
+    },
+    "no_hare": {
+      "entidad": "no_hare",
+      "modulo": "cuaderno_r",
+      "estado": "aprobada",
+      "origen": "dueño",
+      "campos": [
+        {
+          "nombre": "proyecto_id",
+          "tipo": "referencia",
+          "obligatorio": true,
+          "por_que": "Del proyecto",
+          "fuente": "dueño",
+          "estado": "aprobado",
+          "ref": "proyectos"
+        },
+        {
+          "nombre": "texto",
+          "tipo": "texto",
+          "obligatorio": true,
+          "por_que": "Lo que no harás (p. 67)",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        }
+      ],
+      "unicos": []
+    },
+    "pruebas": {
+      "entidad": "prueba",
+      "modulo": "cuaderno_r",
+      "estado": "aprobada",
+      "origen": "dueño",
+      "campos": [
+        {
+          "nombre": "proyecto_id",
+          "tipo": "referencia",
+          "obligatorio": true,
+          "por_que": "Del proyecto",
+          "fuente": "dueño",
+          "estado": "aprobado",
+          "ref": "proyectos"
+        },
+        {
+          "nombre": "numero",
+          "tipo": "entero",
+          "obligatorio": true,
+          "por_que": "Vuelta 1, 2, 3… (bitácora p. 84)",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        },
+        {
+          "nombre": "tipo",
+          "tipo": "lista",
+          "obligatorio": true,
+          "por_que": "Tipos de producto mínimo (p. 71)",
+          "fuente": "dueño",
+          "estado": "aprobado",
+          "valores": [
+            "preventa",
+            "servicio_manual",
+            "piloto",
+            "pagina_interes",
+            "prototipo"
+          ]
+        },
+        {
+          "nombre": "pieza_cambiada",
+          "tipo": "lista",
+          "obligatorio": false,
+          "por_que": "Una sola pieza por vuelta (p. 83); vacía en la prueba 1",
+          "fuente": "dueño",
+          "estado": "aprobado",
+          "valores": [
+            "usuario",
+            "dolor",
+            "solucion",
+            "precio_forma_pago",
+            "canal"
+          ]
+        },
+        {
+          "nombre": "que_cambie",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "Bitácora: qué cambié (p. 84)",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        },
+        {
+          "nombre": "por_que",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "Bitácora: por qué crees que mejorará (p. 84)",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        },
+        {
+          "nombre": "precio_prueba",
+          "tipo": "dinero",
+          "obligatorio": false,
+          "por_que": "Precio de prueba, nunca cero (p. 72)",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        },
+        {
+          "nombre": "forma_pago",
+          "tipo": "texto",
+          "obligatorio": false,
+          "por_que": "Pieza que puede cambiar: pagos en partes, suscripción (p. 83, caso Fernanda)",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        },
+        {
+          "nombre": "meta_que_mide",
+          "tipo": "texto",
+          "obligatorio": false,
+          "por_que": "Meta: qué vas a medir (p. 71)",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        },
+        {
+          "nombre": "meta_cuanto",
+          "tipo": "entero",
+          "obligatorio": false,
+          "por_que": "Meta: cuánto es suficiente (p. 71)",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        },
+        {
+          "nombre": "meta_fecha",
+          "tipo": "fecha",
+          "obligatorio": false,
+          "por_que": "Meta: en cuánto tiempo (p. 71)",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        },
+        {
+          "nombre": "meta_escrita_el",
+          "tipo": "fecha_hora",
+          "obligatorio": false,
+          "por_que": "La meta se escribe antes de ofrecer y se congela (p. 71 y p. 77)",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        },
+        {
+          "nombre": "resultado_texto",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "Qué pasó y qué aprendiste (p. 77)",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        },
+        {
+          "nombre": "decision",
+          "tipo": "lista",
+          "obligatorio": false,
+          "por_que": "Las tres decisiones (p. 83)",
+          "fuente": "dueño",
+          "estado": "aprobado",
+          "valores": [
+            "seguir",
+            "cambiar_rumbo",
+            "detenerte"
+          ]
+        }
+      ],
+      "unicos": []
+    },
+    "prueba_dolores": {
+      "entidad": "prueba_dolor",
+      "modulo": "cuaderno_r",
+      "estado": "aprobada",
+      "origen": "dueño",
+      "campos": [
+        {
+          "nombre": "prueba_id",
+          "tipo": "referencia",
+          "obligatorio": true,
+          "por_que": "De la prueba",
+          "fuente": "dueño",
+          "estado": "aprobado",
+          "ref": "pruebas"
+        },
+        {
+          "nombre": "dolor_id",
+          "tipo": "referencia",
+          "obligatorio": true,
+          "por_que": "Dolor principal que resuelve (máx. 2, p. 71)",
+          "fuente": "dueño",
+          "estado": "aprobado",
+          "ref": "dolores"
+        }
+      ],
+      "unicos": []
+    },
+    "prueba_alcance": {
+      "entidad": "prueba_alcance",
+      "modulo": "cuaderno_r",
+      "estado": "aprobada",
+      "origen": "dueño",
+      "campos": [
+        {
+          "nombre": "prueba_id",
+          "tipo": "referencia",
+          "obligatorio": true,
+          "por_que": "De la prueba",
+          "fuente": "dueño",
+          "estado": "aprobado",
+          "ref": "pruebas"
+        },
+        {
+          "nombre": "tipo",
+          "tipo": "lista",
+          "obligatorio": true,
+          "por_que": "Cuál de las dos listas (p. 72)",
+          "fuente": "dueño",
+          "estado": "aprobado",
+          "valores": [
+            "incluye",
+            "no_incluye"
+          ]
+        },
+        {
+          "nombre": "texto",
+          "tipo": "texto",
+          "obligatorio": true,
+          "por_que": "Lo que incluye o no incluye (p. 72)",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        }
+      ],
+      "unicos": []
+    },
+    "ofrecimientos": {
+      "entidad": "ofrecimiento",
+      "modulo": "cuaderno_r",
+      "estado": "aprobada",
+      "origen": "dueño",
+      "campos": [
+        {
+          "nombre": "prueba_id",
+          "tipo": "referencia",
+          "obligatorio": true,
+          "por_que": "De la prueba",
+          "fuente": "dueño",
+          "estado": "aprobado",
+          "ref": "pruebas"
+        },
+        {
+          "nombre": "nombre",
+          "tipo": "texto",
+          "obligatorio": true,
+          "por_que": "Seguimiento: nombre (p. 78)",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        },
+        {
+          "nombre": "fecha",
+          "tipo": "fecha",
+          "obligatorio": false,
+          "por_que": "Seguimiento: fecha de la plática (p. 78)",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        },
+        {
+          "nombre": "resultado",
+          "tipo": "lista",
+          "obligatorio": true,
+          "por_que": "Compromiso o no; cuenta para la meta (D-057)",
+          "fuente": "dueño",
+          "estado": "aprobado",
+          "valores": [
+            "pago_aparto",
+            "lo_pensara",
+            "no"
+          ]
+        },
+        {
+          "nombre": "monto",
+          "tipo": "dinero",
+          "obligatorio": false,
+          "por_que": "Cuánto pagó o apartó",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        },
+        {
+          "nombre": "objecion",
+          "tipo": "lista",
+          "obligatorio": false,
+          "por_que": "Las 5 objeciones más comunes (p. 76)",
+          "fuente": "dueño",
+          "estado": "aprobado",
+          "valores": [
+            "caro",
+            "lo_pensare",
+            "ya_tengo",
+            "ahorita_no",
+            "y_si_no_funciona",
+            "otra"
+          ]
+        },
+        {
+          "nombre": "que_dijo",
+          "tipo": "texto_largo",
+          "obligatorio": false,
+          "por_que": "Frases textuales y razones de quien no compró (p. 82)",
+          "fuente": "dueño",
+          "estado": "aprobado"
+        },
+        {
+          "nombre": "siguiente_contacto",
+          "tipo": "fecha",
+          "obligatorio": false,
+          "por_que": "Seguimiento: fecha del siguiente contacto (p. 78)",
           "fuente": "dueño",
           "estado": "aprobado"
         }
@@ -2960,6 +3429,433 @@
       "modulo": "cuaderno_ce",
       "texto": "Tabla dolores aprobada (11 campos)",
       "origen": "dueño"
+    },
+    {
+      "id": "D-202",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "Tabla nueva cruces_dolor_habilidad (cruce_dolor_habilidad) — Paso 6 (p. 63): cruza cada dolor validado con la habilidad que lo resuelve (D-050 por filas)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-203",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "cruces_dolor_habilidad: agregar dolor_id (referencia) — Dolor validado que se resuelve (p. 63)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-204",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "cruces_dolor_habilidad: agregar habilidad_id (referencia) — Habilidad del paso 1 que lo resuelve (p. 63)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-205",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "cruces_dolor_habilidad: agregar como_lo_resuelve (texto_largo) — Cómo esa habilidad resuelve el dolor (caso de Carlos, p. 64)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-206",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "Tabla nueva propuestas_valor (propuesta_valor) — Paso 6 (p. 64): propuesta de valor con la plantilla del libro y solución en tres partes; una por proyecto",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-207",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "propuestas_valor: agregar proyecto_id (referencia) — Una propuesta por proyecto",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-208",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "propuestas_valor: agregar para_quien (texto_largo) — Para [tu usuario] (p. 64)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-209",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "propuestas_valor: agregar su_dolor (texto_largo) — que [su dolor principal] (p. 64)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-210",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "propuestas_valor: agregar nombre_solucion (texto_largo) — [tu solución] (p. 64)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-211",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "propuestas_valor: agregar que_es (texto_largo) — es [qué es] (p. 64)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-212",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "propuestas_valor: agregar beneficio (texto_largo) — que [el beneficio principal] (p. 64)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-213",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "propuestas_valor: agregar alternativa (texto_largo) — A diferencia de [la alternativa principal] (p. 64)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-214",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "propuestas_valor: agregar diferencia (texto_largo) — nosotros [tu diferencia más importante] (p. 64)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-215",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "propuestas_valor: agregar que_recibe (texto_largo) — Solución: qué recibe el cliente (p. 64)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-216",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "propuestas_valor: agregar como_lo_recibe (texto_largo) — Solución: cómo lo recibe (p. 64)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-217",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "propuestas_valor: agregar que_cambia (texto_largo) — Solución: qué cambia en su vida o negocio (p. 64)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-218",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "propuestas_valor: agregar paso_cinco_segundos (si_no) — Regla de los cinco segundos: alguien la repitió (p. 67)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-219",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "Tabla nueva no_hare (no_hare) — Paso 6 (p. 67): lista de lo que NO vas a hacer en la primera versión",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-220",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "no_hare: agregar proyecto_id (referencia) — Del proyecto",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-221",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "no_hare: agregar texto (texto) — Lo que no harás (p. 67)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-222",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "Tabla nueva pruebas (prueba) — Pasos 7 y 8: producto mínimo = prueba 1 y cada vuelta de la bitácora (D-055)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-223",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "pruebas: agregar proyecto_id (referencia) — Del proyecto",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-224",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "pruebas: agregar numero (entero) — Vuelta 1, 2, 3… (bitácora p. 84)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-225",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "pruebas: agregar tipo (lista) — Tipos de producto mínimo (p. 71)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-226",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "pruebas: agregar pieza_cambiada (lista) — Una sola pieza por vuelta (p. 83); vacía en la prueba 1",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-227",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "pruebas: agregar que_cambie (texto_largo) — Bitácora: qué cambié (p. 84)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-228",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "pruebas: agregar por_que (texto_largo) — Bitácora: por qué crees que mejorará (p. 84)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-229",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "pruebas: agregar precio_prueba (dinero) — Precio de prueba, nunca cero (p. 72)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-230",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "pruebas: agregar forma_pago (texto) — Pieza que puede cambiar: pagos en partes, suscripción (p. 83, caso Fernanda)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-231",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "pruebas: agregar meta_que_mide (texto) — Meta: qué vas a medir (p. 71)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-232",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "pruebas: agregar meta_cuanto (entero) — Meta: cuánto es suficiente (p. 71)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-233",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "pruebas: agregar meta_fecha (fecha) — Meta: en cuánto tiempo (p. 71)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-234",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "pruebas: agregar meta_escrita_el (fecha_hora) — La meta se escribe antes de ofrecer y se congela (p. 71 y p. 77)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-235",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "pruebas: agregar resultado_texto (texto_largo) — Qué pasó y qué aprendiste (p. 77)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-236",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "pruebas: agregar decision (lista) — Las tres decisiones (p. 83)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-237",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "Tabla nueva prueba_dolores (prueba_dolor) — Paso 7 (p. 71): uno o dos dolores que resuelve la prueba",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-238",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "prueba_dolores: agregar prueba_id (referencia) — De la prueba",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-239",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "prueba_dolores: agregar dolor_id (referencia) — Dolor principal que resuelve (máx. 2, p. 71)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-240",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "Tabla nueva prueba_alcance (prueba_alcance) — Paso 7 (p. 72): dos listas, incluye y no incluye",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-241",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "prueba_alcance: agregar prueba_id (referencia) — De la prueba",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-242",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "prueba_alcance: agregar tipo (lista) — Cuál de las dos listas (p. 72)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-243",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "prueba_alcance: agregar texto (texto) — Lo que incluye o no incluye (p. 72)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-244",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "Tabla nueva ofrecimientos (ofrecimiento) — Paso 7 (pp. 77–78): una fila por persona a la que se ofreció (D-057)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-245",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "ofrecimientos: agregar prueba_id (referencia) — De la prueba",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-246",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "ofrecimientos: agregar nombre (texto) — Seguimiento: nombre (p. 78)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-247",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "ofrecimientos: agregar fecha (fecha) — Seguimiento: fecha de la plática (p. 78)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-248",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "ofrecimientos: agregar resultado (lista) — Compromiso o no; cuenta para la meta (D-057)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-249",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "ofrecimientos: agregar monto (dinero) — Cuánto pagó o apartó",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-250",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "ofrecimientos: agregar objecion (lista) — Las 5 objeciones más comunes (p. 76)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-251",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "ofrecimientos: agregar que_dijo (texto_largo) — Frases textuales y razones de quien no compró (p. 82)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-252",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "ofrecimientos: agregar siguiente_contacto (fecha) — Seguimiento: fecha del siguiente contacto (p. 78)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-253",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_ce",
+      "texto": "proyectos: agregar limite_vueltas (entero) — Paso 8 (p. 84): límite de vueltas, sugerido 3 o la pista de aterrizaje",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-254",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "Tabla cruces_dolor_habilidad aprobada (3 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-255",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "Tabla propuestas_valor aprobada (12 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-256",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "Tabla no_hare aprobada (2 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-257",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "Tabla pruebas aprobada (14 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-258",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "Tabla prueba_dolores aprobada (2 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-259",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "Tabla prueba_alcance aprobada (3 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-260",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "Tabla ofrecimientos aprobada (8 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-261",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_ce",
+      "texto": "Tabla proyectos aprobada (16 campos)",
+      "origen": "dueño"
+    },
+    {
+      "id": "D-262",
+      "fecha": "2026-12-07",
+      "modulo": "cuaderno_r",
+      "texto": "Módulo cuaderno_r cerrado: cruces_dolor_habilidad, propuestas_valor, no_hare, pruebas, prueba_dolores, prueba_alcance, ofrecimientos",
+      "origen": "dueño"
     }
   ],
   "recetas_aplicadas": [],
@@ -3131,7 +4027,59 @@
     "amenazas_oportunidades",
     "amenazas_oportunidades.proyecto_id",
     "amenazas_oportunidades.tipo",
-    "amenazas_oportunidades.texto"
+    "amenazas_oportunidades.texto",
+    "proyectos.limite_vueltas",
+    "cruces_dolor_habilidad",
+    "cruces_dolor_habilidad.dolor_id",
+    "cruces_dolor_habilidad.habilidad_id",
+    "cruces_dolor_habilidad.como_lo_resuelve",
+    "propuestas_valor",
+    "propuestas_valor.proyecto_id",
+    "propuestas_valor.para_quien",
+    "propuestas_valor.su_dolor",
+    "propuestas_valor.nombre_solucion",
+    "propuestas_valor.que_es",
+    "propuestas_valor.beneficio",
+    "propuestas_valor.alternativa",
+    "propuestas_valor.diferencia",
+    "propuestas_valor.que_recibe",
+    "propuestas_valor.como_lo_recibe",
+    "propuestas_valor.que_cambia",
+    "propuestas_valor.paso_cinco_segundos",
+    "no_hare",
+    "no_hare.proyecto_id",
+    "no_hare.texto",
+    "pruebas",
+    "pruebas.proyecto_id",
+    "pruebas.numero",
+    "pruebas.tipo",
+    "pruebas.pieza_cambiada",
+    "pruebas.que_cambie",
+    "pruebas.por_que",
+    "pruebas.precio_prueba",
+    "pruebas.forma_pago",
+    "pruebas.meta_que_mide",
+    "pruebas.meta_cuanto",
+    "pruebas.meta_fecha",
+    "pruebas.meta_escrita_el",
+    "pruebas.resultado_texto",
+    "pruebas.decision",
+    "prueba_dolores",
+    "prueba_dolores.prueba_id",
+    "prueba_dolores.dolor_id",
+    "prueba_alcance",
+    "prueba_alcance.prueba_id",
+    "prueba_alcance.tipo",
+    "prueba_alcance.texto",
+    "ofrecimientos",
+    "ofrecimientos.prueba_id",
+    "ofrecimientos.nombre",
+    "ofrecimientos.fecha",
+    "ofrecimientos.resultado",
+    "ofrecimientos.monto",
+    "ofrecimientos.objecion",
+    "ofrecimientos.que_dijo",
+    "ofrecimientos.siguiente_contacto"
   ],
   "migraciones": [
     {
@@ -3168,13 +4116,20 @@
       "archivo": "migraciones/005_r1_medible.sql",
       "fecha": "2026-12-07",
       "elementos": 8
+    },
+    {
+      "numero": "006",
+      "nombre": "016_r2_resuelve",
+      "archivo": "migraciones/006_016_r2_resuelve.sql",
+      "fecha": "2026-12-07",
+      "elementos": 52
     }
   ],
   "contadores": {
-    "decision": 201,
+    "decision": 262,
     "pendiente": 0,
     "regla": 0,
-    "historial": 218
+    "historial": 280
   },
   "historial": [
     {
@@ -6042,6 +6997,838 @@
       "comando": "migracion",
       "args": {
         "nombre": "r1_medible"
+      }
+    },
+    {
+      "n": 219,
+      "fecha": "2026-12-07",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "cruces_dolor_habilidad",
+        "entidad": "cruce_dolor_habilidad",
+        "modulo": "cuaderno_r",
+        "por_que": "Paso 6 (p. 63): cruza cada dolor validado con la habilidad que lo resuelve (D-050 por filas)"
+      }
+    },
+    {
+      "n": 220,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "cruces_dolor_habilidad",
+        "campo": "dolor_id",
+        "tipo": "referencia",
+        "obligatorio": true,
+        "por_que": "Dolor validado que se resuelve (p. 63)",
+        "ref": "dolores",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 221,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "cruces_dolor_habilidad",
+        "campo": "habilidad_id",
+        "tipo": "referencia",
+        "obligatorio": true,
+        "por_que": "Habilidad del paso 1 que lo resuelve (p. 63)",
+        "ref": "habilidades",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 222,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "cruces_dolor_habilidad",
+        "campo": "como_lo_resuelve",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "Cómo esa habilidad resuelve el dolor (caso de Carlos, p. 64)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 223,
+      "fecha": "2026-12-07",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "propuestas_valor",
+        "entidad": "propuesta_valor",
+        "modulo": "cuaderno_r",
+        "por_que": "Paso 6 (p. 64): propuesta de valor con la plantilla del libro y solución en tres partes; una por proyecto"
+      }
+    },
+    {
+      "n": 224,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "propuestas_valor",
+        "campo": "proyecto_id",
+        "tipo": "referencia",
+        "obligatorio": true,
+        "por_que": "Una propuesta por proyecto",
+        "ref": "proyectos",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 225,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "propuestas_valor",
+        "campo": "para_quien",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "Para [tu usuario] (p. 64)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 226,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "propuestas_valor",
+        "campo": "su_dolor",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "que [su dolor principal] (p. 64)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 227,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "propuestas_valor",
+        "campo": "nombre_solucion",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "[tu solución] (p. 64)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 228,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "propuestas_valor",
+        "campo": "que_es",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "es [qué es] (p. 64)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 229,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "propuestas_valor",
+        "campo": "beneficio",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "que [el beneficio principal] (p. 64)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 230,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "propuestas_valor",
+        "campo": "alternativa",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "A diferencia de [la alternativa principal] (p. 64)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 231,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "propuestas_valor",
+        "campo": "diferencia",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "nosotros [tu diferencia más importante] (p. 64)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 232,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "propuestas_valor",
+        "campo": "que_recibe",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "Solución: qué recibe el cliente (p. 64)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 233,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "propuestas_valor",
+        "campo": "como_lo_recibe",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "Solución: cómo lo recibe (p. 64)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 234,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "propuestas_valor",
+        "campo": "que_cambia",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "Solución: qué cambia en su vida o negocio (p. 64)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 235,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "propuestas_valor",
+        "campo": "paso_cinco_segundos",
+        "tipo": "si_no",
+        "obligatorio": false,
+        "por_que": "Regla de los cinco segundos: alguien la repitió (p. 67)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 236,
+      "fecha": "2026-12-07",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "no_hare",
+        "entidad": "no_hare",
+        "modulo": "cuaderno_r",
+        "por_que": "Paso 6 (p. 67): lista de lo que NO vas a hacer en la primera versión"
+      }
+    },
+    {
+      "n": 237,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "no_hare",
+        "campo": "proyecto_id",
+        "tipo": "referencia",
+        "obligatorio": true,
+        "por_que": "Del proyecto",
+        "ref": "proyectos",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 238,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "no_hare",
+        "campo": "texto",
+        "tipo": "texto",
+        "obligatorio": true,
+        "por_que": "Lo que no harás (p. 67)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 239,
+      "fecha": "2026-12-07",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "pruebas",
+        "entidad": "prueba",
+        "modulo": "cuaderno_r",
+        "por_que": "Pasos 7 y 8: producto mínimo = prueba 1 y cada vuelta de la bitácora (D-055)"
+      }
+    },
+    {
+      "n": 240,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "pruebas",
+        "campo": "proyecto_id",
+        "tipo": "referencia",
+        "obligatorio": true,
+        "por_que": "Del proyecto",
+        "ref": "proyectos",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 241,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "pruebas",
+        "campo": "numero",
+        "tipo": "entero",
+        "obligatorio": true,
+        "por_que": "Vuelta 1, 2, 3… (bitácora p. 84)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 242,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "pruebas",
+        "campo": "tipo",
+        "tipo": "lista",
+        "obligatorio": true,
+        "por_que": "Tipos de producto mínimo (p. 71)",
+        "ref": null,
+        "de": null,
+        "valores": "preventa,servicio_manual,piloto,pagina_interes,prototipo"
+      }
+    },
+    {
+      "n": 243,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "pruebas",
+        "campo": "pieza_cambiada",
+        "tipo": "lista",
+        "obligatorio": false,
+        "por_que": "Una sola pieza por vuelta (p. 83); vacía en la prueba 1",
+        "ref": null,
+        "de": null,
+        "valores": "usuario,dolor,solucion,precio_forma_pago,canal"
+      }
+    },
+    {
+      "n": 244,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "pruebas",
+        "campo": "que_cambie",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "Bitácora: qué cambié (p. 84)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 245,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "pruebas",
+        "campo": "por_que",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "Bitácora: por qué crees que mejorará (p. 84)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 246,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "pruebas",
+        "campo": "precio_prueba",
+        "tipo": "dinero",
+        "obligatorio": false,
+        "por_que": "Precio de prueba, nunca cero (p. 72)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 247,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "pruebas",
+        "campo": "forma_pago",
+        "tipo": "texto",
+        "obligatorio": false,
+        "por_que": "Pieza que puede cambiar: pagos en partes, suscripción (p. 83, caso Fernanda)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 248,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "pruebas",
+        "campo": "meta_que_mide",
+        "tipo": "texto",
+        "obligatorio": false,
+        "por_que": "Meta: qué vas a medir (p. 71)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 249,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "pruebas",
+        "campo": "meta_cuanto",
+        "tipo": "entero",
+        "obligatorio": false,
+        "por_que": "Meta: cuánto es suficiente (p. 71)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 250,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "pruebas",
+        "campo": "meta_fecha",
+        "tipo": "fecha",
+        "obligatorio": false,
+        "por_que": "Meta: en cuánto tiempo (p. 71)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 251,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "pruebas",
+        "campo": "meta_escrita_el",
+        "tipo": "fecha_hora",
+        "obligatorio": false,
+        "por_que": "La meta se escribe antes de ofrecer y se congela (p. 71 y p. 77)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 252,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "pruebas",
+        "campo": "resultado_texto",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "Qué pasó y qué aprendiste (p. 77)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 253,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "pruebas",
+        "campo": "decision",
+        "tipo": "lista",
+        "obligatorio": false,
+        "por_que": "Las tres decisiones (p. 83)",
+        "ref": null,
+        "de": null,
+        "valores": "seguir,cambiar_rumbo,detenerte"
+      }
+    },
+    {
+      "n": 254,
+      "fecha": "2026-12-07",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "prueba_dolores",
+        "entidad": "prueba_dolor",
+        "modulo": "cuaderno_r",
+        "por_que": "Paso 7 (p. 71): uno o dos dolores que resuelve la prueba"
+      }
+    },
+    {
+      "n": 255,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "prueba_dolores",
+        "campo": "prueba_id",
+        "tipo": "referencia",
+        "obligatorio": true,
+        "por_que": "De la prueba",
+        "ref": "pruebas",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 256,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "prueba_dolores",
+        "campo": "dolor_id",
+        "tipo": "referencia",
+        "obligatorio": true,
+        "por_que": "Dolor principal que resuelve (máx. 2, p. 71)",
+        "ref": "dolores",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 257,
+      "fecha": "2026-12-07",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "prueba_alcance",
+        "entidad": "prueba_alcance",
+        "modulo": "cuaderno_r",
+        "por_que": "Paso 7 (p. 72): dos listas, incluye y no incluye"
+      }
+    },
+    {
+      "n": 258,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "prueba_alcance",
+        "campo": "prueba_id",
+        "tipo": "referencia",
+        "obligatorio": true,
+        "por_que": "De la prueba",
+        "ref": "pruebas",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 259,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "prueba_alcance",
+        "campo": "tipo",
+        "tipo": "lista",
+        "obligatorio": true,
+        "por_que": "Cuál de las dos listas (p. 72)",
+        "ref": null,
+        "de": null,
+        "valores": "incluye,no_incluye"
+      }
+    },
+    {
+      "n": 260,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "prueba_alcance",
+        "campo": "texto",
+        "tipo": "texto",
+        "obligatorio": true,
+        "por_que": "Lo que incluye o no incluye (p. 72)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 261,
+      "fecha": "2026-12-07",
+      "comando": "tabla-nueva",
+      "args": {
+        "tabla": "ofrecimientos",
+        "entidad": "ofrecimiento",
+        "modulo": "cuaderno_r",
+        "por_que": "Paso 7 (pp. 77–78): una fila por persona a la que se ofreció (D-057)"
+      }
+    },
+    {
+      "n": 262,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "ofrecimientos",
+        "campo": "prueba_id",
+        "tipo": "referencia",
+        "obligatorio": true,
+        "por_que": "De la prueba",
+        "ref": "pruebas",
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 263,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "ofrecimientos",
+        "campo": "nombre",
+        "tipo": "texto",
+        "obligatorio": true,
+        "por_que": "Seguimiento: nombre (p. 78)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 264,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "ofrecimientos",
+        "campo": "fecha",
+        "tipo": "fecha",
+        "obligatorio": false,
+        "por_que": "Seguimiento: fecha de la plática (p. 78)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 265,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "ofrecimientos",
+        "campo": "resultado",
+        "tipo": "lista",
+        "obligatorio": true,
+        "por_que": "Compromiso o no; cuenta para la meta (D-057)",
+        "ref": null,
+        "de": null,
+        "valores": "pago_aparto,lo_pensara,no"
+      }
+    },
+    {
+      "n": 266,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "ofrecimientos",
+        "campo": "monto",
+        "tipo": "dinero",
+        "obligatorio": false,
+        "por_que": "Cuánto pagó o apartó",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 267,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "ofrecimientos",
+        "campo": "objecion",
+        "tipo": "lista",
+        "obligatorio": false,
+        "por_que": "Las 5 objeciones más comunes (p. 76)",
+        "ref": null,
+        "de": null,
+        "valores": "caro,lo_pensare,ya_tengo,ahorita_no,y_si_no_funciona,otra"
+      }
+    },
+    {
+      "n": 268,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "ofrecimientos",
+        "campo": "que_dijo",
+        "tipo": "texto_largo",
+        "obligatorio": false,
+        "por_que": "Frases textuales y razones de quien no compró (p. 82)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 269,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "ofrecimientos",
+        "campo": "siguiente_contacto",
+        "tipo": "fecha",
+        "obligatorio": false,
+        "por_que": "Seguimiento: fecha del siguiente contacto (p. 78)",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 270,
+      "fecha": "2026-12-07",
+      "comando": "agregar",
+      "args": {
+        "tabla": "proyectos",
+        "campo": "limite_vueltas",
+        "tipo": "entero",
+        "obligatorio": false,
+        "por_que": "Paso 8 (p. 84): límite de vueltas, sugerido 3 o la pista de aterrizaje",
+        "ref": null,
+        "de": null,
+        "valores": null
+      }
+    },
+    {
+      "n": 271,
+      "fecha": "2026-12-07",
+      "comando": "aprobar",
+      "args": {
+        "tabla": "cruces_dolor_habilidad"
+      }
+    },
+    {
+      "n": 272,
+      "fecha": "2026-12-07",
+      "comando": "aprobar",
+      "args": {
+        "tabla": "propuestas_valor"
+      }
+    },
+    {
+      "n": 273,
+      "fecha": "2026-12-07",
+      "comando": "aprobar",
+      "args": {
+        "tabla": "no_hare"
+      }
+    },
+    {
+      "n": 274,
+      "fecha": "2026-12-07",
+      "comando": "aprobar",
+      "args": {
+        "tabla": "pruebas"
+      }
+    },
+    {
+      "n": 275,
+      "fecha": "2026-12-07",
+      "comando": "aprobar",
+      "args": {
+        "tabla": "prueba_dolores"
+      }
+    },
+    {
+      "n": 276,
+      "fecha": "2026-12-07",
+      "comando": "aprobar",
+      "args": {
+        "tabla": "prueba_alcance"
+      }
+    },
+    {
+      "n": 277,
+      "fecha": "2026-12-07",
+      "comando": "aprobar",
+      "args": {
+        "tabla": "ofrecimientos"
+      }
+    },
+    {
+      "n": 278,
+      "fecha": "2026-12-07",
+      "comando": "aprobar",
+      "args": {
+        "tabla": "proyectos"
+      }
+    },
+    {
+      "n": 279,
+      "fecha": "2026-12-07",
+      "comando": "cerrar-modulo",
+      "args": {
+        "id": "cuaderno_r"
+      }
+    },
+    {
+      "n": 280,
+      "fecha": "2026-12-07",
+      "comando": "migracion",
+      "args": {
+        "nombre": "016_r2_resuelve"
       }
     }
   ]

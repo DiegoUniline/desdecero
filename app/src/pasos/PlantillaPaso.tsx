@@ -13,6 +13,8 @@ interface Props {
   proyecto?: string
   /** false en Tres Sí: la lista del paso 1 vive en su pantalla principal. */
   conChecklist?: boolean
+  /** false: oculta «Tu ejercicio» y «Sabes que terminaste cuando…» (con pestañas solo van en la última, D-063). */
+  conCierre?: boolean
   children: ReactNode
 }
 
@@ -23,7 +25,7 @@ const ESTADO = {
 } as const
 
 /** Encabezado del libro (pregunta e idea clave), contenido del paso y «Sabes que terminaste cuando…». */
-export function PlantillaPaso({ paso: p, proyecto, conChecklist = true, children }: Props) {
+export function PlantillaPaso({ paso: p, proyecto, conChecklist = true, conCierre = true, children }: Props) {
   if (!p.paso) return <p className="cargando" role="status">Cargando…</p>
   const { paso } = p
   const marcadas = p.items.filter((i) => p.marcado(i.id)).length
@@ -51,9 +53,9 @@ export function PlantillaPaso({ paso: p, proyecto, conChecklist = true, children
 
       {children}
 
-      {conChecklist && <TuEjercicio guia={p.guia} />}
+      {conChecklist && conCierre && <TuEjercicio guia={p.guia} />}
 
-      {conChecklist && (
+      {conChecklist && conCierre && (
       <Tarjeta titulo="Sabes que terminaste cuando…" className="paso__checklist">
         {p.items.length === 0 ? (
           <p className="paso__nota">Este paso todavía no tiene lista.</p>

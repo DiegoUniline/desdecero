@@ -240,3 +240,9 @@ Nota: el libro no califica habilidades (p. 24–25); solo usa escalas 1–5 en d
 
 ### P-041 · diseño · 2026-12-06 · ✅ RESPONDIDA: lienzo con la paleta aprobada → D-053, D-054
 El dueño compartió la portada de «Generación de modelos de negocio» (estilo dibujo a mano) como referencia. Recomendación: no copiar esa identidad (es de otro libro, se lee mal en pantalla); usar la del propio libro Desde Cero (crema, verde petróleo, naranja, Montserrat + Lora) y un «lienzo» resumen del proyecto. Ojo: en P-038 el dueño pidió «no libro literal» y descartó la variante cálida. Pendiente: muestra lado a lado si el dueño la pide.
+
+### P-042 · cuaderno_r · ALTA · 2026-12-07 · ✅ RESPONDIDA: A → D-055
+¿El producto mínimo del paso 7 es la vuelta 1 de la bitácora del paso 8? El libro dibuja la bitácora con «1 · Producto mínimo original» (p. 84) y el caso de Fernanda repite tipo, precio, meta, resultado y decisión en cada vuelta (p. 86). A) Una sola lista de «pruebas»: la 1 es el producto mínimo y cada vuelta nueva copia la anterior cambiando una pieza (recomendado) · B) Paso 7 aparte y la bitácora solo con texto resumen.
+
+### P-043 · cuaderno_r · MEDIA · 2026-12-07 · ✅ RESPONDIDA: A → D-056
+La matriz de cuatro acciones ya se captura en el paso 5 (con preguntas que no son del libro) y el libro la usa como herramienta del paso 6 con preguntas literales (p. 64). ¿Dónde vive? (se pregunta después de P-042)

@@ -4,7 +4,7 @@ Estado: ✅ APROBADO el orden (D-015, 2026-12-05) · registrado en el cerebro (`
 | # | Mundo (id cerebro) | Tablas principales (por diseñar con el cerebro) | Historias / funciones | Depende de | Estado |
 |---|---|---|---|---|---|
 | R1 | Cuaderno · Conócete y Escucha, pasos 1–5 (`cuaderno_ce`) | usuarios (base mínima con login), proyectos, avance por paso, checklist, FODA/Tres Sí/recursos, usuarios y mapa de empatía, dolores, entrevistas, competidores | D-007, D-008, D-012 | — | ✅ APROBADO (D-034) |
-| R2 | Cuaderno · Resuelve, pasos 6–8 (`cuaderno_r`) | solución/propuesta de valor, PMV y prueba, vueltas de reingeniería | D-012 | R1 | pendiente |
+| R2 | Cuaderno · Resuelve, pasos 6–8 (`cuaderno_r`) | solución/propuesta de valor, PMV y prueba, vueltas de reingeniería | D-012 | R1 | ✅ APROBADO (D-061) · construcción |
 | R3 | Cuaderno · Organiza y Arranca, pasos 9–12 (`cuaderno_ogo`) | números y Lean Canvas, posicionamiento, KPI semanal con semáforo, actividades, riesgos | D-012 | R1 | pendiente |
 | R4 | Acceso y licencias (`acceso`) | cuentas, roles, usuarios_cuenta, permisos, grupos, mentores del grupo, lotes (vigencia, cuota IA), códigos, canje | D-002, D-003, D-005, D-010, D-011, D-014 | R1 | pendiente |
 | R5 | Mentoría (`mentoria`) | comentarios por paso, revisión, tablero del grupo, notificaciones | D-009, D-013 | R4, R1 | pendiente |
@@ -72,3 +72,16 @@ Nota: el botón «Preguntar a Diego León» se ve desde R1 pero funciona hasta R
 | `pruebas/r1/` | Stub Supabase + 20 pruebas (QPS-1…12) · evidencia 20/20 OK |
 
 ✅ Aplicadas en Supabase «Desdecero» (D-039) + `004_r1_endurecer_funciones.sql`; 20/20 OK remoto (`pruebas/r1/evidencia-remoto.txt`).
+
+## R2 · Resuelve (pasos 6–8) · Impacto (R.1, 2026-12-07) · ✅ APROBADO R2 (D-061)
+Fuente: libro pp. 63–89 (leído). Lo que pide cada paso:
+- **Paso 6 · Solucionador (pp. 63–69):** cruce dolor validado ↔ habilidad · cuatro parámetros (eliminar, reducir, aumentar, crear) contra la competencia · propuesta de valor con plantilla «Para… que… es… que… A diferencia de… nosotros…» · solución en tres partes (qué recibe, cómo, qué cambia) · lista de lo que NO harás · 4 casillas de «Sabes que terminaste».
+- **Paso 7 · Producto mínimo (pp. 70–81):** tipo (preventa, servicio manual, piloto, página de interés, prototipo) · 1–2 dolores · listas «incluye» y «no incluye» · precio de prueba (nunca cero) · meta escrita ANTES (qué medir, cuánto, fecha) · resultados (ofrecimientos, compromisos, qué dijeron) · comparación con la meta · seguimiento (nombre, fecha, objeción, siguiente contacto).
+- **Paso 8 · Reingeniería (pp. 82–89):** bitácora de vueltas (vuelta, qué cambié, por qué, meta, resultado, decisión: seguir / cambiar de rumbo / detenerte) · una sola pieza por vuelta (usuario, dolor, solución, precio o forma de pago, canal) · límite de vueltas (p. ej. tres o la pista de aterrizaje del paso 1).
+
+**Qué usa de R1 (se lee, no se duplica):** dolores confirmados en entrevistas (paso 4), habilidades y top 3 (paso 1), competidores y su tabla (paso 5), meses de pista (paso 1), matriz de cuatro acciones ya capturada en el paso 5 (`proyectos.accion_*`).
+**Qué beneficia a R3:** precio y forma de pago probados, solución y propuesta de valor alimentan el modelo de negocio y Lean Canvas (paso 9); la decisión «seguir» abre el paso 9.
+**Qué choca / hallazgos:**
+- ⚠️ La matriz de cuatro acciones vive hoy en el paso 5 con preguntas que NO son del libro (`Paso5.tsx:92–95`, viola D-043). El libro da las preguntas literales en la p. 64 (paso 6). → OT de corrección (desarrollador) y decisión de dónde vive la matriz (P-042).
+- «Detenerte» regresa al paso 2 o 3 «sin perder lo aprendido»: el proyecto no se borra ni se reinicia.
+**Qué pasa si (cruces, preliminar):** se archiva un dolor que ya está en la propuesta o en una vuelta · se cambia el precio después de escrita la meta · se reabre el paso 4 y cambian los dolores confirmados · se elige «detenerte» con vueltas abiertas · el alumno quiere una meta sin fecha o un precio en cero.

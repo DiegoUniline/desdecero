@@ -2,11 +2,13 @@ import { useState } from 'react'
 import { useCuaderno } from '../cuaderno/contexto'
 import { useFilas } from '../datos/useFilas'
 import type { Dolor, Entrevista, EntrevistaDolor, Proyecto, ResultadoValidacion, ResumenEntrevistas, UsuarioObjetivo } from '../datos/tipos'
-import { Aviso, Chip, ControlGuardado, Tarjeta, type Opcion } from '../ui'
+import { Aviso, Chip, ControlGuardado, Pestanas, Tarjeta, usePestanaEnUrl, type Opcion } from '../ui'
 import { AgregarFila, BotonArchivar } from './comunes'
 import { SI_NO, aSiNo, deSiNo } from './siNo'
 import { PlantillaPaso } from './PlantillaPaso'
 import { usePaso } from './usePaso'
+
+const PARTES = ['antes', 'entrevistas', 'resultado']
 
 const DECISIONES: Opcion[] = [
   { valor: 'seguir', texto: 'Seguir: el dolor se confirmó' },
@@ -18,6 +20,7 @@ const DECISIONES: Opcion[] = [
 export function Paso4({ proyecto }: { proyecto: Proyecto }) {
   const { actualizarProyecto } = useCuaderno()
   const paso = usePaso(4, proyecto.id)
+  const [parte, irA] = usePestanaEnUrl(PARTES)
   const grupos = useFilas<UsuarioObjetivo>('usuarios_objetivo', { proyecto_id: proyecto.id })
   const dolores = useFilas<Dolor>('dolores', { proyecto_id: proyecto.id, para_validar: true })
   const entrevistas = useFilas<Entrevista>('entrevistas', { proyecto_id: proyecto.id })
@@ -41,8 +44,22 @@ export function Paso4({ proyecto }: { proyecto: Proyecto }) {
     if (campo === 'meta_confirman' || campo === 'meta_entrevistas') refrescar()
   }
 
+  const antes = [proyecto.meta_entrevistas, proyecto.meta_confirman, proyecto.guion_entrevista?.trim() || null].filter((v) => v !== null).length
+  const hechas = entrevistas.filas.length
+
   return (
-    <PlantillaPaso paso={paso} proyecto={proyecto.nombre}>
+    <PlantillaPaso paso={paso} proyecto={proyecto.nombre} conCierre={parte === 'resultado'}>
+      <Pestanas
+        etiqueta="Partes del paso 4"
+        activa={parte}
+        alCambiar={irA}
+        pestanas={[
+          { id: 'antes', etiqueta: 'Antes de preguntar', avance: `${antes} de 3`, completa: antes === 3 },
+          { id: 'entrevistas', etiqueta: 'Entrevistas', avance: proyecto.meta_entrevistas ? `${hechas} de ${proyecto.meta_entrevistas}` : `${hechas}`, completa: !!proyecto.meta_entrevistas && hechas >= proyecto.meta_entrevistas },
+          { id: 'resultado', etiqueta: 'Resultado', avance: proyecto.decision_validacion ? 'Decidido' : 'Sin decidir', completa: !!proyecto.decision_validacion },
+        ]}
+      >
+      {parte === 'antes' && (
       <Tarjeta titulo="Antes de salir a preguntar">
         <div className="rejilla-2">
           <ControlGuardado tipo="entero" etiqueta="¿A cuántas personas vas a entrevistar?" min={1} max={1000} valor={proyecto.meta_entrevistas} alGuardar={guardarProyecto('meta_entrevistas')} />
@@ -59,7 +76,9 @@ export function Paso4({ proyecto }: { proyecto: Proyecto }) {
         <Afirmaciones dolores={dolores} alEditar={paso.alEditar} textoAnterior={proyecto.dolores_afirmaciones} />
         <ControlGuardado tipo="area" filas={6} etiqueta="Mi guion de entrevista" ayuda="Pregunta por el pasado («¿cuándo fue la última vez…?»), no por el futuro («¿comprarías…?»)." valor={proyecto.guion_entrevista} alGuardar={guardarProyecto('guion_entrevista')} />
       </Tarjeta>
+      )}
 
+      {parte === 'entrevistas' && (
       <Tarjeta titulo={`Entrevistas (${entrevistas.filas.length}${proyecto.meta_entrevistas ? ` de ${proyecto.meta_entrevistas}` : ''})`}>
         {dolores.filas.length === 0 && <Aviso tono="info">En el paso 3 marca qué dolores vas a validar para preguntar por ellos en cada entrevista.</Aviso>}
         {!grupoBase ? (
@@ -100,7 +119,9 @@ export function Paso4({ proyecto }: { proyecto: Proyecto }) {
           </>
         )}
       </Tarjeta>
+      )}
 
+      {parte === 'resultado' && (
       <Tarjeta titulo="Resultado">
         {totales && (
           <p className="seccion__desc">
@@ -143,6 +164,8 @@ export function Paso4({ proyecto }: { proyecto: Proyecto }) {
         )}
         <ControlGuardado tipo="opciones" etiqueta="Mi decisión" opciones={DECISIONES} valor={proyecto.decision_validacion} alGuardar={guardarProyecto('decision_validacion')} />
       </Tarjeta>
+      )}
+      </Pestanas>
     </PlantillaPaso>
   )
 }

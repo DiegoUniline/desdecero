@@ -36,7 +36,8 @@ Múltiplos de 4 px · radio 10 px (tarjetas 12 px, botones redondos 999 px) · �
 - **Mapa de pasos:** barra lateral (computadora) / barra superior desplazable (celular) con los 12 pasos agrupados por etapa C·E·R·O·GO; estado por paso con forma: sin iniciar (círculo vacío), en progreso (medio), terminado (lleno), revisado por mentor (check).
 - **Plantillas:** cada paso abre con «La pregunta» y «La idea clave» (texto destacado), luego la plantilla. Etiqueta arriba del campo, guardado automático con indicador «Guardado ✓», ejemplo del libro plegable en tarjeta info.
 - **Tablas editables** (dolores, entrevistas, competidores, KPI…): agregar fila al final; en celular cada fila es una tarjeta; los campos calculados (puntos, %) se muestran en gris y no se editan.
-- **Checklist «Sabes que terminaste cuando…»** al final de cada paso.
+- **Pestañas por paso (D-063):** una cosa por pantalla; pestañas numeradas en el orden del libro con avance («2 de 3») y ✓, «Siguiente: …» al pie y la parte en la dirección (`?parte=`). Componente `ui/Pestanas.tsx`.
+- **Checklist «Sabes que terminaste cuando…»** al final de cada paso (con pestañas, solo en la última).
 - **Botones:** primario negro redondeado (uno por pantalla), secundario contorno, destructivo con contorno grueso y confirmación que dice qué se pierde.
 - **Mensajes:** toast de éxito; error humano con qué hacer; esqueletos al cargar; estado vacío con ícono + texto + acción.
 - **Semáforo KPI:** verde / ámbar / rojo suaves + texto «En meta / En riesgo / En rojo».

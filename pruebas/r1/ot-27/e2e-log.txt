@@ -1,0 +1,11 @@
+OK 6 pestañas en el orden del libro: Habilidades · Tres personas · Tu pasión · FODA · Tu pista · Conclusión
+OK la pestaña 1 solo muestra habilidades (ni pasión ni lista de cierre)
+OK al calificar todas, la pestaña Habilidades muestra ✓ (completa)
+OK «Siguiente» lleva a Tres personas y la dirección cambia a ?parte=personas
+OK al recargar sigue en Tres personas
+OK pasión 3 de 3 → pestaña con ✓
+OK FODA en su propia pestaña
+OK pista en su propia pestaña
+OK teclado (Fin) → Conclusión; la lista «Sabes que terminaste cuando…» solo aparece aquí, sin «Siguiente»
+OK teléfono: abre directo en «Tu pasión» con ?parte=pasion · sin desborde
+OK sin errores en consola

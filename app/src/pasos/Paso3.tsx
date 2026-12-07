@@ -3,7 +3,7 @@ import { ChevronDown, ChevronRight } from 'lucide-react'
 import { useFilas } from '../datos/useFilas'
 import type { Dolor, Proyecto, UsuarioObjetivo } from '../datos/tipos'
 import { lecturaDolor } from '../lib/progreso'
-import { Aviso, Chip, ControlGuardado, Tarjeta } from '../ui'
+import { Aviso, Chip, ControlGuardado, Pestanas, Tarjeta, usePestanaEnUrl, type Pestana } from '../ui'
 import { AgregarFila, BotonArchivar } from './comunes'
 import { SI_NO, aSiNo, deSiNo } from './siNo'
 import { PlantillaPaso } from './PlantillaPaso'
@@ -18,6 +18,9 @@ export function Paso3({ proyecto }: { proyecto: Proyecto }) {
   const grupos = useFilas<UsuarioObjetivo>('usuarios_objetivo', { proyecto_id: proyecto.id })
   const dolores = useFilas<Dolor>('dolores', { proyecto_id: proyecto.id })
   const aValidar = dolores.filas.filter((d) => d.para_validar).length
+  // Primero el grupo elegido en el paso 2; una pestaña por grupo (D-063).
+  const ordenados = [...grupos.filas].sort((a, b) => Number(!!b.elegido) - Number(!!a.elegido))
+  const [parte, irA] = usePestanaEnUrl(ordenados.map((g) => g.id))
 
   const guardar = (d: Dolor, campo: keyof Dolor) => async (v: unknown) => {
     await paso.alEditar()
@@ -31,15 +34,27 @@ export function Paso3({ proyecto }: { proyecto: Proyecto }) {
       </PlantillaPaso>
     )
 
-  // Primero el grupo elegido en el paso 2.
-  const ordenados = [...grupos.filas].sort((a, b) => Number(!!b.elegido) - Number(!!a.elegido))
+  const pestanas: Pestana[] = ordenados.map((g) => {
+    const suyos = dolores.filas.filter((d) => d.usuario_objetivo_id === g.id)
+    const calificados = suyos.filter((d) => d.puntos !== null).length
+    const marcados = suyos.filter((d) => d.para_validar).length
+    return {
+      id: g.id,
+      etiqueta: g.elegido ? `${g.grupo} (elegido)` : g.grupo,
+      avance: suyos.length ? `${calificados} de ${suyos.length} calificados${marcados ? ` · ${marcados} a validar` : ''}` : 'Sin dolores',
+      completa: suyos.length > 0 && calificados === suyos.length,
+    }
+  })
+  const ultima = ordenados[ordenados.length - 1]?.id
 
   return (
-    <PlantillaPaso paso={paso} proyecto={proyecto.nombre}>
+    <PlantillaPaso paso={paso} proyecto={proyecto.nombre} conCierre={parte === ultima}>
       {aValidar > MAX_VALIDAR && (
         <Aviso tono="info">Marcaste {aValidar} dolores para validar. El libro dice: «Elige los tres dolores con mayor puntuación» (p. 41).</Aviso>
       )}
-      {ordenados.map((g) => {
+      {ordenados.length > 0 && (
+      <Pestanas etiqueta="Grupos del paso 3" activa={parte} alCambiar={irA} pestanas={pestanas}>
+      {ordenados.filter((g) => g.id === parte).map((g) => {
         const suyos = dolores.filas.filter((d) => d.usuario_objetivo_id === g.id).sort(porPuntos)
         return (
           <Tarjeta key={g.id} titulo={<>Dolores de: {g.grupo} {g.elegido && <Chip tono="info">Grupo elegido</Chip>}</>}>
@@ -76,6 +91,8 @@ export function Paso3({ proyecto }: { proyecto: Proyecto }) {
       <p className="paso__nota">
         Califica cada dolor del 1 al 5 en frecuencia (¿cada cuánto pasa?) e intensidad (¿cuánto le cuesta cuando pasa?). Multiplica: el resultado va de 1 a 25. Una puntuación de 16 o más suele indicar un dolor por el que la gente paga. Debajo de 9, casi siempre es una molestia que se tolera. <span className="guia__pag">p. 41</span>
       </p>
+      </Pestanas>
+      )}
     </PlantillaPaso>
   )
 }

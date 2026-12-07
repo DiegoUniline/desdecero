@@ -1,0 +1,44 @@
+Pruebas 016–017 R2 (pasos 6–8: Resuelve) · BD local PG16 nueva (R1 001–015 + fixtures 10/59/60 + 016 + 017) · 2026-12-07
+OK paso 6: cruce dolor-habilidad, propuesta de valor y «no haré»
+OK una sola propuesta de valor por proyecto
+OK cruce repetido no se duplica
+OK «no haré» repetido no se duplica
+OK «no haré» vacío rechazado
+OK «cómo lo resuelve» en blanco rechazado
+OK no se cruza un dolor con la habilidad de otro alumno
+OK la primera vuelta es la número 1
+OK precio de prueba 0 rechazado («lo gratis no valida nada»)
+OK tipo de prueba fuera de la lista rechazado
+OK al crear la vuelta no se puede poner el candado de meta ni la decisión
+OK una prueba resuelve como máximo 2 dolores
+OK «incluye» repetido no se duplica
+OK sin meta escrita no se registra a quién se lo ofreciste
+OK el candado de la meta no se pone a mano
+OK la meta se puede corregir antes del primer ofrecimiento
+OK el primer ofrecimiento congela la meta («Meta escrita el …»)
+OK la meta escrita ya no se cambia
+OK la fecha del candado no se mueve (lo demás sí se edita)
+OK monto 0 rechazado
+OK nombre vacío rechazado
+OK objeción fuera de la lista rechazada
+OK no se abre vuelta nueva si la anterior no tiene decisión
+OK la vuelta nueva exige UNA pieza y su porqué
+OK no se salta números de vuelta
+OK vuelta 2 abierta cambiando una pieza
+OK la decisión de una vuelta ya cerrada no cambia
+OK la vuelta 2 no se queda sin pieza
+OK tras «detenerte» no se abren más vueltas
+OK límite de vueltas 0 rechazado
+OK no se puede borrar (sin política DELETE)
+OK auditoría: created_by del alumno
+OK Beto no ve ni cambia lo de R2 de Ana
+OK Beto no escribe en el proyecto de Ana (RLS)
+OK Beto no registra ofrecimientos en la prueba de Ana (RLS)
+OK sin sesión no se puede leer
+Local: 36/36.
+Remoto (Supabase Desdecero, tras «CONFIRMO aplicar migraciones R2», 2026-12-07):
+OK 016 y 017 aplicadas (list_migrations) · 21 políticas RLS en las 7 tablas, 0 de DELETE
+OK 36/36 con pruebas/r2/71_pruebas_resuelve_remoto.sql en una transacción que termina en excepción (todo se deshace)
+OK 0 usuarios temporales y 0 filas de pruebas quedan
+Asesor de seguridad: 2 avisos nuevos (es_mi_dolor, es_mi_prueba ejecutables por authenticated): mismo riesgo aceptado que
+es_mi_proyecto/es_mi_avance (004): las usan las políticas RLS y solo responden si el id es del propio alumno.
