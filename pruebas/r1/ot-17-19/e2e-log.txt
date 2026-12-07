@@ -1,0 +1,10 @@
+OK ruta vieja /entrar lleva a /app/entrar
+OK entrar en /app → «Hola, Ana Prueba»
+OK calificación con números 1–5 de 32×32 px · panel rgb(247, 247, 248) ≠ tarjeta rgb(255, 255, 255) ≠ fondo rgb(241, 241, 244) · contenido 1386 de 1650 px
+OK pasión: «3 de 3»
+OK pasión repetida avisa y no se agrega
+OK Paso 4: afirmación por dolor guardada · «1 de 3 escritas»
+OK Paso 5: amenazas «3 de 3» y oportunidades «3 de 3»
+OK al recargar, amenazas/oportunidades siguen ahí
+OK teléfono Paso 1: sin desborde horizontal
+OK sin errores en consola

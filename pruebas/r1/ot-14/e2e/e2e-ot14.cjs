@@ -30,7 +30,7 @@ const LARGO = 'Pues no aprenden lo que de verdad necesitan para su trabajo diari
   const fila = (texto) => p.locator('tr', { has: p.locator(`textarea:text-is("${texto}")`) })
 
   for (let i = 0; i < 20; i++) { try { await p.goto(B + '/entrar'); break } catch { await pausa(300) } }
-  await p.getByLabel('Correo').fill(correo); await p.getByLabel('Contraseña').fill(clave)
+  await p.getByLabel('Correo').fill(correo); await p.getByLabel('Contraseña', { exact: true }).fill(clave)
   await p.getByRole('button', { name: 'Entrar' }).click()
   await p.getByText('Hola, Ana Prueba').waitFor({ timeout: 15000 }); ok('entrar → «Hola, Ana Prueba»')
 

@@ -1,4 +1,5 @@
 import { createClient } from '@supabase/supabase-js'
+import { BASE_RUTAS } from './rutas'
 
 const url = import.meta.env.VITE_SUPABASE_URL as string | undefined
 const llave = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY as string | undefined
@@ -13,4 +14,4 @@ export const supabase = createClient(url, llave, {
 })
 
 /** Dirección a la que regresan los enlaces de los correos (confirmación y nueva contraseña). */
-export const urlDeRegreso = (ruta = '/') => `${window.location.origin}${ruta}`
+export const urlDeRegreso = (ruta = '/') => `${window.location.origin}${BASE_RUTAS}${ruta}`

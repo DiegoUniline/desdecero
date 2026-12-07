@@ -20,6 +20,23 @@ describe('componentes base', () => {
     expect(control).toHaveAccessibleDescription(/Lo que harías gratis.*Escribe algo/)
   })
 
+  it('Campo de contraseña: el ojito la muestra y la vuelve a ocultar (OT-20)', async () => {
+    render(<Campo etiqueta="Contraseña" type="password" defaultValue="secreta" />)
+    const caja = screen.getByLabelText('Contraseña')
+    expect(caja).toHaveAttribute('type', 'password')
+    await userEvent.click(screen.getByRole('button', { name: 'Mostrar contraseña' }))
+    expect(caja).toHaveAttribute('type', 'text')
+    expect(screen.getByRole('button', { name: 'Ocultar contraseña' })).toHaveAttribute('aria-pressed', 'true')
+    await userEvent.click(screen.getByRole('button', { name: 'Ocultar contraseña' }))
+    expect(caja).toHaveAttribute('type', 'password')
+  })
+
+  it('Campo obligatorio muestra asterisco sin cambiar su nombre accesible', () => {
+    render(<Campo etiqueta="Correo" required />)
+    expect(screen.getByText('*')).toBeInTheDocument()
+    expect(screen.getByRole('textbox', { name: 'Correo' })).toBeRequired()
+  })
+
   it('Campo multilínea usa textarea', () => {
     render(<Campo etiqueta="Conclusión" multilinea />)
     expect(screen.getByLabelText('Conclusión').tagName).toBe('TEXTAREA')

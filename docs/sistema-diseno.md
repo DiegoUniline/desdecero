@@ -7,8 +7,9 @@ Estilo asistente moderno: blanco y gris claro, botón principal negro redondeado
 
 | Token | Uso | Valor | Contraste |
 |---|---|---|---|
-| background / card | área de trabajo, tarjetas | #FFFFFF | — |
-| muted | menú lateral, encabezados de tabla | #F7F7F8 | — |
+| background / card | tarjetas, menú lateral | #FFFFFF | — |
+| pagina | fondo de la página (D-052) | #F1F1F4 | — |
+| muted | paneles dentro de tarjetas, encabezados de tabla | #F7F7F8 | — |
 | border / hover | líneas, paso activo | #ECECF1 | — |
 | foreground / primary | texto, botón principal | #0D0D0D | 19:1 |
 | muted-foreground | etiquetas, ayuda, calculados | #6E6E80 | 5.0:1 |
@@ -28,6 +29,10 @@ Estados siempre con texto además del color (accesible). Mapa de pasos: círculo
 Múltiplos de 4 px · radio 10 px (tarjetas 12 px, botones redondos 999 px) · íconos Lucide · formato es-MX ($1,234.50 · 05/12/2026).
 
 ## 4. Componentes y reglas
+- **Superficies (D-052):** página gris → tarjeta blanca → panel gris suave con borde por subgrupo. Contenido hasta 1600 px.
+- **Calificación 1–5:** botones numerados de 32 px.
+- **Contraseñas:** siempre con ojito para mostrar/ocultar (D-054); obligatorios con asterisco.
+- **Acceso:** tarjeta de dos paneles sobre el verde de la marca (D-054). **Páginas públicas:** estilo lienzo (D-053).
 - **Mapa de pasos:** barra lateral (computadora) / barra superior desplazable (celular) con los 12 pasos agrupados por etapa C·E·R·O·GO; estado por paso con forma: sin iniciar (círculo vacío), en progreso (medio), terminado (lleno), revisado por mentor (check).
 - **Plantillas:** cada paso abre con «La pregunta» y «La idea clave» (texto destacado), luego la plantilla. Etiqueta arriba del campo, guardado automático con indicador «Guardado ✓», ejemplo del libro plegable en tarjeta info.
 - **Tablas editables** (dolores, entrevistas, competidores, KPI…): agregar fila al final; en celular cada fila es una tarjeta; los campos calculados (puntos, %) se muestran en gris y no se editan.

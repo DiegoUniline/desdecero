@@ -1,11 +1,39 @@
-.acceso { min-height: 100dvh; display: grid; place-items: center; padding: var(--e-6) var(--e-4); background: var(--color-muted); }
-.acceso__caja { width: 100%; max-width: 400px; display: flex; flex-direction: column; gap: var(--e-5); }
-.acceso__marca { text-align: center; font-size: var(--t-20); font-weight: 700; }
+/* OT-20: acceso con tarjeta de dos paneles sobre el color de la marca (referencia del dueño, identidad Desde Cero). */
+.acceso { min-height: 100dvh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--e-5); padding: var(--e-6) var(--e-4); background: radial-gradient(120% 90% at 10% 0%, var(--color-acento) 0%, var(--color-exito) 70%); }
+.acceso__tarjeta { width: 100%; max-width: 960px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); background: var(--color-tarjeta); border-radius: 20px; overflow: hidden; box-shadow: var(--sombra-toast); }
+.acceso__lado { display: flex; flex-direction: column; gap: var(--e-4); padding: var(--e-8) var(--e-8) var(--e-6); }
+.acceso__saludo { margin: 0; font-size: var(--t-26); font-weight: 700; line-height: 1.25; letter-spacing: -0.01em; }
+.acceso__saludo span { color: var(--color-acento); }
+.acceso__frase { margin: 0; font-size: var(--t-14); color: var(--color-texto-suave); }
+.acceso__ilustracion { width: 100%; max-width: 360px; height: auto; margin: auto auto 0; display: block; }
+.acceso__ilustracion .trazo { fill: none; stroke: var(--color-texto); stroke-width: 1.5; }
+.acceso__ilustracion .trazo--a { stroke: var(--color-acento); }
+.acceso__ilustracion .trazo--b { stroke: var(--color-aviso); }
+.acceso__ilustracion .relleno { fill: var(--color-texto); }
+.acceso__ilustracion text { font-family: var(--letra); font-size: 13px; font-weight: 600; fill: var(--color-texto); text-anchor: middle; }
+.acceso__ilustracion text.claro { font-size: 10px; fill: var(--color-sobre-primario); }
+.acceso__etapas { list-style: none; margin: 0; padding: var(--e-3) 0 0; display: flex; justify-content: center; gap: var(--e-2); border-top: 1px solid var(--color-borde); }
+.acceso__etapa { min-width: 36px; padding: var(--e-1) var(--e-2); border: 1px solid var(--color-borde); border-radius: var(--radio-pildora); text-align: center; font-size: var(--t-12); font-weight: 700; }
+.acceso__etapa--go { background: var(--color-acento); border-color: var(--color-acento); color: var(--color-sobre-primario); }
+.acceso__form-lado { display: flex; flex-direction: column; justify-content: center; gap: var(--e-2); padding: var(--e-8) var(--e-8); background: var(--color-muted); }
+.acceso__marca { margin: 0 0 var(--e-4); text-align: center; font-size: var(--t-32); font-weight: 700; letter-spacing: -0.02em; }
 .acceso__marca span { color: var(--color-acento); }
-.acceso__titulo { font-size: var(--t-26); }
-.acceso__sub { margin: var(--e-1) 0 0; color: var(--color-texto-suave); font-size: var(--t-14); }
+.acceso__titulo { margin: 0; font-size: var(--t-20); }
+.acceso__sub { margin: 0; color: var(--color-texto-suave); font-size: var(--t-14); }
+.acceso__cuerpo { margin-top: var(--e-3); }
 .acceso__form { display: flex; flex-direction: column; gap: var(--e-4); }
-.acceso__pie { text-align: center; font-size: var(--t-14); color: var(--color-texto-suave); display: flex; flex-direction: column; gap: var(--e-2); }
+.acceso__pie { margin-top: var(--e-4); text-align: center; font-size: var(--t-14); color: var(--color-texto-suave); display: flex; flex-direction: column; gap: var(--e-2); }
 .acceso__pie a, .acceso__enlace { color: var(--color-info); font-weight: 600; }
-.acceso__enlace { align-self: flex-end; font-size: var(--t-14); }
+.acceso__enlace { align-self: center; font-size: var(--t-14); }
 .acceso a { min-height: 24px; }
+.acceso__volver { color: var(--color-sobre-primario); font-size: var(--t-14); font-weight: 600; text-decoration: none; }
+.acceso__volver:hover { text-decoration: underline; }
+@media (max-width: 760px) {
+  .acceso { justify-content: flex-start; padding: var(--e-4); }
+  .acceso__tarjeta { grid-template-columns: minmax(0, 1fr); border-radius: var(--radio-tarjeta); }
+  .acceso__lado { padding: var(--e-5); gap: var(--e-2); }
+  .acceso__saludo { font-size: var(--t-20); }
+  .acceso__ilustracion, .acceso__etapas { display: none; }
+  .acceso__form-lado { padding: var(--e-5); }
+  .acceso__marca { display: none; }
+}

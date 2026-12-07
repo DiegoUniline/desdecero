@@ -7,11 +7,14 @@
 - **Paso:** Vuelta 3 · R1 · Construcción (desarrollador)
 - **Rebanada en curso:** R1 (cuaderno_ce)
 - **Módulo en curso:** cuaderno_ce (pasos 1–5)
-- **Última pregunta:** Landing pública (propuesta enviada, espera OK) · P-041 (estilo visual) abierta
-- **Siguiente paso exacto:** OT-17: 014–015 aplicadas en Supabase (9/9 remoto); falta e2e en navegador y capturas. Landing: propuesta OT-18 esperando decisión del dueño. Otros: revisión independiente INC-001/INC-002, protección de contraseñas y SMTP (dueño), OT-M.
+- **Última pregunta:** ¿Subir a main OT-18/19/20 (landing, /app, login)? · Redirect URLs de Supabase (dueño)
+- **Siguiente paso exacto:** OT-17, OT-18, OT-19 y OT-20 terminadas y probadas (55 unitarias, 4 del worker, 22/22 citas, e2e 10/10, capturas). Falta: que el dueño autorice subir a main y agregue `/app/**` a Redirect URLs en Supabase. Otros: revisión independiente INC-001/INC-002, protección de contraseñas y SMTP (dueño), OT-M.
 
 ## Decisiones recientes (últimas 10)
-- D-051 Pasión, afirmaciones y amenazas/oportunidades medibles; todas las cajas crecen (espera CONFIRMO 014–015)
+- D-054 Acceso con tarjeta de dos paneles y ojito en contraseñas
+- D-053 Páginas públicas indexables en la raíz y app en /app
+- D-052 Regla universal: aprovechar el espacio y separar lo distinto; calificación 1–5 numerada
+- D-051 Pasión, afirmaciones y amenazas/oportunidades medibles (aplicado en Supabase)
 - D-050 Principio: todo medible, fácil y sin texto perdido
 - D-049 FODA y tres personas aplicados en Supabase (15/15 local, 8/8 remoto, 12/12 e2e)
 - D-048 FODA y tres personas por filas

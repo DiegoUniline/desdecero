@@ -280,5 +280,33 @@ OT-16 terminada.
 
 Lo escrito antes pasa a filas, salvo las afirmaciones, que no se reparten (se muestran como «Lo que tenías escrito»).
 **Origen:** «Confirmo» del dueño a OT-17 con las cuatro partes.
-**Afecta:** Pasos 1, 4 y 5; migraciones 014–015 (pendientes de CONFIRMO).
+**Afecta:** Pasos 1, 4 y 5; migraciones 014–015 (aplicadas tras «CONFIRMO aplicar migraciones OT-17»: 13/13 local, 9/9 remoto, 10/10 en navegador).
 
+
+### D-052 · ux · 2026-12-07
+**Decisión (regla universal del dueño):** aprovechar todo el espacio y que se distinga una cosa de otra.
+- Contenido hasta 1600 px de ancho (antes 1160).
+- Tres superficies: fondo de página gris (`--color-pagina` #F1F1F4) → tarjeta blanca → panel interior gris suave con borde. El menú lateral pasa a blanco.
+- Cada subgrupo es un panel con título: habilidades técnicas / personales, cuadrantes del FODA, tres personas, listas contadas.
+- Calificación 1–5 con botones numerados de 32 px (antes puntos de 14 px).
+- Regla agregada a la skill `ux-ui-jerarquia-saas` para todos los proyectos.
+
+**Origen:** «regla universal de skills: tienes que aprovechar todo el espacio y buscar la forma que se distinga una cosa sobre otra… los círculos son poquito difícil».
+**Evidencia:** pruebas/r1/ot-17-19/ (e2e 10/10, capturas).
+
+### D-053 · sitio · 2026-12-07
+**Decisión:** páginas públicas indexables en la raíz y la app en `/app` (opción A del dueño).
+- Páginas: `/` (qué es Desde Cero, diagrama de los Tres Sí, De CERO a GO), `/tres-si/`, `/de-cero-a-go/`, `/autor/`; cada una con título, descripción, canónica, datos estructurados; sitemap y robots (`/app/` no se indexa).
+- Estilo lienzo (P-041): celdas separadas por líneas finas con la paleta aprobada (D-036). No se copia la identidad del libro de referencia.
+- Autor: «Diego León, egresado de la carrera de Administración del Centro Universitario de la Costa Sur» (dicho por el dueño) + citas de la p. 151 y p. 5.
+- Solo citas literales con página (D-043): 22/22 verificadas.
+- Rutas viejas (`/entrar`, `/proyecto/…`) redirigen a `/app/…`; los correos que regresen a la raíz con código pasan a `/app/`.
+
+**Origen:** «crea la landing page con el estilo de diseño como canvas… cada página por su cuenta para poder indexarla… quien es el creador…» y «landing opción A».
+**Pendiente del dueño:** en Supabase › Authentication › URL Configuration, agregar `https://desdecero.diego-leon.workers.dev/app/**` a Redirect URLs (mientras tanto el reenvío desde la raíz lo cubre).
+**Evidencia:** pruebas/r1/ot-18/.
+
+### D-054 · acceso · 2026-12-07
+**Decisión:** pantallas de acceso con tarjeta de dos paneles sobre el verde de la marca (referencia del dueño adaptada a Desde Cero): a la izquierda saludo, frase del libro y diagrama de los Tres Sí; a la derecha la marca y el formulario. Todas las contraseñas tienen «ojito» para mostrar/ocultar; los campos obligatorios llevan asterisco. «Olvidé mi contraseña» va bajo el botón. En teléfono se apila y se oculta la ilustración.
+**Origen:** «al login ya hazle su super diseño, ponle el ojito en contraseñas… algo así como este estilo pero de Desde Cero».
+**Evidencia:** pruebas/r1/ot-20/ (4/4 capturas, ojito probado), prueba unitaria del campo de contraseña.

@@ -59,6 +59,13 @@ textarea.campo__control { min-height: 88px; resize: vertical; }
 .campo__control:focus { border-color: var(--color-acento); outline: none; box-shadow: 0 0 0 3px var(--color-info-suave); }
 .campo__control[readonly] { background: var(--color-muted); color: var(--color-texto-suave); font-weight: 600; cursor: default; }
 .campo__control[aria-invalid='true'] { border: 2px solid var(--color-peligro); }
+.campo__cabeza { display: flex; align-items: baseline; gap: 2px; }
+.campo__obligatorio { color: var(--color-peligro); font-size: var(--t-14); font-weight: 600; }
+.campo__clave { position: relative; }
+.campo__clave .campo__control { padding-right: 48px; }
+.campo__ojo { position: absolute; top: 50%; right: var(--e-1); transform: translateY(-50%); display: grid; place-items: center; width: 40px; height: 40px; border: 0; border-radius: var(--radio); background: none; color: var(--color-texto-suave); cursor: pointer; }
+.campo__ojo:hover { color: var(--color-texto); background: var(--color-muted); }
+.campo__ojo:focus-visible { outline: 2px solid var(--color-foco); outline-offset: 0; }
 .campo__ayuda { font-size: var(--t-12); color: var(--color-texto-suave); }
 .campo__error { font-size: var(--t-12); color: var(--color-peligro); font-weight: 600; }
 

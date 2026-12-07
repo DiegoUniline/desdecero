@@ -4,7 +4,11 @@ import { defineConfig } from 'vite'
 
 export default defineConfig({
   plugins: [react()],
+  // OT-18 (D-053): la app vive en /app; la raíz es para las páginas públicas (scripts/armar-sitio.mjs).
+  base: '/app/',
   build: {
+    outDir: 'dist/app',
+    emptyOutDir: true,
     rolldownOptions: {
       output: {
         // Librerías aparte: cambian poco y el navegador las conserva en caché entre versiones.

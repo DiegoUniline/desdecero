@@ -3,6 +3,8 @@
   --color-fondo: #ffffff;
   --color-tarjeta: #ffffff;
   --color-muted: #f7f7f8;
+  /* D-052: fondo de página gris claro para que las tarjetas blancas se distingan. */
+  --color-pagina: #f1f1f4;
   --color-borde: #ececf1;
   --color-texto: #0d0d0d;
   --color-texto-suave: #6e6e80;

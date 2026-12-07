@@ -63,12 +63,12 @@ export function Entrar() {
         {reenviado && <Aviso tono="exito">Listo, te enviamos otro correo. Revisa también la carpeta de spam.</Aviso>}
         <Campo etiqueta="Correo" type="email" autoComplete="email" inputMode="email" required value={correo} onChange={(e) => setCorreo(e.target.value)} />
         <Campo etiqueta="Contraseña" type="password" autoComplete="current-password" required value={contrasena} onChange={(e) => setContrasena(e.target.value)} />
-        <Link className="acceso__enlace" to="/olvide-contrasena">
-          Olvidé mi contraseña
-        </Link>
         <Boton type="submit" variante="principal" bloque disabled={enviando || !correo || !contrasena}>
           {enviando ? 'Entrando…' : 'Entrar'}
         </Boton>
+        <Link className="acceso__enlace" to="/olvide-contrasena">
+          Olvidé mi contraseña
+        </Link>
       </form>
     </MarcoAcceso>
   )

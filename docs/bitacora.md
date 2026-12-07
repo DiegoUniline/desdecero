@@ -61,3 +61,4 @@
 - 2026-12-07 · desarrollador · D-050 principio del dueño: todo medible, fácil y sin texto perdido · inventario de cuadros de texto que faltan
 - 2026-12-07 · desarrollador · Confirmo OT-17 · cajas que crecen en todo · cerebro D-199/D-200/D-201 · 014–015 probadas en local 13/13 · ListaContada · 51 unitarias · 6/6 literales · D-051 · espera CONFIRMO 014–015
 - 2026-12-07 · desarrollador · 014–015 aplicadas en Supabase (CONFIRMO OT-17), 9/9 remoto, asesor sin avisos nuevos · rama subida a main por pedido del dueño · landing pública: propuesta
+- 2026-12-07 · desarrollador · OT-17 terminada (e2e 10/10) · OT-19 espacio/paneles/calificación 1–5 (D-052, regla en skill) · OT-18 landing indexable + app en /app (D-053, 22/22 citas, worker 4/4) · OT-20 acceso dos paneles + ojito (D-054) · P-041 respondida

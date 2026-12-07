@@ -238,5 +238,5 @@ El dueño: «Habilidades técnicas… mejor escribir una, dar Enter y se agregue
 Nota: el libro no califica habilidades (p. 24–25); solo usa escalas 1–5 en dolores (p. 41) y bien/regular/mal o 1–5 en competencia (p. 57). Una calificación de habilidades sería 💡 PROPUESTO de la app, no del libro.
 **Pregunta:** ¿Cómo se califica cada habilidad? A) 1 a 5, la misma escala que usa el libro (recomendado) · B) un puntaje 0–100 (la fórmula la tendría que definir el dueño; el libro no la da).
 
-### P-041 · diseño · 2026-12-06 · ❓ ABIERTA
+### P-041 · diseño · 2026-12-06 · ✅ RESPONDIDA: lienzo con la paleta aprobada → D-053, D-054
 El dueño compartió la portada de «Generación de modelos de negocio» (estilo dibujo a mano) como referencia. Recomendación: no copiar esa identidad (es de otro libro, se lee mal en pantalla); usar la del propio libro Desde Cero (crema, verde petróleo, naranja, Montserrat + Lora) y un «lienzo» resumen del proyecto. Ojo: en P-038 el dueño pidió «no libro literal» y descartó la variante cálida. Pendiente: muestra lado a lado si el dueño la pide.

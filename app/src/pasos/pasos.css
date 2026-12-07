@@ -90,17 +90,17 @@
 
 /* Habilidades por filas (D-044) */
 .habilidades { display: flex; flex-direction: column; gap: var(--e-2); }
-.habilidades__titulo { margin: 0; font-size: var(--t-14); }
+.habilidades__titulo { margin: 0; font-size: var(--t-16); }
 .habilidades__lista { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; border-top: 1px solid var(--color-borde); }
-.habilidad { display: flex; align-items: center; gap: var(--e-3); padding: var(--e-2) 0; border-bottom: 1px solid var(--color-borde); font-size: var(--t-14); }
-.habilidad__nombre { flex: 1; min-width: 0; }
+.habilidad { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e-3); padding: var(--e-2) 0; border-bottom: 1px solid var(--color-borde); font-size: var(--t-14); }
+.habilidad__nombre { flex: 1 1 12rem; min-width: 0; overflow-wrap: anywhere; }
 .habilidad__otros { display: inline-flex; align-items: center; gap: var(--e-1); font-size: var(--t-12); color: var(--color-texto-suave); white-space: nowrap; cursor: pointer; }
 .habilidades__nota { margin-top: var(--e-3); font-size: var(--t-12); }
-.nivel { display: inline-flex; align-items: center; gap: 4px; }
-.nivel__punto { width: 14px; height: 14px; padding: 0; border-radius: 50%; border: 1.5px solid var(--color-borde); background: var(--color-tarjeta); cursor: pointer; }
+.nivel { display: inline-flex; align-items: center; gap: 4px; flex-shrink: 0; }
+.nivel__punto { width: 32px; height: 32px; padding: 0; border-radius: var(--radio); border: 1px solid var(--color-texto-suave); background: var(--color-tarjeta); color: var(--color-texto); font-size: var(--t-14); font-weight: 600; font-variant-numeric: tabular-nums; cursor: pointer; }
 .nivel__punto:hover, .nivel__punto--lleno { border-color: var(--color-acento); }
-.nivel__punto--lleno { background: var(--color-acento); }
-.nivel__num { margin-left: var(--e-1); font-size: var(--t-12); color: var(--color-texto-suave); font-variant-numeric: tabular-nums; min-width: 2.2em; }
+.nivel__punto--lleno { background: var(--color-acento); color: var(--color-sobre-primario); }
+.nivel__punto:focus-visible { outline: 2px solid var(--color-foco); outline-offset: 2px; }
 .resumen { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--e-4); margin: 0; }
 .resumen div { padding: var(--e-3); border: 1px solid var(--color-borde); border-radius: var(--radio); }
 .resumen dt { font-size: var(--t-12); color: var(--color-texto-suave); }
@@ -129,3 +129,8 @@
 .personas__anterior p { flex-basis: 100%; margin: 0; font-size: var(--t-14); }
 .lista-contada { display: flex; flex-direction: column; gap: var(--e-2); }
 .lista-contada .foda__cabeza h4 { margin: 0; font-size: var(--t-16); }
+
+/* D-052: cada subgrupo dentro de una tarjeta es un panel con fondo propio, para ver dónde empieza y termina. */
+.habilidades, .persona, .foda__cuadrante, .lista-contada {
+  padding: var(--e-4); border: 1px solid var(--color-borde); border-radius: var(--radio-tarjeta); background: var(--color-muted);
+}

@@ -1,5 +1,6 @@
 import { lazy, Suspense } from 'react'
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
+import { BASE_RUTAS } from './lib/rutas'
 import { ProveedorSesion } from './sesion/ProveedorSesion'
 import { RutaProtegida, SoloSinSesion } from './sesion/RutaProtegida'
 import { ProveedorGuardado } from './datos/ProveedorGuardado'
@@ -19,7 +20,7 @@ const Muestra = lazy(() => import('./paginas/Muestra').then((m) => ({ default: m
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={BASE_RUTAS}>
       <ProveedorSesion>
         <Routes>
           <Route path="/entrar" element={<SoloSinSesion><Entrar /></SoloSinSesion>} />

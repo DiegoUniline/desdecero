@@ -27,6 +27,13 @@ Trabaja con criterio de Product Designer, UX/UI senior, Design Systems, frontend
 **Espacial:** agrupa por relación con escala coherente, por ejemplo 4/8/12/16/24/32 px. Proximidad antes que separadores.
 **Operativa (prioridad máxima):** destaca lo que permite trabajar: venta (cliente, importe, pago, estado), inventario (existencias y movimientos), logística (entregas/incidencias), cobranza (vencimientos/saldos), RH (autorizaciones), restaurantes (pedidos y tiempos). La jerarquía de la pantalla sigue la tarea, no el gusto del diseñador.
 
+## Regla universal: aprovechar el espacio y separar lo distinto (dueño, D-052)
+- **Ancho:** el contenido usa el ancho disponible (tope razonable ~1600 px en pantallas grandes). No dejes un tercio vacío a la derecha en escritorio.
+- **Superficies en tres niveles:** fondo de página gris claro → tarjeta blanca → panel interior con fondo propio (gris muy suave) y borde. Nunca blanco sobre blanco para cosas distintas.
+- **Subgrupos:** cada subgrupo dentro de una tarjeta (técnicas/personales, cuadrantes, personas, listas) es un panel con título propio; debe verse dónde empieza y dónde termina.
+- **Controles de un clic:** mínimo 32 × 32 px con el valor visible (p. ej. calificación con números 1–5, no puntos de 14 px).
+- **Comprobar:** captura a 1650 px y en teléfono; medir que panel ≠ tarjeta ≠ fondo y que no hay desborde ni texto cortado.
+
 ## Sistema único de componentes
 Reutiliza encabezados, navegación, botones, filtros, tablas, paginación, formularios, selectores, estados, chips, alertas, KPI, modales, drawers, menús, cargas, confirmaciones, feedback y estados vacíos. Registra variantes normal/hover/focus/disabled/loading/error/success donde correspondan. No dupliques CSS ni implementaciones. Si falta una pieza en el Design System, propón extenderlo, no crees una familia paralela.
 

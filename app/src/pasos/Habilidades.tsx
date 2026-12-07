@@ -3,6 +3,7 @@ import { Archive, Plus } from 'lucide-react'
 import type { Habilidad, TipoHabilidad } from '../datos/tipos'
 import { Boton, Chip, Tarjeta } from '../ui'
 import { textoMejores, type useHabilidades } from './habilidades'
+import { Calificacion } from './Calificacion'
 
 const COLUMNAS: { tipo: TipoHabilidad; titulo: string; ejemplo: string }[] = [
   // Ejemplos literales del libro, p. 24–25.
@@ -102,7 +103,7 @@ function Columna({ tipo, titulo, ejemplo, datos, usuarioId, alEditar }: (typeof 
         {suyas.map((h) => (
           <li key={h.id} className="habilidad">
             <span className="habilidad__nombre">{h.habilidad}</span>
-            <Estrellas valor={h.nivel} nombre={h.habilidad} alCambiar={(nivel) => void cambiar(h, { nivel })} />
+            <Calificacion valor={h.nivel} nombre={h.habilidad} alCambiar={(nivel) => void cambiar(h, { nivel })} />
             <label className="habilidad__otros" title="Al menos una fortaleza debe venir de lo que te dijeron otros (p. 30)">
               <input type="checkbox" className="casilla" checked={!!h.me_lo_dijeron_otros} onChange={(e) => void cambiar(h, { me_lo_dijeron_otros: e.target.checked })} />
               Me lo dijeron
@@ -142,22 +143,3 @@ function Columna({ tipo, titulo, ejemplo, datos, usuarioId, alEditar }: (typeof 
   )
 }
 
-/** 5 puntos para calificar de un clic; clic en el mismo nivel lo quita. Accesible como grupo de opciones. */
-function Estrellas({ valor, nombre, alCambiar }: { valor: number | null; nombre: string; alCambiar: (n: number | null) => void }) {
-  return (
-    <span className="nivel" role="radiogroup" aria-label={`Qué tan bueno eres en ${nombre}`}>
-      {[1, 2, 3, 4, 5].map((n) => (
-        <button
-          key={n}
-          type="button"
-          role="radio"
-          aria-checked={valor === n}
-          aria-label={`${n} de 5`}
-          className={`nivel__punto${valor !== null && n <= valor ? ' nivel__punto--lleno' : ''}`}
-          onClick={() => alCambiar(valor === n ? null : n)}
-        />
-      ))}
-      <span className="nivel__num">{valor ?? '–'}/5</span>
-    </span>
-  )
-}
