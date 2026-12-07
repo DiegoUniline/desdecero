@@ -1,0 +1,5 @@
+OK título literal p. 61 y entrada literal p. 64
+OK las cuatro cajas (Eliminar, Reducir, Aumentar, Crear) llevan su pregunta literal de la p. 64
+OK ya no aparecen las preguntas inventadas ni «Incrementar» ni «¿Qué haré distinto?»
+OK respuesta guardada en Supabase, sigue al recargar; pestaña «Cuatro acciones · 1 de 4»
+OK sin errores en consola
