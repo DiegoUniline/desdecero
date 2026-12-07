@@ -74,3 +74,4 @@
 - 2026-12-07 · desarrollador · OT-21 cuatro acciones literales p. 64 en paso 5 (componente reutilizable para el paso 6) · 6/6 literales · 64/64 · e2e 5/5 + regresión 14/14 · dueño: «me encantó por páginas»
 - 2026-12-07 · desarrollador · PR #3 (OT-21) fusionado en main, Cloudflare ok · OT-23 paso 6 Solucionador en 5 pestañas (D-065) · 9/9 literales · 68/68 · e2e 11/11 contra Supabase · alumno de prueba borrado
 - 2026-12-07 · desarrollador · PR #4 (OT-23) fusionado en main, Cloudflare ok · OT-24 paso 7 en 6 pestañas (D-066) · 32/32 literales · 76/76 · e2e 16/16 contra Supabase · corregidos: mensajes de error de R2 y listas cortadas · alumno de prueba borrado
+- 2026-12-07 · desarrollador · PR #5 (OT-24) fusionado en main · OT-25 paso 8 en 3 pestañas (D-067) · 23/23 literales · 82/82 · e2e 13/13 ciclo completo contra Supabase · corregidos: «0 de 5» al cargar y aviso perdido al abrir vuelta · alumno de prueba borrado

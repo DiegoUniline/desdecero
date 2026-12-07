@@ -183,3 +183,8 @@
 .tabla-ofrecimientos .col-monto { width: 110px; }
 .tabla-ofrecimientos .col-objecion { width: 200px; }
 .tabla-ofrecimientos select.campo__control { width: 100%; text-overflow: clip; }
+
+/* ── Paso 8 · Reingeniería (OT-25) ── */
+.tabla-bitacora td { padding: var(--e-2); }
+.contador-vueltas { align-self: center; margin: 0; font-size: var(--t-20); font-weight: 700; font-variant-numeric: tabular-nums; }
+.form-vuelta h4 { margin: 0; font-size: var(--t-16); }

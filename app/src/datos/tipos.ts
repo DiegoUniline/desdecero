@@ -138,6 +138,8 @@ export interface Proyecto extends Base {
   accion_crear: string | null
   amenazas_competencia: string | null
   oportunidades_competencia: string | null
+  /** Paso 8: «pon un límite de vueltas» (p. 84); vacío = sugerido 3. */
+  limite_vueltas: number | null
 }
 
 export interface UsuarioObjetivo extends Base {

@@ -82,7 +82,7 @@ export function MarcoApp() {
               </div>
             )
           })}
-          <p className="menu__nota">Pasos 8 a 12: próximamente.</p>
+          <p className="menu__nota">Pasos 9 a 12: próximamente.</p>
         </nav>
         <div className="menu__pie">
           <span className="menu__nombre">{nombre ?? ''}</span>

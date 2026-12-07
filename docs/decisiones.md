@@ -366,3 +366,8 @@ Lo escrito antes pasa a filas, salvo las afirmaciones, que no se reparten (se mu
 **Decisión:** paso 7 construido (OT-24) en 6 pestañas. 🧭 «Resultado» va después de «A quién se lo ofreciste» (orden del libro: ofrecer y luego comparar); para la meta cuentan los compromisos hasta su fecha; «Otra» no cuenta como objeción repetida. Se corrigió la traducción de errores para que las reglas de R2 se muestren tal cual.
 **Origen:** «sí, súbelo a main y sigue con OT-24».
 **Evidencia:** `docs/ordenes/OT-24.md`.
+
+### D-067 · cuaderno_r · 2026-12-07
+**Decisión:** paso 8 construido (OT-25) en 3 pestañas. 🧭 Decisión sugerida por números (alcanzada → seguir; no alcanzada → cambiar de rumbo; en el límite sin compromisos → detenerte; sin fecha cumplida → ninguna); también se abre vuelta tras «seguir». ⚠️ Riesgo aceptado: la copia de la vuelta no es atómica (aviso si falla).
+**Origen:** «sí, súbelo a main y sigue con OT-25».
+**Evidencia:** `docs/ordenes/OT-25.md`.

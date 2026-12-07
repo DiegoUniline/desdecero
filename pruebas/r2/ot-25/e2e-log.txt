@@ -1,0 +1,13 @@
+OK el paso 8 se abre desde el menú · 3 pestañas: Bitácora de vueltas · Tu decisión · Nueva vuelta
+OK bitácora: vuelta 1 «Producto mínimo original» · 3 de 5 · No alcanzó la meta (calculado)
+OK sin decidir la vuelta 1 no aparece el formulario de vuelta nueva
+OK 3 decisiones con su «cuándo»; la sugerida es «Cambiar de rumbo» (3 de 5, vuelta 1 de 3)
+OK decisión guardada · aviso de pivot (p. 83)
+OK vuelta 2 abierta: una pieza (precio o forma de pago), su porqué y meta nueva
+OK paso 7 en la vuelta 2: copió tipo, precio, 2 dolores y las listas; meta nueva sin candado
+OK bitácora con 2 vueltas: qué cambié, por qué, meta, resultado y decisión
+OK vuelta 2 en curso: sin sugerencia, avisa que no ha llegado la fecha
+OK «detenerte»: ya no se abren vueltas · lista de cierre en la última pestaña
+OK «detenerte» lleva al paso 3 sin borrar nada
+OK al recargar, la bitácora sigue con sus 2 vueltas en Supabase
+OK sin errores en consola

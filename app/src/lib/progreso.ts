@@ -2,7 +2,7 @@ import type { AvancePaso, EstadoAvance, PasoMetodo, ResultadoIdea } from '../dat
 import type { TonoChip } from '../ui'
 
 /** Pasos construidos (R1: 1–5; R2: 6–8 conforme se terminan). */
-export const PASOS_DISPONIBLES = [1, 2, 3, 4, 5, 6, 7]
+export const PASOS_DISPONIBLES = [1, 2, 3, 4, 5, 6, 7, 8]
 export const TOTAL_PASOS = 12
 
 export const NOMBRE_ETAPA: Record<string, string> = { C: 'Conócete', E: 'Escucha', R: 'Resuelve', O: 'Organiza', GO: 'Let’s go' }
